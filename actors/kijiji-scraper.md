@@ -12,9 +12,8 @@
 | Runs on | Apify cloud, nothing to install and no server to manage |
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/kijiji-scraper?fpr=youssef)) |
-| Rating | 5.0 out of 5 (1 reviews) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-11-23 |
+| Catalog updated | 2026-11-30 |
 
 ## What you can do with Kijiji.ca Scraper: Autos, Real Estate & Classifieds
 

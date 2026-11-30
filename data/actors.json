@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source": "https://github.com/automationbyexperts/web-scraping-apis",
   "author": {
     "name": "Youssef Farhan",
@@ -59,12 +59,12 @@
       "apifyUrl": "https://apify.com/fayoussef/bulk-llm-runner?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/bulk-llm-runner",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bulk-llm-runner.md",
-      "users": 844,
-      "users30Days": 90,
-      "rating": 5,
-      "reviews": 2,
+      "users": 863,
+      "users30Days": 79,
+      "rating": null,
+      "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": false,
+      "agenticPayments": true,
       "useCases": [
         {
           "title": "Run a ChatGPT prompt for every row of a Google Sheet",
@@ -94,12 +94,12 @@
       "apifyUrl": "https://apify.com/fayoussef/bulk-ai-image-generator?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/bulk-ai-image-generator",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bulk-ai-image-generator.md",
-      "users": 730,
-      "users30Days": 118,
-      "rating": 5,
-      "reviews": 1,
+      "users": 765,
+      "users30Days": 110,
+      "rating": null,
+      "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": false,
+      "agenticPayments": true,
       "useCases": [
         {
           "title": "Create social media ad creatives in bulk",
@@ -166,9 +166,9 @@
       "apifyUrl": "https://apify.com/fayoussef/journalist-request-finder?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/journalist-request-finder",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/journalist-request-finder.md",
-      "users": 369,
-      "users30Days": 199,
-      "rating": 0,
+      "users": 372,
+      "users30Days": 209,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -223,10 +223,10 @@
       "apifyUrl": "https://apify.com/fayoussef/spitogatos-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/spitogatos-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/spitogatos-scraper.md",
-      "users": 366,
+      "users": 371,
       "users30Days": 46,
-      "rating": 5,
-      "reviews": 5,
+      "rating": null,
+      "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": [
@@ -297,10 +297,10 @@
       "apifyUrl": "https://apify.com/fayoussef/autotrader-canada?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/autotrader-canada",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/autotrader-canada.md",
-      "users": 346,
-      "users30Days": 23,
-      "rating": 5,
-      "reviews": 4,
+      "users": 353,
+      "users30Days": 24,
+      "rating": null,
+      "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": [
@@ -349,10 +349,10 @@
       "apifyUrl": "https://apify.com/fayoussef/wallapop-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/wallapop-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/wallapop-scraper.md",
-      "users": 224,
-      "users30Days": 42,
-      "rating": 5,
-      "reviews": 2,
+      "users": 235,
+      "users30Days": 49,
+      "rating": null,
+      "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": [
@@ -395,10 +395,10 @@
       "apifyUrl": "https://apify.com/fayoussef/canada411-ca?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/canada411-ca",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/canada411-ca.md",
-      "users": 201,
-      "users30Days": 7,
-      "rating": 5,
-      "reviews": 1,
+      "users": 208,
+      "users30Days": 8,
+      "rating": null,
+      "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": [
@@ -433,9 +433,9 @@
       "apifyUrl": "https://apify.com/fayoussef/whop-clipping-campaigns-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/whop-clipping-campaigns-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/whop-clipping-campaigns-scraper.md",
-      "users": 158,
-      "users30Days": 27,
-      "rating": 0,
+      "users": 160,
+      "users30Days": 30,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -479,10 +479,10 @@
       "apifyUrl": "https://apify.com/fayoussef/cargurus-listings-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/cargurus-listings-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/cargurus-listings-scraper.md",
-      "users": 112,
-      "users30Days": 22,
-      "rating": 5,
-      "reviews": 1,
+      "users": 120,
+      "users30Days": 25,
+      "rating": null,
+      "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": [
@@ -523,10 +523,10 @@
       "apifyUrl": "https://apify.com/fayoussef/autoscout24?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/autoscout24",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/autoscout24.md",
-      "users": 104,
-      "users30Days": 15,
-      "rating": 5,
-      "reviews": 1,
+      "users": 106,
+      "users30Days": 11,
+      "rating": null,
+      "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": [
@@ -576,37 +576,6 @@
       ]
     },
     {
-      "slug": "fnac-data-scraping",
-      "title": "Fnac.com Scraper: Products, Prices, EAN, Stock & Reviews",
-      "description": "Scrape fnac.com products from any search, category or product URL, or by keyword with brand, category, price, seller and stock filters. Get price, list price, discount, EAN, SKU, brand, stock, marketplace sellers, ratings, reviews, specs and images. No API key needed.",
-      "category": "E-commerce & Marketplace Scrapers",
-      "categorySlug": "ecommerce-scrapers",
-      "apifyUrl": "https://apify.com/fayoussef/fnac-data-scraping?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/fnac-data-scraping",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/fnac-data-scraping.md",
-      "users": 88,
-      "users30Days": 5,
-      "rating": 5,
-      "reviews": 1,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": false,
-      "useCases": [
-        {
-          "title": "Scrape Fnac laptop prices, EAN and stock in France",
-          "description": "Exports every laptop in the fnac.com Tous les ordinateurs portables category with current price, crossed-out list price, discount, EAN, SKU, brand, stock status, marketplace sellers, ratings and the full spec table. Ready for price monitoring and EAN matching against Amazon.fr or Cdiscount.",
-          "url": "https://apify.com/fayoussef/fnac-data-scraping/examples/fnac-laptop-prices-france?fpr=youssef",
-          "input": {
-            "start_urls": [
-              {
-                "url": "https://www.fnac.com/Tous-les-ordinateurs-portables/Ordinateurs-portables/nsh154425/w-4"
-              }
-            ],
-            "max_depth": 3
-          }
-        }
-      ]
-    },
-    {
       "slug": "seo-geo-aeo-audit",
       "title": "SEO Audit + AI Crawler Check: SEO, GEO & AEO Score",
       "description": "SEO audit and AI crawler checker in one run. See what GPTBot, ClaudeBot and PerplexityBot really receive, check robots.txt and llms.txt, validate schema, hreflang and broken links, and get 0-100 SEO, GEO and AEO scores per page with a fix list and HTML report. No API keys.",
@@ -615,9 +584,9 @@
       "apifyUrl": "https://apify.com/fayoussef/seo-geo-aeo-audit?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/seo-geo-aeo-audit",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/seo-geo-aeo-audit.md",
-      "users": 85,
-      "users30Days": 7,
-      "rating": 0,
+      "users": 94,
+      "users30Days": 11,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -635,6 +604,103 @@
       ]
     },
     {
+      "slug": "fnac-data-scraping",
+      "title": "Fnac.com Scraper: Products, Prices, EAN, Stock & Reviews",
+      "description": "Scrape fnac.com products from any search, category or product URL, or by keyword with brand, category, price, seller and stock filters. Get price, list price, discount, EAN, SKU, brand, stock, marketplace sellers, ratings, reviews, specs and images. No API key needed.",
+      "category": "E-commerce & Marketplace Scrapers",
+      "categorySlug": "ecommerce-scrapers",
+      "apifyUrl": "https://apify.com/fayoussef/fnac-data-scraping?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/fnac-data-scraping",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/fnac-data-scraping.md",
+      "users": 90,
+      "users30Days": 4,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": [
+        {
+          "title": "Scrape Fnac laptop prices, EAN and stock in France",
+          "description": "Exports every laptop in the fnac.com Tous les ordinateurs portables category with current price, crossed-out list price, discount, EAN, SKU, brand, stock status, marketplace sellers, ratings and the full spec table. Ready for price monitoring and EAN matching against Amazon.fr or Cdiscount.",
+          "url": "https://apify.com/fayoussef/fnac-data-scraping/examples/fnac-laptop-prices-france?fpr=youssef",
+          "input": {
+            "start_urls": [
+              {
+                "url": "https://www.fnac.com/Tous-les-ordinateurs-portables/Ordinateurs-portables/nsh154425/w-4"
+              }
+            ],
+            "max_depth": 3
+          }
+        }
+      ]
+    },
+    {
+      "slug": "bulk-text-to-speech",
+      "title": "Bulk Text to Speech: MP3 + SRT Subtitles | No API Key",
+      "description": "Convert texts or an Excel/CSV file into MP3 voiceovers with perfectly timed SRT/VTT subtitles. 322 neural voices in 75 languages, word-by-word TikTok captions, personalized messages from spreadsheet rows, and one merged file option. No API key needed.",
+      "category": "Bulk AI Tools",
+      "categorySlug": "ai-bulk-tools",
+      "apifyUrl": "https://apify.com/fayoussef/bulk-text-to-speech?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/bulk-text-to-speech",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bulk-text-to-speech.md",
+      "users": 86,
+      "users30Days": 21,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": [
+        {
+          "title": "Generate TikTok voiceovers with word by word captions",
+          "description": "Turns each script into an MP3 voiceover at 25 percent faster pace with a matching SRT where every word is its own cue, the format CapCut and Premiere use for animated captions. Paste 50 scripts and get 50 clips plus 50 subtitle files in one run, no ElevenLabs account needed.",
+          "url": "https://apify.com/fayoussef/bulk-text-to-speech/examples/tiktok-voiceovers-word-captions?fpr=youssef",
+          "input": {
+            "texts": [
+              "Three things nobody tells you before you start a side business. Number one: your first customer is probably someone you already know.",
+              "Stop scrolling. This is the only productivity tip that actually worked for me, and it takes ten seconds.",
+              "Here is how I plan my whole week in five minutes every Sunday night."
+            ],
+            "voice": "en-US-AvaMultilingualNeural",
+            "speed": "+25%",
+            "generateSubtitles": true,
+            "subtitleGranularity": "word",
+            "subtitleFormat": "srt"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "kijiji-scraper",
+      "title": "Kijiji.ca Scraper: Autos, Real Estate & Classifieds",
+      "description": "Scrape Kijiji.ca listings from any search or ad URL: cars, real estate and every other category. Get price, location, phone number, specs, description and images, with full pagination. Export to JSON, CSV or Excel.",
+      "category": "Car & Vehicle Scrapers",
+      "categorySlug": "vehicle-scrapers",
+      "apifyUrl": "https://apify.com/fayoussef/kijiji-scraper?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/kijiji-scraper",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/kijiji-scraper.md",
+      "users": 79,
+      "users30Days": 7,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": [
+        {
+          "title": "Export apartments for rent in Ottawa from Kijiji",
+          "description": "Collects Ottawa apartment and condo rental ads from Kijiji.ca with rent, bedrooms, bathrooms, size, pets, parking, address and photos. Property managers benchmark rents with it; renters use it to see every listing at once.",
+          "url": "https://apify.com/fayoussef/kijiji-scraper/examples/ottawa-apartments-for-rent-kijiji?fpr=youssef",
+          "input": {
+            "start_urls": [
+              {
+                "url": "https://www.kijiji.ca/b-apartments-condos/ottawa/c37l1700185"
+              }
+            ],
+            "max_pages": 5
+          }
+        }
+      ]
+    },
+    {
       "slug": "autotrader-ca",
       "title": "AutoTrader.ca Price Drop Monitor & Car Scraper",
       "description": "Monitor AutoTrader Canada searches and get only new listings, price drops and sold cars since the last run, with price history. Schedule it daily. Or scrape every listing: price, VIN, mileage, specs and photos, plus an option to recover the VIN AutoTrader hides via Kijiji and CarGurus.",
@@ -644,9 +710,9 @@
       "websiteUrl": "https://automationbyexperts.com/apify/autotrader-ca",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/autotrader-ca.md",
       "users": 78,
-      "users30Days": 8,
-      "rating": 5,
-      "reviews": 2,
+      "users30Days": 6,
+      "rating": null,
+      "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": [
@@ -673,72 +739,6 @@
       ]
     },
     {
-      "slug": "kijiji-scraper",
-      "title": "Kijiji.ca Scraper: Autos, Real Estate & Classifieds",
-      "description": "Scrape Kijiji.ca listings from any search or ad URL: cars, real estate and every other category. Get price, location, phone number, specs, description and images, with full pagination. Export to JSON, CSV or Excel.",
-      "category": "Car & Vehicle Scrapers",
-      "categorySlug": "vehicle-scrapers",
-      "apifyUrl": "https://apify.com/fayoussef/kijiji-scraper?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/kijiji-scraper",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/kijiji-scraper.md",
-      "users": 77,
-      "users30Days": 6,
-      "rating": 5,
-      "reviews": 1,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": [
-        {
-          "title": "Export apartments for rent in Ottawa from Kijiji",
-          "description": "Collects Ottawa apartment and condo rental ads from Kijiji.ca with rent, bedrooms, bathrooms, size, pets, parking, address and photos. Property managers benchmark rents with it; renters use it to see every listing at once.",
-          "url": "https://apify.com/fayoussef/kijiji-scraper/examples/ottawa-apartments-for-rent-kijiji?fpr=youssef",
-          "input": {
-            "start_urls": [
-              {
-                "url": "https://www.kijiji.ca/b-apartments-condos/ottawa/c37l1700185"
-              }
-            ],
-            "max_pages": 5
-          }
-        }
-      ]
-    },
-    {
-      "slug": "bulk-text-to-speech",
-      "title": "Bulk Text to Speech: MP3 + SRT Subtitles | No API Key",
-      "description": "Convert texts or an Excel/CSV file into MP3 voiceovers with perfectly timed SRT/VTT subtitles. 322 neural voices in 75 languages, word-by-word TikTok captions, personalized messages from spreadsheet rows, and one merged file option. No API key needed.",
-      "category": "Bulk AI Tools",
-      "categorySlug": "ai-bulk-tools",
-      "apifyUrl": "https://apify.com/fayoussef/bulk-text-to-speech?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/bulk-text-to-speech",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bulk-text-to-speech.md",
-      "users": 74,
-      "users30Days": 19,
-      "rating": 0,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": [
-        {
-          "title": "Generate TikTok voiceovers with word by word captions",
-          "description": "Turns each script into an MP3 voiceover at 25 percent faster pace with a matching SRT where every word is its own cue, the format CapCut and Premiere use for animated captions. Paste 50 scripts and get 50 clips plus 50 subtitle files in one run, no ElevenLabs account needed.",
-          "url": "https://apify.com/fayoussef/bulk-text-to-speech/examples/tiktok-voiceovers-word-captions?fpr=youssef",
-          "input": {
-            "texts": [
-              "Three things nobody tells you before you start a side business. Number one: your first customer is probably someone you already know.",
-              "Stop scrolling. This is the only productivity tip that actually worked for me, and it takes ten seconds.",
-              "Here is how I plan my whole week in five minutes every Sunday night."
-            ],
-            "voice": "en-US-AvaMultilingualNeural",
-            "speed": "+25%",
-            "generateSubtitles": true,
-            "subtitleGranularity": "word",
-            "subtitleFormat": "srt"
-          }
-        }
-      ]
-    },
-    {
       "slug": "autotrader-co-za-scraper",
       "title": "AutoTrader South Africa Price Drop Monitor and Scraper",
       "description": "Track autotrader.co.za for new listings, price drops and sold cars, or scrape every listing with price, mileage, specs and dealer. Optional seller phone numbers. Schedule it and only the changes come back.",
@@ -749,7 +749,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/autotrader-co-za-scraper.md",
       "users": 50,
       "users30Days": 5,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -780,8 +780,8 @@
       "websiteUrl": "https://automationbyexperts.com/apify/geo-grid-local-rank-tracker",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/geo-grid-local-rank-tracker.md",
       "users": 47,
-      "users30Days": 12,
-      "rating": 0,
+      "users30Days": 10,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -813,9 +813,9 @@
       "apifyUrl": "https://apify.com/fayoussef/g2g-offer-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/g2g-offer-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/g2g-offer-scraper.md",
-      "users": 38,
+      "users": 39,
       "users30Days": 3,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -846,9 +846,9 @@
       "apifyUrl": "https://apify.com/fayoussef/ai-brand-visibility-tracker?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/ai-brand-visibility-tracker",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/ai-brand-visibility-tracker.md",
-      "users": 37,
-      "users30Days": 18,
-      "rating": 0,
+      "users": 38,
+      "users30Days": 17,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -883,6 +883,23 @@
       ]
     },
     {
+      "slug": "skroutz-scraper",
+      "title": "Skroutz Scraper: Greek Price Comparison, Offers & History",
+      "description": "Scrape Skroutz, Greece's largest price comparison site, plus Skroutz Cyprus, Bulgaria, Romania, Germany and Malta. Paste any category, brand, shop or search URL, or search by keyword, and get prices, ratings, specs, every shop's offer and daily price history.",
+      "category": "E-commerce & Marketplace Scrapers",
+      "categorySlug": "ecommerce-scrapers",
+      "apifyUrl": "https://apify.com/fayoussef/skroutz-scraper?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/skroutz-scraper",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/skroutz-scraper.md",
+      "users": 36,
+      "users30Days": 12,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": []
+    },
+    {
       "slug": "dealer-inventory-scraper",
       "title": "Car Dealer Website Inventory Scraper: VIN, Price & Stock",
       "description": "Scrape live vehicle inventory from any car dealership's own website, not a marketplace. Paste a dealer homepage and get every car at VIN level with price, mileage and trim. Auto-detects DealerOn, Dealer.com, Dealer Inspire and more. Tracks price drops and sold units.",
@@ -891,9 +908,9 @@
       "apifyUrl": "https://apify.com/fayoussef/dealer-inventory-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/dealer-inventory-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/dealer-inventory-scraper.md",
-      "users": 32,
+      "users": 34,
       "users30Days": 4,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -924,10 +941,10 @@
       "apifyUrl": "https://apify.com/fayoussef/xe-gr-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/xe-gr-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/xe-gr-scraper.md",
-      "users": 29,
-      "users30Days": 16,
-      "rating": 5,
-      "reviews": 1,
+      "users": 31,
+      "users30Days": 19,
+      "rating": null,
+      "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": [
@@ -1001,23 +1018,6 @@
       ]
     },
     {
-      "slug": "skroutz-scraper",
-      "title": "Skroutz Scraper: Greek Price Comparison, Offers & History",
-      "description": "Scrape Skroutz, Greece's largest price comparison site, plus Skroutz Cyprus, Bulgaria, Romania, Germany and Malta. Paste any category, brand, shop or search URL, or search by keyword, and get prices, ratings, specs, every shop's offer and daily price history.",
-      "category": "E-commerce & Marketplace Scrapers",
-      "categorySlug": "ecommerce-scrapers",
-      "apifyUrl": "https://apify.com/fayoussef/skroutz-scraper?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/skroutz-scraper",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/skroutz-scraper.md",
-      "users": 28,
-      "users30Days": 12,
-      "rating": 0,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": []
-    },
-    {
       "slug": "autotrader-au-scraper",
       "title": "AutoTrader Australia Scraper: Car Prices, Specs & Dealers",
       "description": "Scrape Autotrader Australia. Paste any autotrader.com.au search URL to export every vehicle: price, make, model, variant, year, odometer, transmission, fuel type, engine, ANCAP rating, dealer name/phone, GPS coordinates and photos. Pagination and AU proxies handled. Export to JSON, CSV or Excel.",
@@ -1028,7 +1028,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/autotrader-au-scraper.md",
       "users": 25,
       "users30Days": 0,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1057,10 +1057,10 @@
       "apifyUrl": "https://apify.com/fayoussef/rentfaster-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/rentfaster-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/rentfaster-scraper.md",
-      "users": 14,
+      "users": 15,
       "users30Days": 10,
-      "rating": 5,
-      "reviews": 1,
+      "rating": null,
+      "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": [
@@ -1089,44 +1089,13 @@
       "apifyUrl": "https://apify.com/fayoussef/rona-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/rona-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/rona-scraper.md",
-      "users": 14,
+      "users": 15,
       "users30Days": 7,
-      "rating": 5,
-      "reviews": 1,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": []
-    },
-    {
-      "slug": "pistonheads",
-      "title": "PistonHeads Scraper: UK Used, Classic & Performance Cars",
-      "description": "Our pistonheads.com scraper effortlessly gathers URLs from all pages and extracts detailed information from each listing card.",
-      "category": "Car & Vehicle Scrapers",
-      "categorySlug": "vehicle-scrapers",
-      "apifyUrl": "https://apify.com/fayoussef/pistonheads?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/pistonheads",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/pistonheads.md",
-      "users": 12,
-      "users30Days": 0,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
-      "useCases": [
-        {
-          "title": "Track Porsche 911s for sale on PistonHeads",
-          "description": "Reads PistonHeads search results for Porsche 911 and returns 30 plus fields per car: GBP price, year, mileage, engine, power, CO2, fuel economy, seller type and phone, and location. Schedule it weekly and you have a price index of the UK's most traded sports car.",
-          "url": "https://apify.com/fayoussef/pistonheads/examples/porsche-911-for-sale-uk?fpr=youssef",
-          "input": {
-            "start_urls": [
-              {
-                "url": "https://www.pistonheads.com/buy/search?make=porsche&model=911"
-              }
-            ],
-            "max_pages": 5
-          }
-        }
-      ]
+      "useCases": []
     },
     {
       "slug": "bike24-result-scraper",
@@ -1137,9 +1106,9 @@
       "apifyUrl": "https://apify.com/fayoussef/bike24-result-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/bike24-result-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bike24-result-scraper.md",
-      "users": 11,
+      "users": 12,
       "users30Days": 0,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1161,32 +1130,32 @@
       ]
     },
     {
-      "slug": "github-developer-leads",
-      "title": "GitHub Developer Lead Finder & Email Enricher",
-      "description": "Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B outreach.",
-      "category": "Lead Generation Actors",
-      "categorySlug": "lead-generation",
-      "apifyUrl": "https://apify.com/fayoussef/github-developer-leads?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/github-developer-leads",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/github-developer-leads.md",
-      "users": 10,
+      "slug": "pistonheads",
+      "title": "PistonHeads Scraper: UK Used, Classic & Performance Cars",
+      "description": "Our pistonheads.com scraper effortlessly gathers URLs from all pages and extracts detailed information from each listing card.",
+      "category": "Car & Vehicle Scrapers",
+      "categorySlug": "vehicle-scrapers",
+      "apifyUrl": "https://apify.com/fayoussef/pistonheads?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/pistonheads",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/pistonheads.md",
+      "users": 12,
       "users30Days": 0,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": [
         {
-          "title": "Find TypeScript developers in London with emails",
-          "description": "Searches GitHub for TypeScript developers located in London with more than 100 followers, mines their public commit history for a contactable email, and keeps only profiles where one was found. Each lead carries company, bio, top languages, stars earned and social links.",
-          "url": "https://apify.com/fayoussef/github-developer-leads/examples/typescript-developers-london-with-emails?fpr=youssef",
+          "title": "Track Porsche 911s for sale on PistonHeads",
+          "description": "Reads PistonHeads search results for Porsche 911 and returns 30 plus fields per car: GBP price, year, mileage, engine, power, CO2, fuel economy, seller type and phone, and location. Schedule it weekly and you have a price index of the UK's most traded sports car.",
+          "url": "https://apify.com/fayoussef/pistonheads/examples/porsche-911-for-sale-uk?fpr=youssef",
           "input": {
-            "searchType": "users",
-            "searchQuery": "language:TypeScript location:London followers:>100",
-            "maxItems": 200,
-            "extractEmails": true,
-            "onlyWithEmail": true,
-            "enrichStats": true
+            "start_urls": [
+              {
+                "url": "https://www.pistonheads.com/buy/search?make=porsche&model=911"
+              }
+            ],
+            "max_pages": 5
           }
         }
       ]
@@ -1200,9 +1169,9 @@
       "apifyUrl": "https://apify.com/fayoussef/smythstoys-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/smythstoys-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/smythstoys-scraper.md",
-      "users": 10,
-      "users30Days": 3,
-      "rating": 0,
+      "users": 11,
+      "users30Days": 4,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1226,48 +1195,35 @@
       ]
     },
     {
-      "slug": "centris-property-scraper",
-      "title": "Centris.ca Scraper: Quebec Real Estate Listings & Photos",
-      "description": "Scrape Centris.ca real estate listings into clean structured data: MLS number, price, full address, rooms, bedrooms, bathrooms, the full description and characteristics table, and every gallery image. Paste any Centris search URL, for sale or for rent, anywhere in Quebec. Fast and resumable.",
-      "category": "Real Estate Scrapers",
-      "categorySlug": "real-estate-scrapers",
-      "apifyUrl": "https://apify.com/fayoussef/centris-property-scraper?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/centris-property-scraper",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/centris-property-scraper.md",
-      "users": 9,
-      "users30Days": 1,
-      "rating": 0,
+      "slug": "github-developer-leads",
+      "title": "GitHub Developer Lead Finder & Email Enricher",
+      "description": "Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B outreach.",
+      "category": "Lead Generation Actors",
+      "categorySlug": "lead-generation",
+      "apifyUrl": "https://apify.com/fayoussef/github-developer-leads?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/github-developer-leads",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/github-developer-leads.md",
+      "users": 10,
+      "users30Days": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": [
         {
-          "title": "Export houses and condos for sale on Montreal Island",
-          "description": "Paginates through every Centris.ca for sale result on Montreal Island and opens each property page to capture MLS number, price, full address, rooms, bedrooms, bathrooms, the complete characteristics table and every gallery photo. Built for brokers, appraisers and investors.",
-          "url": "https://apify.com/fayoussef/centris-property-scraper/examples/montreal-houses-for-sale-centris?fpr=youssef",
+          "title": "Find TypeScript developers in London with emails",
+          "description": "Searches GitHub for TypeScript developers located in London with more than 100 followers, mines their public commit history for a contactable email, and keeps only profiles where one was found. Each lead carries company, bio, top languages, stars earned and social links.",
+          "url": "https://apify.com/fayoussef/github-developer-leads/examples/typescript-developers-london-with-emails?fpr=youssef",
           "input": {
-            "searchUrl": "https://www.centris.ca/en/properties~for-sale~montreal-island",
-            "maxResults": 300
+            "searchType": "users",
+            "searchQuery": "language:TypeScript location:London followers:>100",
+            "maxItems": 200,
+            "extractEmails": true,
+            "onlyWithEmail": true,
+            "enrichStats": true
           }
         }
       ]
-    },
-    {
-      "slug": "kijiji-business-leads",
-      "title": "Kijiji Dealer & Business Leads: Phones, Websites, Addresses",
-      "description": "Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address, active ad count and sample listings. Businesses only, private sellers skipped.",
-      "category": "Lead Generation Actors",
-      "categorySlug": "lead-generation",
-      "apifyUrl": "https://apify.com/fayoussef/kijiji-business-leads?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/kijiji-business-leads",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/kijiji-business-leads.md",
-      "users": 9,
-      "users30Days": 2,
-      "rating": 0,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": []
     },
     {
       "slug": "canada-car-scraper",
@@ -1278,9 +1234,9 @@
       "apifyUrl": "https://apify.com/fayoussef/canada-car-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/canada-car-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/canada-car-scraper.md",
-      "users": 8,
+      "users": 9,
       "users30Days": 4,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1310,6 +1266,50 @@
       ]
     },
     {
+      "slug": "centris-property-scraper",
+      "title": "Centris.ca Scraper: Quebec Real Estate Listings & Photos",
+      "description": "Scrape Centris.ca real estate listings into clean structured data: MLS number, price, full address, rooms, bedrooms, bathrooms, the full description and characteristics table, and every gallery image. Paste any Centris search URL, for sale or for rent, anywhere in Quebec. Fast and resumable.",
+      "category": "Real Estate Scrapers",
+      "categorySlug": "real-estate-scrapers",
+      "apifyUrl": "https://apify.com/fayoussef/centris-property-scraper?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/centris-property-scraper",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/centris-property-scraper.md",
+      "users": 9,
+      "users30Days": 1,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": [
+        {
+          "title": "Export houses and condos for sale on Montreal Island",
+          "description": "Paginates through every Centris.ca for sale result on Montreal Island and opens each property page to capture MLS number, price, full address, rooms, bedrooms, bathrooms, the complete characteristics table and every gallery photo. Built for brokers, appraisers and investors.",
+          "url": "https://apify.com/fayoussef/centris-property-scraper/examples/montreal-houses-for-sale-centris?fpr=youssef",
+          "input": {
+            "searchUrl": "https://www.centris.ca/en/properties~for-sale~montreal-island",
+            "maxResults": 300
+          }
+        }
+      ]
+    },
+    {
+      "slug": "kijiji-business-leads",
+      "title": "Kijiji Dealer & Business Leads: Phones, Websites, Addresses",
+      "description": "Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address, active ad count and sample listings. Businesses only, private sellers skipped.",
+      "category": "Lead Generation Actors",
+      "categorySlug": "lead-generation",
+      "apifyUrl": "https://apify.com/fayoussef/kijiji-business-leads?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/kijiji-business-leads",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/kijiji-business-leads.md",
+      "users": 9,
+      "users30Days": 2,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": []
+    },
+    {
       "slug": "luma-events-scraper",
       "title": "Luma Events Scraper: New Event Alerts & Organizer Leads",
       "description": "Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles. Webhook or Telegram alerts. Also exports dates, venues with GPS, ticket prices and guest counts.",
@@ -1320,7 +1320,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/luma-events-scraper.md",
       "users": 8,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1351,7 +1351,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/naukrigulf-scraper.md",
       "users": 7,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1386,7 +1386,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bulk-ai-translator.md",
       "users": 5,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1403,7 +1403,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/dealer-reputation-monitor.md",
       "users": 5,
       "users30Days": 2,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1420,7 +1420,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/llms-txt-generator.md",
       "users": 5,
       "users30Days": 2,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1438,39 +1438,6 @@
       ]
     },
     {
-      "slug": "podcast-guest-finder",
-      "title": "Podcast Scraper for Guest Booking: Shows & Host Emails",
-      "description": "Find podcasts that book guests, with the host's contact email. Search any niche across Apple Podcasts, keep active, guest-friendly shows with a public email, and let scheduled runs return only NEW shows. A podcast guest booking and PR outreach list builder. No login, no API keys.",
-      "category": "Lead Generation Actors",
-      "categorySlug": "lead-generation",
-      "apifyUrl": "https://apify.com/fayoussef/podcast-guest-finder?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/podcast-guest-finder",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/podcast-guest-finder.md",
-      "users": 5,
-      "users30Days": 3,
-      "rating": 0,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": [
-        {
-          "title": "Find B2B SaaS podcasts with host emails",
-          "description": "Searches Apple Podcasts for shows about B2B SaaS and startup founders, keeps only those that published in the last 90 days and expose a host or owner email in their RSS feed, and returns a pitch ready list with show name, episode count, categories and the contact address.",
-          "url": "https://apify.com/fayoussef/podcast-guest-finder/examples/b2b-saas-podcasts-with-host-emails?fpr=youssef",
-          "input": {
-            "keywords": [
-              "B2B SaaS",
-              "startup founders"
-            ],
-            "requireEmail": true,
-            "activeWithinDays": 90,
-            "country": "US",
-            "maxPodcasts": 100
-          }
-        }
-      ]
-    },
-    {
       "slug": "plot-gr-scraper",
       "title": "Plot.gr Scraper: Greek Real Estate Listings with Agent Phones",
       "description": "Scrape plot.gr property listings in Greece: apartments, houses, land and commercial, for sale or rent. Prices, area, bedrooms, coordinates, photos and the agent's phone, email and website. Filter by area, price and size.",
@@ -1479,9 +1446,9 @@
       "apifyUrl": "https://apify.com/fayoussef/plot-gr-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/plot-gr-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/plot-gr-scraper.md",
-      "users": 4,
-      "users30Days": 2,
-      "rating": 0,
+      "users": 5,
+      "users30Days": 3,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1506,70 +1473,34 @@
       ]
     },
     {
-      "slug": "brand-abuse-counterfeit-detector",
-      "title": "Brand Protection: Fake Shop, Counterfeit & Typosquat Finder",
-      "description": "Find fake webshops, counterfeit marketplace listings, typosquatted domains and impersonation profiles abusing your brand. AI classifies every hit, scores the risk, saves a dated page snapshot as takedown evidence, and tells you which report to file. No API key needed.",
-      "category": "Price & Brand Monitoring",
-      "categorySlug": "price-monitoring",
-      "apifyUrl": "https://apify.com/fayoussef/brand-abuse-counterfeit-detector?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/brand-abuse-counterfeit-detector",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/brand-abuse-counterfeit-detector.md",
-      "users": 3,
-      "users30Days": 2,
-      "rating": 0,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": []
-    },
-    {
-      "slug": "clinical-trials-intelligence",
-      "title": "Clinical Trials Scraper: ClinicalTrials.gov Data & Monitor",
-      "description": "Scrape clinical trials from ClinicalTrials.gov via the official v2 API. Search 500,000+ studies by condition, sponsor, drug, phase, status and location, get 40+ fields per trial, monitor competitor pipelines for new trials and status changes, and extract investigator contacts. No API key.",
+      "slug": "podcast-guest-finder",
+      "title": "Podcast Scraper for Guest Booking: Shows & Host Emails",
+      "description": "Find podcasts that book guests, with the host's contact email. Search any niche across Apple Podcasts, keep active, guest-friendly shows with a public email, and let scheduled runs return only NEW shows. A podcast guest booking and PR outreach list builder. No login, no API keys.",
       "category": "Lead Generation Actors",
       "categorySlug": "lead-generation",
-      "apifyUrl": "https://apify.com/fayoussef/clinical-trials-intelligence?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/clinical-trials-intelligence",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/clinical-trials-intelligence.md",
-      "users": 3,
-      "users30Days": 0,
-      "rating": 0,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": []
-    },
-    {
-      "slug": "clutch-ca-scraper",
-      "title": "Clutch.ca Car Scraper: Used Car Prices, VIN & Carfax",
-      "description": "Scrape used cars from Clutch.ca, Canada's online car retailer. Filter by make, model, price, biweekly or monthly payment, year, mileage, body, fuel, features, colour and seats. Export price, discount, VIN, specs, Carfax link, accident history and photos.",
-      "category": "Car & Vehicle Scrapers",
-      "categorySlug": "vehicle-scrapers",
-      "apifyUrl": "https://apify.com/fayoussef/clutch-ca-scraper?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/clutch-ca-scraper",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/clutch-ca-scraper.md",
-      "users": 3,
-      "users30Days": 0,
-      "rating": 0,
+      "apifyUrl": "https://apify.com/fayoussef/podcast-guest-finder?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/podcast-guest-finder",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/podcast-guest-finder.md",
+      "users": 5,
+      "users30Days": 3,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": [
         {
-          "title": "Find used Toyota RAV4s for sale on Clutch in Ontario",
-          "description": "Export every used Toyota RAV4 listed on Clutch.ca in Ontario, cheapest first: price, sale discount, VIN, mileage, trim, AWD or FWD, accident history, owners, Carfax link and photos. Schedule it to track RAV4 price drops across Toronto, Ottawa and the rest of Ontario.",
-          "url": "https://apify.com/fayoussef/clutch-ca-scraper/examples/toyota-rav4-used-ontario?fpr=youssef",
+          "title": "Find B2B SaaS podcasts with host emails",
+          "description": "Searches Apple Podcasts for shows about B2B SaaS and startup founders, keeps only those that published in the last 90 days and expose a host or owner email in their RSS feed, and returns a pitch ready list with show name, episode count, categories and the contact address.",
+          "url": "https://apify.com/fayoussef/podcast-guest-finder/examples/b2b-saas-podcasts-with-host-emails?fpr=youssef",
           "input": {
-            "province": "ON",
-            "makes": [
-              "Toyota"
+            "keywords": [
+              "B2B SaaS",
+              "startup founders"
             ],
-            "models": [
-              "RAV4"
-            ],
-            "sort_by": "price_asc",
-            "include_details": true,
-            "max_items": 100
+            "requireEmail": true,
+            "activeWithinDays": 90,
+            "country": "US",
+            "maxPodcasts": 100
           }
         }
       ]
@@ -1583,9 +1514,9 @@
       "apifyUrl": "https://apify.com/fayoussef/spiti24-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/spiti24-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/spiti24-scraper.md",
-      "users": 3,
-      "users30Days": 3,
-      "rating": 0,
+      "users": 4,
+      "users30Days": 4,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1610,6 +1541,75 @@
       ]
     },
     {
+      "slug": "brand-abuse-counterfeit-detector",
+      "title": "Brand Protection: Fake Shop, Counterfeit & Typosquat Finder",
+      "description": "Find fake webshops, counterfeit marketplace listings, typosquatted domains and impersonation profiles abusing your brand. AI classifies every hit, scores the risk, saves a dated page snapshot as takedown evidence, and tells you which report to file. No API key needed.",
+      "category": "Price & Brand Monitoring",
+      "categorySlug": "price-monitoring",
+      "apifyUrl": "https://apify.com/fayoussef/brand-abuse-counterfeit-detector?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/brand-abuse-counterfeit-detector",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/brand-abuse-counterfeit-detector.md",
+      "users": 3,
+      "users30Days": 2,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": []
+    },
+    {
+      "slug": "clinical-trials-intelligence",
+      "title": "Clinical Trials Scraper: ClinicalTrials.gov Data & Monitor",
+      "description": "Scrape clinical trials from ClinicalTrials.gov via the official v2 API. Search 500,000+ studies by condition, sponsor, drug, phase, status and location, get 40+ fields per trial, monitor competitor pipelines for new trials and status changes, and extract investigator contacts. No API key.",
+      "category": "Lead Generation Actors",
+      "categorySlug": "lead-generation",
+      "apifyUrl": "https://apify.com/fayoussef/clinical-trials-intelligence?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/clinical-trials-intelligence",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/clinical-trials-intelligence.md",
+      "users": 3,
+      "users30Days": 0,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": []
+    },
+    {
+      "slug": "clutch-ca-scraper",
+      "title": "Clutch.ca Car Scraper: Used Car Prices, VIN & Carfax",
+      "description": "Scrape used cars from Clutch.ca, Canada's online car retailer. Filter by make, model, price, biweekly or monthly payment, year, mileage, body, fuel, features, colour and seats. Export price, discount, VIN, specs, Carfax link, accident history and photos.",
+      "category": "Car & Vehicle Scrapers",
+      "categorySlug": "vehicle-scrapers",
+      "apifyUrl": "https://apify.com/fayoussef/clutch-ca-scraper?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/clutch-ca-scraper",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/clutch-ca-scraper.md",
+      "users": 3,
+      "users30Days": 0,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": [
+        {
+          "title": "Find used Toyota RAV4s for sale on Clutch in Ontario",
+          "description": "Export every used Toyota RAV4 listed on Clutch.ca in Ontario, cheapest first: price, sale discount, VIN, mileage, trim, AWD or FWD, accident history, owners, Carfax link and photos. Schedule it to track RAV4 price drops across Toronto, Ottawa and the rest of Ontario.",
+          "url": "https://apify.com/fayoussef/clutch-ca-scraper/examples/toyota-rav4-used-ontario?fpr=youssef",
+          "input": {
+            "province": "ON",
+            "makes": [
+              "Toyota"
+            ],
+            "models": [
+              "RAV4"
+            ],
+            "sort_by": "price_asc",
+            "include_details": true,
+            "max_items": 100
+          }
+        }
+      ]
+    },
+    {
       "slug": "11888-gr-scraper",
       "title": "11888.gr Scraper: Greek Business Phones, Emails & Websites",
       "description": "Scrape Greek businesses from the 11888.gr Yellow Pages by category and place: name, phones, mobile, email, website, address, GPS and WhatsApp/Viber. Search in English or Greek, or paste 11888.gr URLs. Export to JSON, CSV or Excel for B2B leads.",
@@ -1620,7 +1620,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/11888-gr-scraper.md",
       "users": 2,
       "users30Days": 2,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1668,7 +1668,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/ai-account-watch.md",
       "users": 2,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1685,7 +1685,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/amazon-bestsellers-tracker.md",
       "users": 2,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1702,7 +1702,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/business-license-feed.md",
       "users": 2,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1719,7 +1719,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/business-youtube-channel-finder.md",
       "users": 2,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1754,7 +1754,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/canada-vin-report.md",
       "users": 2,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1771,7 +1771,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/dataset-diff.md",
       "users": 2,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1788,24 +1788,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/eu-vat-compliance-monitor.md",
       "users": 2,
       "users30Days": 1,
-      "rating": 0,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": []
-    },
-    {
-      "slug": "indomio-gr-scraper",
-      "title": "Indomio.gr Scraper: Greek Property Listings with Agency Phones",
-      "description": "Scrape Indomio.gr property listings in Greece: apartments, houses, land and commercial for sale or rent. Prices, sqm, GPS, photos and agency phones. Filter by area and price.",
-      "category": "Real Estate Scrapers",
-      "categorySlug": "real-estate-scrapers",
-      "apifyUrl": "https://apify.com/fayoussef/indomio-gr-scraper?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/indomio-gr-scraper",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/indomio-gr-scraper.md",
-      "users": 2,
-      "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1822,7 +1805,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/license-roster-monitor.md",
       "users": 2,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1839,7 +1822,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/map-violation-monitor.md",
       "users": 2,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1856,7 +1839,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/multi-marketplace-price-checker.md",
       "users": 2,
       "users30Days": 0,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1873,7 +1856,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/saas-price-hike-monitor.md",
       "users": 2,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1912,7 +1895,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/spitogatos-cy-scraper.md",
       "users": 2,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1946,7 +1929,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/usda-report-watcher.md",
       "users": 2,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -1984,10 +1967,10 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/website-change-monitor.md",
       "users": 2,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": false,
+      "agenticPayments": true,
       "useCases": []
     },
     {
@@ -2001,7 +1984,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/xe-gr-price-drop-radar.md",
       "users": 2,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -2040,7 +2023,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bazaraki-scraper.md",
       "users": 1,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -2073,8 +2056,8 @@
       "websiteUrl": "https://automationbyexperts.com/apify/coches-net-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/coches-net-scraper.md",
       "users": 1,
-      "users30Days": 1,
-      "rating": 0,
+      "users30Days": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -2109,7 +2092,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/company-domain-to-job-postings.md",
       "users": 1,
       "users30Days": 0,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -2144,7 +2127,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/fotocasa-scraper.md",
       "users": 1,
       "users30Days": 0,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -2167,6 +2150,23 @@
       ]
     },
     {
+      "slug": "indomio-gr-scraper",
+      "title": "Indomio.gr Scraper: Greek Property Listings with Agency Phones",
+      "description": "Scrape Indomio.gr property listings in Greece: apartments, houses, land and commercial for sale or rent. Prices, sqm, GPS, photos and agency phones. Filter by area and price.",
+      "category": "Real Estate Scrapers",
+      "categorySlug": "real-estate-scrapers",
+      "apifyUrl": "https://apify.com/fayoussef/indomio-gr-scraper?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/indomio-gr-scraper",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/indomio-gr-scraper.md",
+      "users": 1,
+      "users30Days": 1,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": []
+    },
+    {
       "slug": "invoice-utility-bill-extractor",
       "title": "Invoice & Utility Bill Data Extractor: Totals, kWh, Line Items",
       "description": "Bulk extract vendor, dates, totals, tax, kWh and line items from invoice and utility bill PDFs and photos. Auto-detects each document, runs one or several AI models, checks the arithmetic and flags what to review.",
@@ -2177,7 +2177,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/invoice-utility-bill-extractor.md",
       "users": 1,
       "users30Days": 1,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -2212,7 +2212,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/tennis-abstract-scraper.md",
       "users": 1,
       "users30Days": 0,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
@@ -2241,7 +2241,7 @@
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/xo-gr-scraper.md",
       "users": 1,
       "users30Days": 0,
-      "rating": 0,
+      "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
