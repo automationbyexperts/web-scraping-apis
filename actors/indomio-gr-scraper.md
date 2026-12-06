@@ -13,7 +13,11 @@
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/indomio-gr-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-11-30 |
+| Catalog updated | 2026-12-06 |
+
+## What you can do with Indomio.gr Scraper: Greek Property Listings with Agency Phones
+
+- **[Athens apartments for rent with agency phones](https://apify.com/fayoussef/indomio-gr-scraper/examples/athens-apartments-for-rent-agency-phones?fpr=youssef)**: Apartments for rent in Athens Center from Indomio.gr with monthly rent, sqm, bedrooms, GPS, photos and the agency's phone number. Fast mode, English output.
 
 ## How to use Indomio.gr Scraper: Greek Property Listings with Agency Phones
 
@@ -25,10 +29,19 @@
 
 ### Example input
 
-Open the input form on the Store page to see every field. An empty input runs the defaults.
-
 ```json
-{}
+{
+  "offer_type": "rent",
+  "property_types": [
+    "apartment"
+  ],
+  "locations": [
+    "Athens Center"
+  ],
+  "language": "en",
+  "max_items": 50,
+  "include_details": false
+}
 ```
 
 ### Python
@@ -41,7 +54,12 @@ pip install apify-client
 from apify_client import ApifyClient
 
 client = ApifyClient("<YOUR_APIFY_TOKEN>")
-run_input = {}
+run_input = {'offer_type': 'rent',
+ 'property_types': ['apartment'],
+ 'locations': ['Athens Center'],
+ 'language': 'en',
+ 'max_items': 50,
+ 'include_details': False}
 run = client.actor("fayoussef/indomio-gr-scraper").call(run_input=run_input)
 
 for item in client.dataset(run["defaultDatasetId"]).iterate_items():
@@ -58,7 +76,18 @@ npm install apify-client
 import { ApifyClient } from 'apify-client';
 
 const client = new ApifyClient({ token: '<YOUR_APIFY_TOKEN>' });
-const input = {};
+const input = {
+  "offer_type": "rent",
+  "property_types": [
+    "apartment"
+  ],
+  "locations": [
+    "Athens Center"
+  ],
+  "language": "en",
+  "max_items": 50,
+  "include_details": false
+};
 const run = await client.actor('fayoussef/indomio-gr-scraper').call(input);
 const { items } = await client.dataset(run.defaultDatasetId).listItems();
 console.log(items);
@@ -69,7 +98,7 @@ console.log(items);
 ```bash
 curl -X POST "https://api.apify.com/v2/acts/fayoussef~indomio-gr-scraper/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
   -H "Content-Type: application/json" \
-  -d '{}'
+  -d '{"offer_type": "rent", "property_types": ["apartment"], "locations": ["Athens Center"], "language": "en", "max_items": 50, "include_details": false}'
 ```
 
 ### From AI agents (MCP)

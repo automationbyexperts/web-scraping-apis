@@ -2,7 +2,7 @@
 
 15 ready-to-run lead generation actors on Apify, built and maintained by Youssef Farhan. Verified business contacts, newly licensed businesses, buying-intent posts and PR leads. Each one runs in the cloud with no code and exports to JSON, CSV or Excel.
 
-Updated 2026-11-30.
+Updated 2026-12-06.
 
 | Actor | What it does | Example use cases | Guide |
 |---|---|---|---|
@@ -19,8 +19,8 @@ Updated 2026-11-30.
 | [AI Account Watch: Custom Sales Trigger Alerts](https://apify.com/fayoussef/ai-account-watch?fpr=youssef) | Watch a list of companies and get alerted when one does what you describe in plain English: raises funding, hires a CMO, opens a location, gets sued. AI reads fresh... | - | [Guide](../actors/ai-account-watch.md) |
 | [New Business License Feed: Fresh Openings by City](https://apify.com/fayoussef/business-license-feed?fpr=youssef) | Every business, food, liquor and trade license newly issued in Chicago, Los Angeles, New York, Seattle and New Orleans, filtered to the trades you sell to, with only... | - | [Guide](../actors/business-license-feed.md) |
 | [Business YouTube Channel Finder: Subscribers & Activity](https://apify.com/fayoussef/business-youtube-channel-finder?fpr=youssef) | Find the YouTube channel of any business from its website, name or a Google Maps dataset. Get subscribers, videos, views, join date, latest upload and socials, verified... | [Find YouTube channels of plumbing and HVAC companies](https://apify.com/fayoussef/business-youtube-channel-finder/examples/home-services-youtube-channels?fpr=youssef) | [Guide](../actors/business-youtube-channel-finder.md) |
-| [Hiring Signal Alerts: New Jobs at Companies You Watch](https://apify.com/fayoussef/company-domain-to-job-postings?fpr=youssef) | Watch a list of company domains and get alerted when they post a new job matching your keywords. Finds each company's Greenhouse, Lever, Ashby, Recruitee... | [Pull remote jobs from a list of company domains](https://apify.com/fayoussef/company-domain-to-job-postings/examples/remote-jobs-from-a-prospect-list?fpr=youssef) | [Guide](../actors/company-domain-to-job-postings.md) |
 | [Greek Business Leads: New Business Alerts from XO.gr](https://apify.com/fayoussef/xo-gr-scraper?fpr=youssef) | Get Greek business leads from xo.gr (Chrysos Odigos, the Greek Yellow Pages) by category and place, and get alerted when new businesses appear. Phones, mobile, email... | [Lawyers in Athens with phones, emails and websites](https://apify.com/fayoussef/xo-gr-scraper/examples/lawyers-athens-phones-websites?fpr=youssef)<br>[Ηλεκτρολόγοι στη Θεσσαλονίκη με τηλέφωνα και email](https://apify.com/fayoussef/xo-gr-scraper/examples/ilektrologoi-thessaloniki?fpr=youssef) | [Guide](../actors/xo-gr-scraper.md) |
+| [Hiring Signal Alerts: New Jobs at Companies You Watch](https://apify.com/fayoussef/company-domain-to-job-postings?fpr=youssef) | Watch a list of company domains and get alerted when they post a new job matching your keywords. Finds each company's Greenhouse, Lever, Ashby, Recruitee... | [Pull remote jobs from a list of company domains](https://apify.com/fayoussef/company-domain-to-job-postings/examples/remote-jobs-from-a-prospect-list?fpr=youssef) | [Guide](../actors/company-domain-to-job-postings.md) |
 
 ## Other categories
 

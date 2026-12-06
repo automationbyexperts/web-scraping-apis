@@ -582,6 +582,25 @@
       }
     }
   ],
+  "indomio-gr-scraper": [
+    {
+      "name": "athens-apartments-for-rent-agency-phones",
+      "title": "Athens apartments for rent with agency phones",
+      "description": "Apartments for rent in Athens Center from Indomio.gr with monthly rent, sqm, bedrooms, GPS, photos and the agency's phone number. Fast mode, English output.",
+      "input": {
+        "offer_type": "rent",
+        "property_types": [
+          "apartment"
+        ],
+        "locations": [
+          "Athens Center"
+        ],
+        "language": "en",
+        "max_items": 50,
+        "include_details": false
+      }
+    }
+  ],
   "invoice-utility-bill-extractor": [
     {
       "name": "extract-supplier-invoices-pdf-to-spreadsheet",
