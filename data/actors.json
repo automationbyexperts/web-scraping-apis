@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "source": "https://github.com/automationbyexperts/web-scraping-apis",
   "author": {
     "name": "Youssef Farhan",
@@ -59,8 +59,8 @@
       "apifyUrl": "https://apify.com/fayoussef/bulk-llm-runner?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/bulk-llm-runner",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bulk-llm-runner.md",
-      "users": 885,
-      "users30Days": 70,
+      "users": 901,
+      "users30Days": 82,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -94,8 +94,8 @@
       "apifyUrl": "https://apify.com/fayoussef/bulk-ai-image-generator?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/bulk-ai-image-generator",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bulk-ai-image-generator.md",
-      "users": 799,
-      "users30Days": 109,
+      "users": 808,
+      "users30Days": 104,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -166,7 +166,7 @@
       "apifyUrl": "https://apify.com/fayoussef/spitogatos-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/spitogatos-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/spitogatos-scraper.md",
-      "users": 379,
+      "users": 380,
       "users30Days": 49,
       "rating": null,
       "reviews": 0,
@@ -240,8 +240,8 @@
       "apifyUrl": "https://apify.com/fayoussef/journalist-request-finder?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/journalist-request-finder",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/journalist-request-finder.md",
-      "users": 375,
-      "users30Days": 214,
+      "users": 376,
+      "users30Days": 218,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -297,8 +297,8 @@
       "apifyUrl": "https://apify.com/fayoussef/autotrader-canada?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/autotrader-canada",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/autotrader-canada.md",
-      "users": 358,
-      "users30Days": 28,
+      "users": 361,
+      "users30Days": 29,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -350,7 +350,7 @@
       "websiteUrl": "https://automationbyexperts.com/apify/wallapop-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/wallapop-scraper.md",
       "users": 238,
-      "users30Days": 49,
+      "users30Days": 46,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -434,7 +434,7 @@
       "websiteUrl": "https://automationbyexperts.com/apify/whop-clipping-campaigns-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/whop-clipping-campaigns-scraper.md",
       "users": 165,
-      "users30Days": 29,
+      "users30Days": 28,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -479,8 +479,8 @@
       "apifyUrl": "https://apify.com/fayoussef/bulk-text-to-speech?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/bulk-text-to-speech",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bulk-text-to-speech.md",
-      "users": 126,
-      "users30Days": 45,
+      "users": 134,
+      "users30Days": 51,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -514,7 +514,7 @@
       "apifyUrl": "https://apify.com/fayoussef/cargurus-listings-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/cargurus-listings-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/cargurus-listings-scraper.md",
-      "users": 122,
+      "users": 127,
       "users30Days": 27,
       "rating": null,
       "reviews": 0,
@@ -545,6 +545,34 @@
             "sortType": "DEAL_SCORE",
             "sortDirection": "DESC",
             "maxPages": 5
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seo-geo-aeo-audit",
+      "title": "SEO Audit + AI Crawler Check: SEO, GEO & AEO Score",
+      "description": "SEO audit and AI crawler checker in one run. See what GPTBot, ClaudeBot and PerplexityBot really receive, check robots.txt and llms.txt, validate schema, hreflang and broken links, and get 0-100 SEO, GEO and AEO scores per page with a fix list and HTML report. No API keys.",
+      "category": "SEO & AI Visibility",
+      "categorySlug": "seo-ai-visibility",
+      "apifyUrl": "https://apify.com/fayoussef/seo-geo-aeo-audit?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/seo-geo-aeo-audit",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/seo-geo-aeo-audit.md",
+      "users": 108,
+      "users30Days": 23,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": [
+        {
+          "title": "Audit a website for AI search readiness",
+          "description": "Crawls the homepage and the 25 most important pages, runs 45 plus checks and scores the site 0 to 100 for classic SEO, GEO (visibility in ChatGPT, Perplexity and Gemini answers) and AEO (featured snippets). Returns a prioritised issue list and a self contained HTML report.",
+          "url": "https://apify.com/fayoussef/seo-geo-aeo-audit/examples/ai-search-readiness-audit?fpr=youssef",
+          "input": {
+            "websiteUrl": "https://books.toscrape.com",
+            "maxPages": 25,
+            "includeHtmlReport": true
           }
         }
       ]
@@ -611,34 +639,6 @@
       ]
     },
     {
-      "slug": "seo-geo-aeo-audit",
-      "title": "SEO Audit + AI Crawler Check: SEO, GEO & AEO Score",
-      "description": "SEO audit and AI crawler checker in one run. See what GPTBot, ClaudeBot and PerplexityBot really receive, check robots.txt and llms.txt, validate schema, hreflang and broken links, and get 0-100 SEO, GEO and AEO scores per page with a fix list and HTML report. No API keys.",
-      "category": "SEO & AI Visibility",
-      "categorySlug": "seo-ai-visibility",
-      "apifyUrl": "https://apify.com/fayoussef/seo-geo-aeo-audit?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/seo-geo-aeo-audit",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/seo-geo-aeo-audit.md",
-      "users": 107,
-      "users30Days": 22,
-      "rating": null,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": [
-        {
-          "title": "Audit a website for AI search readiness",
-          "description": "Crawls the homepage and the 25 most important pages, runs 45 plus checks and scores the site 0 to 100 for classic SEO, GEO (visibility in ChatGPT, Perplexity and Gemini answers) and AEO (featured snippets). Returns a prioritised issue list and a self contained HTML report.",
-          "url": "https://apify.com/fayoussef/seo-geo-aeo-audit/examples/ai-search-readiness-audit?fpr=youssef",
-          "input": {
-            "websiteUrl": "https://books.toscrape.com",
-            "maxPages": 25,
-            "includeHtmlReport": true
-          }
-        }
-      ]
-    },
-    {
       "slug": "fnac-data-scraping",
       "title": "Fnac.com Scraper: Products, Prices, EAN, Stock & Reviews",
       "description": "Scrape fnac.com products from any search, category or product URL, or by keyword with brand, category, price, seller and stock filters. Get price, list price, discount, EAN, SKU, brand, stock, marketplace sellers, ratings, reviews, specs and images. No API key needed.",
@@ -678,8 +678,8 @@
       "apifyUrl": "https://apify.com/fayoussef/kijiji-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/kijiji-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/kijiji-scraper.md",
-      "users": 80,
-      "users30Days": 7,
+      "users": 81,
+      "users30Days": 8,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -709,8 +709,8 @@
       "apifyUrl": "https://apify.com/fayoussef/autotrader-ca?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/autotrader-ca",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/autotrader-ca.md",
-      "users": 78,
-      "users30Days": 5,
+      "users": 79,
+      "users30Days": 4,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -780,7 +780,7 @@
       "websiteUrl": "https://automationbyexperts.com/apify/geo-grid-local-rank-tracker",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/geo-grid-local-rank-tracker.md",
       "users": 51,
-      "users30Days": 11,
+      "users30Days": 10,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -813,8 +813,8 @@
       "apifyUrl": "https://apify.com/fayoussef/skroutz-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/skroutz-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/skroutz-scraper.md",
-      "users": 42,
-      "users30Days": 15,
+      "users": 44,
+      "users30Days": 16,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -830,8 +830,8 @@
       "apifyUrl": "https://apify.com/fayoussef/g2g-offer-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/g2g-offer-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/g2g-offer-scraper.md",
-      "users": 40,
-      "users30Days": 2,
+      "users": 41,
+      "users30Days": 3,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -863,8 +863,8 @@
       "apifyUrl": "https://apify.com/fayoussef/ai-brand-visibility-tracker?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/ai-brand-visibility-tracker",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/ai-brand-visibility-tracker.md",
-      "users": 38,
-      "users30Days": 9,
+      "users": 39,
+      "users30Days": 10,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -908,8 +908,8 @@
       "apifyUrl": "https://apify.com/fayoussef/dealer-inventory-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/dealer-inventory-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/dealer-inventory-scraper.md",
-      "users": 36,
-      "users30Days": 3,
+      "users": 38,
+      "users30Days": 4,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -941,7 +941,7 @@
       "apifyUrl": "https://apify.com/fayoussef/xe-gr-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/xe-gr-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/xe-gr-scraper.md",
-      "users": 33,
+      "users": 34,
       "users30Days": 19,
       "rating": null,
       "reviews": 0,
@@ -1130,6 +1130,46 @@
       ]
     },
     {
+      "slug": "canada-car-scraper",
+      "title": "Canada Car Scraper: AutoTrader.ca, Kijiji, CarGurus & Carpages",
+      "description": "Search AutoTrader.ca, Kijiji and CarGurus.ca at once, plus Carpages.ca if you choose, with one filter form. Duplicates are merged into one row per car, with VIN, each site's price and link, the price gap, CarGurus deal rating and market value, dealer phone and private sellers.",
+      "category": "Car & Vehicle Scrapers",
+      "categorySlug": "vehicle-scrapers",
+      "apifyUrl": "https://apify.com/fayoussef/canada-car-scraper?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/canada-car-scraper",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/canada-car-scraper.md",
+      "users": 12,
+      "users30Days": 6,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": [
+        {
+          "title": "Compare used Toyota RAV4 prices across 3 sites in Toronto",
+          "description": "Search AutoTrader.ca, Kijiji and CarGurus.ca at once for used Toyota RAV4s (2019 and newer) within 50 km of downtown Toronto. Each car is one row, with its VIN, the price on every site, the price gap, CarGurus deal rating and market value, and the dealer's phone.",
+          "url": "https://apify.com/fayoussef/canada-car-scraper/examples/used-toyota-rav4-prices-toronto?fpr=youssef",
+          "input": {
+            "vehicles": [
+              "Toyota RAV4"
+            ],
+            "postal_code": "M5V 3L9",
+            "radius_km": 50,
+            "condition": "used",
+            "seller_type": "any",
+            "year_from": 2019,
+            "max_results": 100,
+            "sort_by": "newest",
+            "sources": [
+              "autotrader",
+              "kijiji",
+              "cargurus"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "slug": "pistonheads",
       "title": "PistonHeads Scraper: UK Used, Classic & Performance Cars",
       "description": "Our pistonheads.com scraper effortlessly gathers URLs from all pages and extracts detailed information from each listing card.",
@@ -1190,46 +1230,6 @@
             "includeDetails": true,
             "includeStock": false,
             "maxConcurrency": 3
-          }
-        }
-      ]
-    },
-    {
-      "slug": "canada-car-scraper",
-      "title": "Canada Car Scraper: AutoTrader.ca, Kijiji, CarGurus & Carpages",
-      "description": "Search AutoTrader.ca, Kijiji and CarGurus.ca at once, plus Carpages.ca if you choose, with one filter form. Duplicates are merged into one row per car, with VIN, each site's price and link, the price gap, CarGurus deal rating and market value, dealer phone and private sellers.",
-      "category": "Car & Vehicle Scrapers",
-      "categorySlug": "vehicle-scrapers",
-      "apifyUrl": "https://apify.com/fayoussef/canada-car-scraper?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/canada-car-scraper",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/canada-car-scraper.md",
-      "users": 11,
-      "users30Days": 6,
-      "rating": null,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": [
-        {
-          "title": "Compare used Toyota RAV4 prices across 3 sites in Toronto",
-          "description": "Search AutoTrader.ca, Kijiji and CarGurus.ca at once for used Toyota RAV4s (2019 and newer) within 50 km of downtown Toronto. Each car is one row, with its VIN, the price on every site, the price gap, CarGurus deal rating and market value, and the dealer's phone.",
-          "url": "https://apify.com/fayoussef/canada-car-scraper/examples/used-toyota-rav4-prices-toronto?fpr=youssef",
-          "input": {
-            "vehicles": [
-              "Toyota RAV4"
-            ],
-            "postal_code": "M5V 3L9",
-            "radius_km": 50,
-            "condition": "used",
-            "seller_type": "any",
-            "year_from": 2019,
-            "max_results": 100,
-            "sort_by": "newest",
-            "sources": [
-              "autotrader",
-              "kijiji",
-              "cargurus"
-            ]
           }
         }
       ]
@@ -1310,6 +1310,41 @@
       "useCases": []
     },
     {
+      "slug": "naukrigulf-scraper",
+      "title": "Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages",
+      "description": "Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8 more languages. 40+ fields per job, with filters the site hides: salary, nationality and gender requirements, agency vs direct employer.",
+      "category": "Lead Generation Actors",
+      "categorySlug": "lead-generation",
+      "apifyUrl": "https://apify.com/fayoussef/naukrigulf-scraper?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/naukrigulf-scraper",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/naukrigulf-scraper.md",
+      "users": 9,
+      "users30Days": 2,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": [
+        {
+          "title": "Find nurse jobs across the Gulf posted this week",
+          "description": "Searches Naukrigulf for nursing roles across the six GCC countries posted in the last 7 days, newest first, and returns each with employer, city, salary band where published, experience asked, nationality and gender restrictions, recruiter contact details and the full description as clean text.",
+          "url": "https://apify.com/fayoussef/naukrigulf-scraper/examples/nurse-jobs-gulf-last-7-days?fpr=youssef",
+          "input": {
+            "searchKeywords": [
+              "nurse"
+            ],
+            "location": "gulf",
+            "gccOnly": true,
+            "datePosted": "7",
+            "sortBy": "date",
+            "outputLanguage": "en",
+            "maxItems": 300,
+            "includeRecruiterContacts": true
+          }
+        }
+      ]
+    },
+    {
       "slug": "luma-events-scraper",
       "title": "Luma Events Scraper: New Event Alerts & Organizer Leads",
       "description": "Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles. Webhook or Telegram alerts. Also exports dates, venues with GPS, ticket prices and guest counts.",
@@ -1341,36 +1376,29 @@
       ]
     },
     {
-      "slug": "naukrigulf-scraper",
-      "title": "Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages",
-      "description": "Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8 more languages. 40+ fields per job, with filters the site hides: salary, nationality and gender requirements, agency vs direct employer.",
-      "category": "Lead Generation Actors",
-      "categorySlug": "lead-generation",
-      "apifyUrl": "https://apify.com/fayoussef/naukrigulf-scraper?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/naukrigulf-scraper",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/naukrigulf-scraper.md",
-      "users": 8,
-      "users30Days": 1,
+      "slug": "llms-txt-generator",
+      "title": "llms.txt Generator: llms-full.txt for Any Website (AI SEO)",
+      "description": "Generate a spec-compliant llms.txt and llms-full.txt for any website in one run. Crawls your sitemap or internal links, extracts every page's title, meta description and full Markdown content, and outputs two ready-to-upload files for ChatGPT, Claude, Perplexity and Gemini.",
+      "category": "SEO & AI Visibility",
+      "categorySlug": "seo-ai-visibility",
+      "apifyUrl": "https://apify.com/fayoussef/llms-txt-generator?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/llms-txt-generator",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/llms-txt-generator.md",
+      "users": 6,
+      "users30Days": 0,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": [
         {
-          "title": "Find nurse jobs across the Gulf posted this week",
-          "description": "Searches Naukrigulf for nursing roles across the six GCC countries posted in the last 7 days, newest first, and returns each with employer, city, salary band where published, experience asked, nationality and gender restrictions, recruiter contact details and the full description as clean text.",
-          "url": "https://apify.com/fayoussef/naukrigulf-scraper/examples/nurse-jobs-gulf-last-7-days?fpr=youssef",
+          "title": "Generate llms.txt and llms-full.txt for any website",
+          "description": "Paste a homepage and the Actor finds the sitemap, picks the 50 most important pages, and writes a spec compliant llms.txt index plus an llms-full.txt with the complete Markdown content of every page, ready to upload to your site root so ChatGPT, Claude and Perplexity read what you want them to.",
+          "url": "https://apify.com/fayoussef/llms-txt-generator/examples/generate-llms-txt-for-any-website?fpr=youssef",
           "input": {
-            "searchKeywords": [
-              "nurse"
-            ],
-            "location": "gulf",
-            "gccOnly": true,
-            "datePosted": "7",
-            "sortBy": "date",
-            "outputLanguage": "en",
-            "maxItems": 300,
-            "includeRecruiterContacts": true
+            "websiteUrl": "https://books.toscrape.com",
+            "maxPages": 50,
+            "includeFullText": true
           }
         }
       ]
@@ -1408,34 +1436,6 @@
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": []
-    },
-    {
-      "slug": "llms-txt-generator",
-      "title": "llms.txt Generator: llms-full.txt for Any Website (AI SEO)",
-      "description": "Generate a spec-compliant llms.txt and llms-full.txt for any website in one run. Crawls your sitemap or internal links, extracts every page's title, meta description and full Markdown content, and outputs two ready-to-upload files for ChatGPT, Claude, Perplexity and Gemini.",
-      "category": "SEO & AI Visibility",
-      "categorySlug": "seo-ai-visibility",
-      "apifyUrl": "https://apify.com/fayoussef/llms-txt-generator?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/llms-txt-generator",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/llms-txt-generator.md",
-      "users": 5,
-      "users30Days": 2,
-      "rating": null,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": [
-        {
-          "title": "Generate llms.txt and llms-full.txt for any website",
-          "description": "Paste a homepage and the Actor finds the sitemap, picks the 50 most important pages, and writes a spec compliant llms.txt index plus an llms-full.txt with the complete Markdown content of every page, ready to upload to your site root so ChatGPT, Claude and Perplexity read what you want them to.",
-          "url": "https://apify.com/fayoussef/llms-txt-generator/examples/generate-llms-txt-for-any-website?fpr=youssef",
-          "input": {
-            "websiteUrl": "https://books.toscrape.com",
-            "maxPages": 50,
-            "includeFullText": true
-          }
-        }
-      ]
     },
     {
       "slug": "plot-gr-scraper",

@@ -4,7 +4,7 @@
 
 ## What this repository is
 
-The open catalog of AutomationByExperts, the actor catalogue of Youssef Farhan, an independent Python developer who builds and maintains production web scrapers on the Apify platform. Rebuilt weekly from the live Apify Store. Last updated 2026-12-06.
+The open catalog of AutomationByExperts, the actor catalogue of Youssef Farhan, an independent Python developer who builds and maintains production web scrapers on the Apify platform. Rebuilt weekly from the live Apify Store. Last updated 2026-12-08.
 
 ## When to use it
 
@@ -48,8 +48,8 @@ Actors by Youssef Farhan (AutomationByExperts, https://automationbyexperts.com).
 - [AutoTrader South Africa Price Drop Monitor and Scraper](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/autotrader-co-za-scraper.md) [agent-payable]: Track autotrader.co.za for new listings, price drops and sold cars, or scrape every listing with price, mileage, specs and dealer. Optional seller phone numbers. Schedule it and only the changes come...
 - [Car Dealer Website Inventory Scraper: VIN, Price & Stock](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/dealer-inventory-scraper.md) [agent-payable]: Scrape live vehicle inventory from any car dealership's own website, not a marketplace. Paste a dealer homepage and get every car at VIN level with price, mileage and trim. Auto-detects DealerOn...
 - [AutoTrader Australia Scraper: Car Prices, Specs & Dealers](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/autotrader-au-scraper.md) [agent-payable]: Scrape Autotrader Australia. Paste any autotrader.com.au search URL to export every vehicle: price, make, model, variant, year, odometer, transmission, fuel type, engine, ANCAP rating, dealer...
-- [PistonHeads Scraper: UK Used, Classic & Performance Cars](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/pistonheads.md) [agent-payable]: Our pistonheads.com scraper effortlessly gathers URLs from all pages and extracts detailed information from each listing card.
 - [Canada Car Scraper: AutoTrader.ca, Kijiji, CarGurus & Carpages](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/canada-car-scraper.md) [agent-payable]: Search AutoTrader.ca, Kijiji and CarGurus.ca at once, plus Carpages.ca if you choose, with one filter form. Duplicates are merged into one row per car, with VIN, each site's price and link, the price...
+- [PistonHeads Scraper: UK Used, Classic & Performance Cars](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/pistonheads.md) [agent-payable]: Our pistonheads.com scraper effortlessly gathers URLs from all pages and extracts detailed information from each listing card.
 - [Car Dealer Review Alerts: DealerRater Bad Review Monitor](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/dealer-reputation-monitor.md) [agent-payable]: Get alerted when a car dealership gets a new 1 or 2 star review or its rating drops. Watch dealers by name, URL or market on DealerRater, see which salesperson the review names, and send alerts to...
 - [Clutch.ca Car Scraper: Used Car Prices, VIN & Carfax](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/clutch-ca-scraper.md) [agent-payable]: Scrape used cars from Clutch.ca, Canada's online car retailer. Filter by make, model, price, biweekly or monthly payment, year, mileage, body, fuel, features, colour and seats. Export price...
 - [Canada VIN Decoder: Recalls & Market Value Report](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/canada-vin-report.md) [agent-payable]: Decode VINs in bulk and get US and Transport Canada recalls, NHTSA safety stars and complaints, plus the live Canadian market value from AutoTrader.ca, Kijiji and CarGurus comparables, with a deal...
@@ -94,8 +94,8 @@ Actors by Youssef Farhan (AutomationByExperts, https://automationbyexperts.com).
 - [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/whop-clipping-campaigns-scraper.md) [agent-payable]: Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a private archive of campaigns that have rotated off the...
 - [GitHub Developer Lead Finder & Email Enricher](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/github-developer-leads.md) [agent-payable]: Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B outreach.
 - [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/kijiji-business-leads.md) [agent-payable]: Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address, active ad count and sample listings. Businesses only, private...
-- [Luma Events Scraper: New Event Alerts & Organizer Leads](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/luma-events-scraper.md) [agent-payable]: Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles. Webhook or Telegram alerts. Also exports dates, venues with...
 - [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/naukrigulf-scraper.md) [agent-payable]: Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8 more languages. 40+ fields per job, with filters the site...
+- [Luma Events Scraper: New Event Alerts & Organizer Leads](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/luma-events-scraper.md) [agent-payable]: Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles. Webhook or Telegram alerts. Also exports dates, venues with...
 - [Podcast Scraper for Guest Booking: Shows & Host Emails](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/podcast-guest-finder.md) [agent-payable]: Find podcasts that book guests, with the host's contact email. Search any niche across Apple Podcasts, keep active, guest-friendly shows with a public email, and let scheduled runs return only NEW...
 - [Clinical Trials Scraper: ClinicalTrials.gov Data & Monitor](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/clinical-trials-intelligence.md) [agent-payable]: Scrape clinical trials from ClinicalTrials.gov via the official v2 API. Search 500,000+ studies by condition, sponsor, drug, phase, status and location, get 40+ fields per trial, monitor competitor...
 - [11888.gr Scraper: Greek Business Phones, Emails & Websites](https://raw.githubusercontent.com/automationbyexperts/web-scraping-apis/main/actors/11888-gr-scraper.md) [agent-payable]: Scrape Greek businesses from the 11888.gr Yellow Pages by category and place: name, phones, mobile, email, website, address, GPS and WhatsApp/Viber. Search in English or Greek, or paste 11888.gr...
@@ -149,7 +149,7 @@ Actors by Youssef Farhan (AutomationByExperts, https://automationbyexperts.com).
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/bulk-llm-runner?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with 350+ AI Models: Run ChatGPT, Claude, Gemini in Bulk
 
@@ -322,7 +322,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/bulk-ai-image-generator?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Bulk AI Image Generator & Photo Editor: Nano Banana Pro
 
@@ -505,7 +505,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/spitogatos-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Spitogatos Scraper: Greece Real Estate Listings & Agent Phones
 
@@ -668,7 +668,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/journalist-request-finder?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Journalist Request Finder: HARO Alternative for Digital PR
 
@@ -815,8 +815,8 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](whop-clipping-campaigns-scraper.md): Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a...
 - [GitHub Developer Lead Finder & Email Enricher](github-developer-leads.md): Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B...
 - [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
-- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
 - [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
+- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
 
 ## More
 
@@ -841,7 +841,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/autotrader-canada?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with AutoTrader.ca Scraper: Car Prices, VIN, Mileage & Dealers
 
@@ -1017,7 +1017,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/wallapop-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Wallapop Scraper: Deal Alerts, New Listings & Price Drops
 
@@ -1181,7 +1181,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/canada411-ca?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Canada411 Scraper: Phone Numbers, Names & Addresses
 
@@ -1309,8 +1309,8 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](whop-clipping-campaigns-scraper.md): Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a...
 - [GitHub Developer Lead Finder & Email Enricher](github-developer-leads.md): Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B...
 - [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
-- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
 - [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
+- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
 
 ## More
 
@@ -1335,7 +1335,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/whop-clipping-campaigns-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Whop Scraper: Content Rewards, Clipping & UGC Campaigns
 
@@ -1468,8 +1468,8 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Canada411 Scraper: Phone Numbers, Names & Addresses](canada411-ca.md): Scrape Canada411.ca, Canada's phone directory: names, phone numbers and full addresses for businesses and people. Search by name or...
 - [GitHub Developer Lead Finder & Email Enricher](github-developer-leads.md): Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B...
 - [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
-- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
 - [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
+- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
 
 ## More
 
@@ -1494,7 +1494,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/bulk-text-to-speech?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Bulk Text to Speech: MP3 + SRT Subtitles | No API Key
 
@@ -1667,7 +1667,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/cargurus-listings-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with CarGurus Scraper: US, Canada & UK Car Listings, VIN & Prices
 
@@ -1817,6 +1817,156 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 
 ---
 
+# SEO Audit + AI Crawler Check: SEO, GEO & AEO Score
+
+**SEO Audit + AI Crawler Check: SEO, GEO & AEO Score** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. SEO audit and AI crawler checker in one run. See what GPTBot, ClaudeBot and PerplexityBot really receive, check robots.txt and llms.txt, validate schema, hreflang and broken links, and get 0-100 SEO, GEO and AEO scores per page with a fix list and HTML report. No API keys.
+
+[Run it on Apify](https://apify.com/fayoussef/seo-geo-aeo-audit?fpr=youssef) | [Actor page on AutomationByExperts](https://automationbyexperts.com/apify/seo-geo-aeo-audit?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) | [All SEO & AI Visibility](../categories/seo-ai-visibility.md)
+
+## Key facts
+
+| | |
+|---|---|
+| Category | [SEO & AI Visibility](../categories/seo-ai-visibility.md) |
+| Runs on | Apify cloud, nothing to install and no server to manage |
+| Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
+| Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/seo-geo-aeo-audit?fpr=youssef)) |
+| Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
+| Catalog updated | 2026-12-08 |
+
+## What you can do with SEO Audit + AI Crawler Check: SEO, GEO & AEO Score
+
+- **[Audit a website for AI search readiness](https://apify.com/fayoussef/seo-geo-aeo-audit/examples/ai-search-readiness-audit?fpr=youssef)**: Crawls the homepage and the 25 most important pages, runs 45 plus checks and scores the site 0 to 100 for classic SEO, GEO (visibility in ChatGPT, Perplexity and Gemini answers) and AEO (featured snippets). Returns a...
+
+## How to use SEO Audit + AI Crawler Check: SEO, GEO & AEO Score
+
+### No code
+
+1. Open the actor on Apify and sign in, or create a free Apify account.
+2. Fill in the input form, or paste the example input below, and click **Start**.
+3. Download the results as JSON, CSV, Excel, XML or HTML, or send them to Make, Zapier, n8n or a webhook.
+
+### Example input
+
+```json
+{
+  "websiteUrl": "https://books.toscrape.com",
+  "maxPages": 25,
+  "includeHtmlReport": true
+}
+```
+
+### Python
+
+```bash
+pip install apify-client
+```
+
+```python
+from apify_client import ApifyClient
+
+client = ApifyClient("<YOUR_APIFY_TOKEN>")
+run_input = {'websiteUrl': 'https://books.toscrape.com', 'maxPages': 25, 'includeHtmlReport': True}
+run = client.actor("fayoussef/seo-geo-aeo-audit").call(run_input=run_input)
+
+for item in client.dataset(run["defaultDatasetId"]).iterate_items():
+    print(item)
+```
+
+### JavaScript / Node.js
+
+```bash
+npm install apify-client
+```
+
+```javascript
+import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: '<YOUR_APIFY_TOKEN>' });
+const input = {
+  "websiteUrl": "https://books.toscrape.com",
+  "maxPages": 25,
+  "includeHtmlReport": true
+};
+const run = await client.actor('fayoussef/seo-geo-aeo-audit').call(input);
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+console.log(items);
+```
+
+### cURL (run and get the results in one call)
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/fayoussef~seo-geo-aeo-audit/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
+  -H "Content-Type: application/json" \
+  -d '{"websiteUrl": "https://books.toscrape.com", "maxPages": 25, "includeHtmlReport": true}'
+```
+
+### From AI agents (MCP)
+
+Add the Apify MCP server to Claude, ChatGPT, Cursor or any MCP client with this URL, and the agent can run the actor for you:
+
+```text
+https://mcp.apify.com?tools=fayoussef/seo-geo-aeo-audit
+```
+
+Your Apify API token is under **Settings > API & Integrations** in the [Apify Console](https://console.apify.com/settings/integrations?fpr=youssef).
+
+### From AI agents with no Apify account (x402 or Skyfire)
+
+This actor accepts [agentic payments](../agentic-payments.md): an AI agent can run it and pay per run with USDC (x402) or a Skyfire token, with no Apify account.
+
+```bash
+# x402: TOKEN is the prepaid token bought from Apify AGI with USDC on Base
+curl -X POST "https://api.apify.com/v2/acts/fayoussef~seo-geo-aeo-audit/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" -d '{}'
+
+# Skyfire: send the PAY token instead
+curl -X POST "https://api.apify.com/v2/acts/fayoussef~seo-geo-aeo-audit/run-sync-get-dataset-items" \
+  -H "skyfire-pay-id: $SKYFIRE_PAY_TOKEN" -H "Content-Type: application/json" -d '{}'
+```
+
+With MCP and Skyfire: `https://mcp.apify.com?payment=skyfire&tools=fayoussef/seo-geo-aeo-audit`
+
+## FAQ
+
+### Is SEO Audit + AI Crawler Check: SEO, GEO & AEO Score free to try?
+
+Yes. You can start it with a free Apify account. Free runs have usage limits, and larger jobs need an [Apify plan](https://apify.com/pricing?fpr=youssef). The current rate is shown on the [Store page](https://apify.com/fayoussef/seo-geo-aeo-audit?fpr=youssef).
+
+### Do I need to know how to code?
+
+No. The actor runs from a form in the Apify Console. Code is only needed if you want to call it from your own app, and the snippets above cover Python, JavaScript and cURL.
+
+### What formats can I export the data in?
+
+JSON, CSV, Excel, XML and HTML from the Console, or directly through the Apify API. Runs can also be scheduled and pushed to Make, Zapier, n8n or any webhook.
+
+### Can AI agents use it?
+
+Yes. Connect the Apify MCP server with `https://mcp.apify.com?tools=fayoussef/seo-geo-aeo-audit` and Claude, ChatGPT, Cursor or any MCP client can run it and read the results.
+
+### Can an AI agent run it without an Apify account?
+
+Yes. This actor accepts agentic payments: an agent can pay per run with USDC through the x402 protocol, or with a Skyfire PAY token, and no Apify account is needed. See [AI agents and x402 payments](../agentic-payments.md).
+
+### Can I get a custom version?
+
+Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24@gmail.com or visit [AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis).
+
+## Related SEO & AI Visibility
+
+- [Google Maps Local Rank Tracker with Weekly Change Alerts](geo-grid-local-rank-tracker.md): Track where a business ranks on Google Maps across a grid, week after week. Get alerted when your Share of Local Voice drops, see which...
+- [AI Brand Visibility Tracker (ChatGPT, Perplexity & Gemini)](ai-brand-visibility-tracker.md): Is AI recommending you or your competitors? Track brand mentions, ranking position, sentiment, share of voice and cited sources in ChatGPT...
+- [llms.txt Generator: llms-full.txt for Any Website (AI SEO)](llms-txt-generator.md): Generate a spec-compliant llms.txt and llms-full.txt for any website in one run. Crawls your sitemap or internal links, extracts every...
+
+## More
+
+- Full catalog: [all 67 actors](../README.md)
+- Website page: [https://automationbyexperts.com/apify/seo-geo-aeo-audit](https://automationbyexperts.com/apify/seo-geo-aeo-audit?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
+- Markdown version for AI tools: [https://automationbyexperts.com/apify/seo-geo-aeo-audit.md](https://automationbyexperts.com/apify/seo-geo-aeo-audit.md)
+
+---
+
 # AutoScout24 Scraper: Car Listings, Price Drop Alerts & Dealers
 
 **AutoScout24 Scraper: Car Listings, Price Drop Alerts & Dealers** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Scrape AutoScout24 car listings from 9 European sites, or monitor a search: each scheduled run returns only new cars, price drops and sold cars, with Telegram, Slack or Discord alerts. Price, mileage, specs, equipment, GPS and dealer phone. Search by URL or filters.
@@ -1832,7 +1982,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/autoscout24?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with AutoScout24 Scraper: Car Listings, Price Drop Alerts & Dealers
 
@@ -2007,156 +2157,6 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 
 ---
 
-# SEO Audit + AI Crawler Check: SEO, GEO & AEO Score
-
-**SEO Audit + AI Crawler Check: SEO, GEO & AEO Score** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. SEO audit and AI crawler checker in one run. See what GPTBot, ClaudeBot and PerplexityBot really receive, check robots.txt and llms.txt, validate schema, hreflang and broken links, and get 0-100 SEO, GEO and AEO scores per page with a fix list and HTML report. No API keys.
-
-[Run it on Apify](https://apify.com/fayoussef/seo-geo-aeo-audit?fpr=youssef) | [Actor page on AutomationByExperts](https://automationbyexperts.com/apify/seo-geo-aeo-audit?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) | [All SEO & AI Visibility](../categories/seo-ai-visibility.md)
-
-## Key facts
-
-| | |
-|---|---|
-| Category | [SEO & AI Visibility](../categories/seo-ai-visibility.md) |
-| Runs on | Apify cloud, nothing to install and no server to manage |
-| Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
-| Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/seo-geo-aeo-audit?fpr=youssef)) |
-| Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
-
-## What you can do with SEO Audit + AI Crawler Check: SEO, GEO & AEO Score
-
-- **[Audit a website for AI search readiness](https://apify.com/fayoussef/seo-geo-aeo-audit/examples/ai-search-readiness-audit?fpr=youssef)**: Crawls the homepage and the 25 most important pages, runs 45 plus checks and scores the site 0 to 100 for classic SEO, GEO (visibility in ChatGPT, Perplexity and Gemini answers) and AEO (featured snippets). Returns a...
-
-## How to use SEO Audit + AI Crawler Check: SEO, GEO & AEO Score
-
-### No code
-
-1. Open the actor on Apify and sign in, or create a free Apify account.
-2. Fill in the input form, or paste the example input below, and click **Start**.
-3. Download the results as JSON, CSV, Excel, XML or HTML, or send them to Make, Zapier, n8n or a webhook.
-
-### Example input
-
-```json
-{
-  "websiteUrl": "https://books.toscrape.com",
-  "maxPages": 25,
-  "includeHtmlReport": true
-}
-```
-
-### Python
-
-```bash
-pip install apify-client
-```
-
-```python
-from apify_client import ApifyClient
-
-client = ApifyClient("<YOUR_APIFY_TOKEN>")
-run_input = {'websiteUrl': 'https://books.toscrape.com', 'maxPages': 25, 'includeHtmlReport': True}
-run = client.actor("fayoussef/seo-geo-aeo-audit").call(run_input=run_input)
-
-for item in client.dataset(run["defaultDatasetId"]).iterate_items():
-    print(item)
-```
-
-### JavaScript / Node.js
-
-```bash
-npm install apify-client
-```
-
-```javascript
-import { ApifyClient } from 'apify-client';
-
-const client = new ApifyClient({ token: '<YOUR_APIFY_TOKEN>' });
-const input = {
-  "websiteUrl": "https://books.toscrape.com",
-  "maxPages": 25,
-  "includeHtmlReport": true
-};
-const run = await client.actor('fayoussef/seo-geo-aeo-audit').call(input);
-const { items } = await client.dataset(run.defaultDatasetId).listItems();
-console.log(items);
-```
-
-### cURL (run and get the results in one call)
-
-```bash
-curl -X POST "https://api.apify.com/v2/acts/fayoussef~seo-geo-aeo-audit/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
-  -H "Content-Type: application/json" \
-  -d '{"websiteUrl": "https://books.toscrape.com", "maxPages": 25, "includeHtmlReport": true}'
-```
-
-### From AI agents (MCP)
-
-Add the Apify MCP server to Claude, ChatGPT, Cursor or any MCP client with this URL, and the agent can run the actor for you:
-
-```text
-https://mcp.apify.com?tools=fayoussef/seo-geo-aeo-audit
-```
-
-Your Apify API token is under **Settings > API & Integrations** in the [Apify Console](https://console.apify.com/settings/integrations?fpr=youssef).
-
-### From AI agents with no Apify account (x402 or Skyfire)
-
-This actor accepts [agentic payments](../agentic-payments.md): an AI agent can run it and pay per run with USDC (x402) or a Skyfire token, with no Apify account.
-
-```bash
-# x402: TOKEN is the prepaid token bought from Apify AGI with USDC on Base
-curl -X POST "https://api.apify.com/v2/acts/fayoussef~seo-geo-aeo-audit/run-sync-get-dataset-items" \
-  -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" -d '{}'
-
-# Skyfire: send the PAY token instead
-curl -X POST "https://api.apify.com/v2/acts/fayoussef~seo-geo-aeo-audit/run-sync-get-dataset-items" \
-  -H "skyfire-pay-id: $SKYFIRE_PAY_TOKEN" -H "Content-Type: application/json" -d '{}'
-```
-
-With MCP and Skyfire: `https://mcp.apify.com?payment=skyfire&tools=fayoussef/seo-geo-aeo-audit`
-
-## FAQ
-
-### Is SEO Audit + AI Crawler Check: SEO, GEO & AEO Score free to try?
-
-Yes. You can start it with a free Apify account. Free runs have usage limits, and larger jobs need an [Apify plan](https://apify.com/pricing?fpr=youssef). The current rate is shown on the [Store page](https://apify.com/fayoussef/seo-geo-aeo-audit?fpr=youssef).
-
-### Do I need to know how to code?
-
-No. The actor runs from a form in the Apify Console. Code is only needed if you want to call it from your own app, and the snippets above cover Python, JavaScript and cURL.
-
-### What formats can I export the data in?
-
-JSON, CSV, Excel, XML and HTML from the Console, or directly through the Apify API. Runs can also be scheduled and pushed to Make, Zapier, n8n or any webhook.
-
-### Can AI agents use it?
-
-Yes. Connect the Apify MCP server with `https://mcp.apify.com?tools=fayoussef/seo-geo-aeo-audit` and Claude, ChatGPT, Cursor or any MCP client can run it and read the results.
-
-### Can an AI agent run it without an Apify account?
-
-Yes. This actor accepts agentic payments: an agent can pay per run with USDC through the x402 protocol, or with a Skyfire PAY token, and no Apify account is needed. See [AI agents and x402 payments](../agentic-payments.md).
-
-### Can I get a custom version?
-
-Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24@gmail.com or visit [AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis).
-
-## Related SEO & AI Visibility
-
-- [Google Maps Local Rank Tracker with Weekly Change Alerts](geo-grid-local-rank-tracker.md): Track where a business ranks on Google Maps across a grid, week after week. Get alerted when your Share of Local Voice drops, see which...
-- [AI Brand Visibility Tracker (ChatGPT, Perplexity & Gemini)](ai-brand-visibility-tracker.md): Is AI recommending you or your competitors? Track brand mentions, ranking position, sentiment, share of voice and cited sources in ChatGPT...
-- [llms.txt Generator: llms-full.txt for Any Website (AI SEO)](llms-txt-generator.md): Generate a spec-compliant llms.txt and llms-full.txt for any website in one run. Crawls your sitemap or internal links, extracts every...
-
-## More
-
-- Full catalog: [all 67 actors](../README.md)
-- Website page: [https://automationbyexperts.com/apify/seo-geo-aeo-audit](https://automationbyexperts.com/apify/seo-geo-aeo-audit?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
-- Markdown version for AI tools: [https://automationbyexperts.com/apify/seo-geo-aeo-audit.md](https://automationbyexperts.com/apify/seo-geo-aeo-audit.md)
-
----
-
 # Fnac.com Scraper: Products, Prices, EAN, Stock & Reviews
 
 **Fnac.com Scraper: Products, Prices, EAN, Stock & Reviews** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Scrape fnac.com products from any search, category or product URL, or by keyword with brand, category, price, seller and stock filters. Get price, list price, discount, EAN, SKU, brand, stock, marketplace sellers, ratings, reviews, specs and images. No API key needed.
@@ -2172,7 +2172,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/fnac-data-scraping?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Fnac.com Scraper: Products, Prices, EAN, Stock & Reviews
 
@@ -2332,7 +2332,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/kijiji-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Kijiji.ca Scraper: Autos, Real Estate & Classifieds
 
@@ -2492,7 +2492,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/autotrader-ca?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with AutoTrader.ca Price Drop Monitor & Car Scraper
 
@@ -2669,7 +2669,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/autotrader-co-za-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with AutoTrader South Africa Price Drop Monitor and Scraper
 
@@ -2832,7 +2832,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/geo-grid-local-rank-tracker?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Google Maps Local Rank Tracker with Weekly Change Alerts
 
@@ -2999,7 +2999,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/skroutz-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use Skroutz Scraper: Greek Price Comparison, Offers & History
 
@@ -3142,7 +3142,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/g2g-offer-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with G2G Price Monitor: Undercut & Price Drop Alerts
 
@@ -3310,7 +3310,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/ai-brand-visibility-tracker?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with AI Brand Visibility Tracker (ChatGPT, Perplexity & Gemini)
 
@@ -3501,7 +3501,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/dealer-inventory-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Car Dealer Website Inventory Scraper: VIN, Price & Stock
 
@@ -3668,7 +3668,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/xe-gr-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with XE.gr Greek Property Scraper
 
@@ -3847,7 +3847,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/autotrader-au-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with AutoTrader Australia Scraper: Car Prices, Specs & Dealers
 
@@ -4007,7 +4007,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/rona-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use RONA Scraper: Canada Home Improvement Prices, Stock & Specs
 
@@ -4150,7 +4150,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/rentfaster-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with RentFaster Scraper: Canada Rentals, Rents & Landlord Phones
 
@@ -4311,7 +4311,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/bike24-result-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Bike24 Scraper: Cycling Product Prices, Stock & Specs
 
@@ -4459,335 +4459,6 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 
 ---
 
-# PistonHeads Scraper: UK Used, Classic & Performance Cars
-
-**PistonHeads Scraper: UK Used, Classic & Performance Cars** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Our pistonheads.com scraper effortlessly gathers URLs from all pages and extracts detailed information from each listing card.
-
-[Run it on Apify](https://apify.com/fayoussef/pistonheads?fpr=youssef) | [Actor page on AutomationByExperts](https://automationbyexperts.com/apify/pistonheads?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) | [All Car & Vehicle Scrapers](../categories/vehicle-scrapers.md)
-
-## Key facts
-
-| | |
-|---|---|
-| Category | [Car & Vehicle Scrapers](../categories/vehicle-scrapers.md) |
-| Runs on | Apify cloud, nothing to install and no server to manage |
-| Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
-| Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/pistonheads?fpr=youssef)) |
-| Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
-
-## What you can do with PistonHeads Scraper: UK Used, Classic & Performance Cars
-
-- **[Track Porsche 911s for sale on PistonHeads](https://apify.com/fayoussef/pistonheads/examples/porsche-911-for-sale-uk?fpr=youssef)**: Reads PistonHeads search results for Porsche 911 and returns 30 plus fields per car: GBP price, year, mileage, engine, power, CO2, fuel economy, seller type and phone, and location. Schedule it weekly and you have a...
-
-## How to use PistonHeads Scraper: UK Used, Classic & Performance Cars
-
-### No code
-
-1. Open the actor on Apify and sign in, or create a free Apify account.
-2. Fill in the input form, or paste the example input below, and click **Start**.
-3. Download the results as JSON, CSV, Excel, XML or HTML, or send them to Make, Zapier, n8n or a webhook.
-
-### Example input
-
-```json
-{
-  "start_urls": [
-    {
-      "url": "https://www.pistonheads.com/buy/search?make=porsche&model=911"
-    }
-  ],
-  "max_pages": 5
-}
-```
-
-### Python
-
-```bash
-pip install apify-client
-```
-
-```python
-from apify_client import ApifyClient
-
-client = ApifyClient("<YOUR_APIFY_TOKEN>")
-run_input = {'start_urls': [{'url': 'https://www.pistonheads.com/buy/search?make=porsche&model=911'}],
- 'max_pages': 5}
-run = client.actor("fayoussef/pistonheads").call(run_input=run_input)
-
-for item in client.dataset(run["defaultDatasetId"]).iterate_items():
-    print(item)
-```
-
-### JavaScript / Node.js
-
-```bash
-npm install apify-client
-```
-
-```javascript
-import { ApifyClient } from 'apify-client';
-
-const client = new ApifyClient({ token: '<YOUR_APIFY_TOKEN>' });
-const input = {
-  "start_urls": [
-    {
-      "url": "https://www.pistonheads.com/buy/search?make=porsche&model=911"
-    }
-  ],
-  "max_pages": 5
-};
-const run = await client.actor('fayoussef/pistonheads').call(input);
-const { items } = await client.dataset(run.defaultDatasetId).listItems();
-console.log(items);
-```
-
-### cURL (run and get the results in one call)
-
-```bash
-curl -X POST "https://api.apify.com/v2/acts/fayoussef~pistonheads/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
-  -H "Content-Type: application/json" \
-  -d '{"start_urls": [{"url": "https://www.pistonheads.com/buy/search?make=porsche&model=911"}], "max_pages": 5}'
-```
-
-### From AI agents (MCP)
-
-Add the Apify MCP server to Claude, ChatGPT, Cursor or any MCP client with this URL, and the agent can run the actor for you:
-
-```text
-https://mcp.apify.com?tools=fayoussef/pistonheads
-```
-
-Your Apify API token is under **Settings > API & Integrations** in the [Apify Console](https://console.apify.com/settings/integrations?fpr=youssef).
-
-### From AI agents with no Apify account (x402 or Skyfire)
-
-This actor accepts [agentic payments](../agentic-payments.md): an AI agent can run it and pay per run with USDC (x402) or a Skyfire token, with no Apify account.
-
-```bash
-# x402: TOKEN is the prepaid token bought from Apify AGI with USDC on Base
-curl -X POST "https://api.apify.com/v2/acts/fayoussef~pistonheads/run-sync-get-dataset-items" \
-  -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" -d '{}'
-
-# Skyfire: send the PAY token instead
-curl -X POST "https://api.apify.com/v2/acts/fayoussef~pistonheads/run-sync-get-dataset-items" \
-  -H "skyfire-pay-id: $SKYFIRE_PAY_TOKEN" -H "Content-Type: application/json" -d '{}'
-```
-
-With MCP and Skyfire: `https://mcp.apify.com?payment=skyfire&tools=fayoussef/pistonheads`
-
-## FAQ
-
-### Is PistonHeads Scraper: UK Used, Classic & Performance Cars free to try?
-
-Yes. You can start it with a free Apify account. Free runs have usage limits, and larger jobs need an [Apify plan](https://apify.com/pricing?fpr=youssef). The current rate is shown on the [Store page](https://apify.com/fayoussef/pistonheads?fpr=youssef).
-
-### Do I need to know how to code?
-
-No. The actor runs from a form in the Apify Console. Code is only needed if you want to call it from your own app, and the snippets above cover Python, JavaScript and cURL.
-
-### What formats can I export the data in?
-
-JSON, CSV, Excel, XML and HTML from the Console, or directly through the Apify API. Runs can also be scheduled and pushed to Make, Zapier, n8n or any webhook.
-
-### Can AI agents use it?
-
-Yes. Connect the Apify MCP server with `https://mcp.apify.com?tools=fayoussef/pistonheads` and Claude, ChatGPT, Cursor or any MCP client can run it and read the results.
-
-### Can an AI agent run it without an Apify account?
-
-Yes. This actor accepts agentic payments: an agent can pay per run with USDC through the x402 protocol, or with a Skyfire PAY token, and no Apify account is needed. See [AI agents and x402 payments](../agentic-payments.md).
-
-### Can I get a custom version?
-
-Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24@gmail.com or visit [AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis).
-
-## Related Car & Vehicle Scrapers
-
-- [AutoTrader.ca Scraper: Car Prices, VIN, Mileage & Dealers](autotrader-canada.md): Scrape AutoTrader.ca car listings: price, mileage, VIN, specs, dealer phone and photos from any search or the filter form. Optional Find...
-- [CarGurus Scraper: US, Canada & UK Car Listings, VIN & Prices](cargurus-listings-scraper.md): Scrape CarGurus car listings from cargurus.com, .ca and .co.uk by search URL or ZIP code: price, deal rating, mileage, VIN, specs, dealer...
-- [AutoScout24 Scraper: Car Listings, Price Drop Alerts & Dealers](autoscout24.md): Scrape AutoScout24 car listings from 9 European sites, or monitor a search: each scheduled run returns only new cars, price drops and sold...
-- [Kijiji.ca Scraper: Autos, Real Estate & Classifieds](kijiji-scraper.md): Scrape Kijiji.ca listings from any search or ad URL: cars, real estate and every other category. Get price, location, phone number, specs...
-- [AutoTrader.ca Price Drop Monitor & Car Scraper](autotrader-ca.md): Monitor AutoTrader Canada searches and get only new listings, price drops and sold cars since the last run, with price history. Schedule it...
-- [AutoTrader South Africa Price Drop Monitor and Scraper](autotrader-co-za-scraper.md): Track autotrader.co.za for new listings, price drops and sold cars, or scrape every listing with price, mileage, specs and dealer. Optional...
-
-## More
-
-- Full catalog: [all 67 actors](../README.md)
-- Website page: [https://automationbyexperts.com/apify/pistonheads](https://automationbyexperts.com/apify/pistonheads?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
-- Markdown version for AI tools: [https://automationbyexperts.com/apify/pistonheads.md](https://automationbyexperts.com/apify/pistonheads.md)
-
----
-
-# Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data
-
-**Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Scrape Smyths Toys UK and Ireland by category, search or product URL. Get prices, was prices, discounts, EAN barcodes, brand, ratings, reviews, images and descriptions, plus delivery and click & collect stock. Track LEGO and toy prices. Proxies included on paid plans.
-
-[Run it on Apify](https://apify.com/fayoussef/smythstoys-scraper?fpr=youssef) | [Actor page on AutomationByExperts](https://automationbyexperts.com/apify/smythstoys-scraper?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) | [All E-commerce & Marketplace Scrapers](../categories/ecommerce-scrapers.md)
-
-## Key facts
-
-| | |
-|---|---|
-| Category | [E-commerce & Marketplace Scrapers](../categories/ecommerce-scrapers.md) |
-| Runs on | Apify cloud, nothing to install and no server to manage |
-| Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
-| Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/smythstoys-scraper?fpr=youssef)) |
-| Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
-
-## What you can do with Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data
-
-- **[Scrape LEGO prices and EAN codes from Smyths Toys UK](https://apify.com/fayoussef/smythstoys-scraper/examples/smyths-toys-lego-prices-ean?fpr=youssef)**: Collect every LEGO set listed on Smyths Toys UK with its current price, was price, discount, EAN barcode, rating, review count, age range and product images. Useful for LEGO price tracking, retail price comparison and...
-
-## How to use Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data
-
-### No code
-
-1. Open the actor on Apify and sign in, or create a free Apify account.
-2. Fill in the input form, or paste the example input below, and click **Start**.
-3. Download the results as JSON, CSV, Excel, XML or HTML, or send them to Make, Zapier, n8n or a webhook.
-
-### Example input
-
-```json
-{
-  "startUrls": [
-    {
-      "url": "https://www.smythstoys.com/uk/en-gb/search?text=lego"
-    }
-  ],
-  "maxItems": 100,
-  "includeDetails": true,
-  "includeStock": false,
-  "maxConcurrency": 3
-}
-```
-
-### Python
-
-```bash
-pip install apify-client
-```
-
-```python
-from apify_client import ApifyClient
-
-client = ApifyClient("<YOUR_APIFY_TOKEN>")
-run_input = {'startUrls': [{'url': 'https://www.smythstoys.com/uk/en-gb/search?text=lego'}],
- 'maxItems': 100,
- 'includeDetails': True,
- 'includeStock': False,
- 'maxConcurrency': 3}
-run = client.actor("fayoussef/smythstoys-scraper").call(run_input=run_input)
-
-for item in client.dataset(run["defaultDatasetId"]).iterate_items():
-    print(item)
-```
-
-### JavaScript / Node.js
-
-```bash
-npm install apify-client
-```
-
-```javascript
-import { ApifyClient } from 'apify-client';
-
-const client = new ApifyClient({ token: '<YOUR_APIFY_TOKEN>' });
-const input = {
-  "startUrls": [
-    {
-      "url": "https://www.smythstoys.com/uk/en-gb/search?text=lego"
-    }
-  ],
-  "maxItems": 100,
-  "includeDetails": true,
-  "includeStock": false,
-  "maxConcurrency": 3
-};
-const run = await client.actor('fayoussef/smythstoys-scraper').call(input);
-const { items } = await client.dataset(run.defaultDatasetId).listItems();
-console.log(items);
-```
-
-### cURL (run and get the results in one call)
-
-```bash
-curl -X POST "https://api.apify.com/v2/acts/fayoussef~smythstoys-scraper/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
-  -H "Content-Type: application/json" \
-  -d '{"startUrls": [{"url": "https://www.smythstoys.com/uk/en-gb/search?text=lego"}], "maxItems": 100, "includeDetails": true, "includeStock": false, "maxConcurrency": 3}'
-```
-
-### From AI agents (MCP)
-
-Add the Apify MCP server to Claude, ChatGPT, Cursor or any MCP client with this URL, and the agent can run the actor for you:
-
-```text
-https://mcp.apify.com?tools=fayoussef/smythstoys-scraper
-```
-
-Your Apify API token is under **Settings > API & Integrations** in the [Apify Console](https://console.apify.com/settings/integrations?fpr=youssef).
-
-### From AI agents with no Apify account (x402 or Skyfire)
-
-This actor accepts [agentic payments](../agentic-payments.md): an AI agent can run it and pay per run with USDC (x402) or a Skyfire token, with no Apify account.
-
-```bash
-# x402: TOKEN is the prepaid token bought from Apify AGI with USDC on Base
-curl -X POST "https://api.apify.com/v2/acts/fayoussef~smythstoys-scraper/run-sync-get-dataset-items" \
-  -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" -d '{}'
-
-# Skyfire: send the PAY token instead
-curl -X POST "https://api.apify.com/v2/acts/fayoussef~smythstoys-scraper/run-sync-get-dataset-items" \
-  -H "skyfire-pay-id: $SKYFIRE_PAY_TOKEN" -H "Content-Type: application/json" -d '{}'
-```
-
-With MCP and Skyfire: `https://mcp.apify.com?payment=skyfire&tools=fayoussef/smythstoys-scraper`
-
-## FAQ
-
-### Is Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data free to try?
-
-Yes. You can start it with a free Apify account. Free runs have usage limits, and larger jobs need an [Apify plan](https://apify.com/pricing?fpr=youssef). The current rate is shown on the [Store page](https://apify.com/fayoussef/smythstoys-scraper?fpr=youssef).
-
-### Do I need to know how to code?
-
-No. The actor runs from a form in the Apify Console. Code is only needed if you want to call it from your own app, and the snippets above cover Python, JavaScript and cURL.
-
-### What formats can I export the data in?
-
-JSON, CSV, Excel, XML and HTML from the Console, or directly through the Apify API. Runs can also be scheduled and pushed to Make, Zapier, n8n or any webhook.
-
-### Can AI agents use it?
-
-Yes. Connect the Apify MCP server with `https://mcp.apify.com?tools=fayoussef/smythstoys-scraper` and Claude, ChatGPT, Cursor or any MCP client can run it and read the results.
-
-### Can an AI agent run it without an Apify account?
-
-Yes. This actor accepts agentic payments: an agent can pay per run with USDC through the x402 protocol, or with a Skyfire PAY token, and no Apify account is needed. See [AI agents and x402 payments](../agentic-payments.md).
-
-### Can I get a custom version?
-
-Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24@gmail.com or visit [AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis).
-
-## Related E-commerce & Marketplace Scrapers
-
-- [Wallapop Scraper: Deal Alerts, New Listings & Price Drops](wallapop-scraper.md): Get alerted to new Wallapop listings and price drops, and spot the ones priced under the search median. Works for any search in Spain...
-- [Fnac.com Scraper: Products, Prices, EAN, Stock & Reviews](fnac-data-scraping.md): Scrape fnac.com products from any search, category or product URL, or by keyword with brand, category, price, seller and stock filters. Get...
-- [Skroutz Scraper: Greek Price Comparison, Offers & History](skroutz-scraper.md): Scrape Skroutz, Greece's largest price comparison site, plus Skroutz Cyprus, Bulgaria, Romania, Germany and Malta. Paste any category...
-- [G2G Price Monitor: Undercut & Price Drop Alerts](g2g-offer-scraper.md): Monitor G2G.com prices and get alerted when a seller undercuts you, a price drops or a new offer appears. Also scrapes every offer, seller...
-- [RONA Scraper: Canada Home Improvement Prices, Stock & Specs](rona-scraper.md): Scrape RONA.ca products in English and French from any category, search or product URL. Export price, sale price, regular price, stock by...
-- [Bike24 Scraper: Cycling Product Prices, Stock & Specs](bike24-result-scraper.md): Our bike24.com scraper effortlessly gathers URLs from all pages and extracts detailed information from each product page
-
-## More
-
-- Full catalog: [all 67 actors](../README.md)
-- Website page: [https://automationbyexperts.com/apify/smythstoys-scraper](https://automationbyexperts.com/apify/smythstoys-scraper?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
-- Markdown version for AI tools: [https://automationbyexperts.com/apify/smythstoys-scraper.md](https://automationbyexperts.com/apify/smythstoys-scraper.md)
-
----
-
 # Canada Car Scraper: AutoTrader.ca, Kijiji, CarGurus & Carpages
 
 **Canada Car Scraper: AutoTrader.ca, Kijiji, CarGurus & Carpages** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Search AutoTrader.ca, Kijiji and CarGurus.ca at once, plus Carpages.ca if you choose, with one filter form. Duplicates are merged into one row per car, with VIN, each site's price and link, the price gap, CarGurus deal rating and market value, dealer phone and private sellers.
@@ -4803,7 +4474,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/canada-car-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Canada Car Scraper: AutoTrader.ca, Kijiji, CarGurus & Carpages
 
@@ -4973,6 +4644,335 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 
 ---
 
+# PistonHeads Scraper: UK Used, Classic & Performance Cars
+
+**PistonHeads Scraper: UK Used, Classic & Performance Cars** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Our pistonheads.com scraper effortlessly gathers URLs from all pages and extracts detailed information from each listing card.
+
+[Run it on Apify](https://apify.com/fayoussef/pistonheads?fpr=youssef) | [Actor page on AutomationByExperts](https://automationbyexperts.com/apify/pistonheads?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) | [All Car & Vehicle Scrapers](../categories/vehicle-scrapers.md)
+
+## Key facts
+
+| | |
+|---|---|
+| Category | [Car & Vehicle Scrapers](../categories/vehicle-scrapers.md) |
+| Runs on | Apify cloud, nothing to install and no server to manage |
+| Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
+| Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/pistonheads?fpr=youssef)) |
+| Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
+| Catalog updated | 2026-12-08 |
+
+## What you can do with PistonHeads Scraper: UK Used, Classic & Performance Cars
+
+- **[Track Porsche 911s for sale on PistonHeads](https://apify.com/fayoussef/pistonheads/examples/porsche-911-for-sale-uk?fpr=youssef)**: Reads PistonHeads search results for Porsche 911 and returns 30 plus fields per car: GBP price, year, mileage, engine, power, CO2, fuel economy, seller type and phone, and location. Schedule it weekly and you have a...
+
+## How to use PistonHeads Scraper: UK Used, Classic & Performance Cars
+
+### No code
+
+1. Open the actor on Apify and sign in, or create a free Apify account.
+2. Fill in the input form, or paste the example input below, and click **Start**.
+3. Download the results as JSON, CSV, Excel, XML or HTML, or send them to Make, Zapier, n8n or a webhook.
+
+### Example input
+
+```json
+{
+  "start_urls": [
+    {
+      "url": "https://www.pistonheads.com/buy/search?make=porsche&model=911"
+    }
+  ],
+  "max_pages": 5
+}
+```
+
+### Python
+
+```bash
+pip install apify-client
+```
+
+```python
+from apify_client import ApifyClient
+
+client = ApifyClient("<YOUR_APIFY_TOKEN>")
+run_input = {'start_urls': [{'url': 'https://www.pistonheads.com/buy/search?make=porsche&model=911'}],
+ 'max_pages': 5}
+run = client.actor("fayoussef/pistonheads").call(run_input=run_input)
+
+for item in client.dataset(run["defaultDatasetId"]).iterate_items():
+    print(item)
+```
+
+### JavaScript / Node.js
+
+```bash
+npm install apify-client
+```
+
+```javascript
+import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: '<YOUR_APIFY_TOKEN>' });
+const input = {
+  "start_urls": [
+    {
+      "url": "https://www.pistonheads.com/buy/search?make=porsche&model=911"
+    }
+  ],
+  "max_pages": 5
+};
+const run = await client.actor('fayoussef/pistonheads').call(input);
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+console.log(items);
+```
+
+### cURL (run and get the results in one call)
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/fayoussef~pistonheads/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
+  -H "Content-Type: application/json" \
+  -d '{"start_urls": [{"url": "https://www.pistonheads.com/buy/search?make=porsche&model=911"}], "max_pages": 5}'
+```
+
+### From AI agents (MCP)
+
+Add the Apify MCP server to Claude, ChatGPT, Cursor or any MCP client with this URL, and the agent can run the actor for you:
+
+```text
+https://mcp.apify.com?tools=fayoussef/pistonheads
+```
+
+Your Apify API token is under **Settings > API & Integrations** in the [Apify Console](https://console.apify.com/settings/integrations?fpr=youssef).
+
+### From AI agents with no Apify account (x402 or Skyfire)
+
+This actor accepts [agentic payments](../agentic-payments.md): an AI agent can run it and pay per run with USDC (x402) or a Skyfire token, with no Apify account.
+
+```bash
+# x402: TOKEN is the prepaid token bought from Apify AGI with USDC on Base
+curl -X POST "https://api.apify.com/v2/acts/fayoussef~pistonheads/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" -d '{}'
+
+# Skyfire: send the PAY token instead
+curl -X POST "https://api.apify.com/v2/acts/fayoussef~pistonheads/run-sync-get-dataset-items" \
+  -H "skyfire-pay-id: $SKYFIRE_PAY_TOKEN" -H "Content-Type: application/json" -d '{}'
+```
+
+With MCP and Skyfire: `https://mcp.apify.com?payment=skyfire&tools=fayoussef/pistonheads`
+
+## FAQ
+
+### Is PistonHeads Scraper: UK Used, Classic & Performance Cars free to try?
+
+Yes. You can start it with a free Apify account. Free runs have usage limits, and larger jobs need an [Apify plan](https://apify.com/pricing?fpr=youssef). The current rate is shown on the [Store page](https://apify.com/fayoussef/pistonheads?fpr=youssef).
+
+### Do I need to know how to code?
+
+No. The actor runs from a form in the Apify Console. Code is only needed if you want to call it from your own app, and the snippets above cover Python, JavaScript and cURL.
+
+### What formats can I export the data in?
+
+JSON, CSV, Excel, XML and HTML from the Console, or directly through the Apify API. Runs can also be scheduled and pushed to Make, Zapier, n8n or any webhook.
+
+### Can AI agents use it?
+
+Yes. Connect the Apify MCP server with `https://mcp.apify.com?tools=fayoussef/pistonheads` and Claude, ChatGPT, Cursor or any MCP client can run it and read the results.
+
+### Can an AI agent run it without an Apify account?
+
+Yes. This actor accepts agentic payments: an agent can pay per run with USDC through the x402 protocol, or with a Skyfire PAY token, and no Apify account is needed. See [AI agents and x402 payments](../agentic-payments.md).
+
+### Can I get a custom version?
+
+Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24@gmail.com or visit [AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis).
+
+## Related Car & Vehicle Scrapers
+
+- [AutoTrader.ca Scraper: Car Prices, VIN, Mileage & Dealers](autotrader-canada.md): Scrape AutoTrader.ca car listings: price, mileage, VIN, specs, dealer phone and photos from any search or the filter form. Optional Find...
+- [CarGurus Scraper: US, Canada & UK Car Listings, VIN & Prices](cargurus-listings-scraper.md): Scrape CarGurus car listings from cargurus.com, .ca and .co.uk by search URL or ZIP code: price, deal rating, mileage, VIN, specs, dealer...
+- [AutoScout24 Scraper: Car Listings, Price Drop Alerts & Dealers](autoscout24.md): Scrape AutoScout24 car listings from 9 European sites, or monitor a search: each scheduled run returns only new cars, price drops and sold...
+- [Kijiji.ca Scraper: Autos, Real Estate & Classifieds](kijiji-scraper.md): Scrape Kijiji.ca listings from any search or ad URL: cars, real estate and every other category. Get price, location, phone number, specs...
+- [AutoTrader.ca Price Drop Monitor & Car Scraper](autotrader-ca.md): Monitor AutoTrader Canada searches and get only new listings, price drops and sold cars since the last run, with price history. Schedule it...
+- [AutoTrader South Africa Price Drop Monitor and Scraper](autotrader-co-za-scraper.md): Track autotrader.co.za for new listings, price drops and sold cars, or scrape every listing with price, mileage, specs and dealer. Optional...
+
+## More
+
+- Full catalog: [all 67 actors](../README.md)
+- Website page: [https://automationbyexperts.com/apify/pistonheads](https://automationbyexperts.com/apify/pistonheads?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
+- Markdown version for AI tools: [https://automationbyexperts.com/apify/pistonheads.md](https://automationbyexperts.com/apify/pistonheads.md)
+
+---
+
+# Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data
+
+**Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Scrape Smyths Toys UK and Ireland by category, search or product URL. Get prices, was prices, discounts, EAN barcodes, brand, ratings, reviews, images and descriptions, plus delivery and click & collect stock. Track LEGO and toy prices. Proxies included on paid plans.
+
+[Run it on Apify](https://apify.com/fayoussef/smythstoys-scraper?fpr=youssef) | [Actor page on AutomationByExperts](https://automationbyexperts.com/apify/smythstoys-scraper?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) | [All E-commerce & Marketplace Scrapers](../categories/ecommerce-scrapers.md)
+
+## Key facts
+
+| | |
+|---|---|
+| Category | [E-commerce & Marketplace Scrapers](../categories/ecommerce-scrapers.md) |
+| Runs on | Apify cloud, nothing to install and no server to manage |
+| Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
+| Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/smythstoys-scraper?fpr=youssef)) |
+| Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
+| Catalog updated | 2026-12-08 |
+
+## What you can do with Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data
+
+- **[Scrape LEGO prices and EAN codes from Smyths Toys UK](https://apify.com/fayoussef/smythstoys-scraper/examples/smyths-toys-lego-prices-ean?fpr=youssef)**: Collect every LEGO set listed on Smyths Toys UK with its current price, was price, discount, EAN barcode, rating, review count, age range and product images. Useful for LEGO price tracking, retail price comparison and...
+
+## How to use Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data
+
+### No code
+
+1. Open the actor on Apify and sign in, or create a free Apify account.
+2. Fill in the input form, or paste the example input below, and click **Start**.
+3. Download the results as JSON, CSV, Excel, XML or HTML, or send them to Make, Zapier, n8n or a webhook.
+
+### Example input
+
+```json
+{
+  "startUrls": [
+    {
+      "url": "https://www.smythstoys.com/uk/en-gb/search?text=lego"
+    }
+  ],
+  "maxItems": 100,
+  "includeDetails": true,
+  "includeStock": false,
+  "maxConcurrency": 3
+}
+```
+
+### Python
+
+```bash
+pip install apify-client
+```
+
+```python
+from apify_client import ApifyClient
+
+client = ApifyClient("<YOUR_APIFY_TOKEN>")
+run_input = {'startUrls': [{'url': 'https://www.smythstoys.com/uk/en-gb/search?text=lego'}],
+ 'maxItems': 100,
+ 'includeDetails': True,
+ 'includeStock': False,
+ 'maxConcurrency': 3}
+run = client.actor("fayoussef/smythstoys-scraper").call(run_input=run_input)
+
+for item in client.dataset(run["defaultDatasetId"]).iterate_items():
+    print(item)
+```
+
+### JavaScript / Node.js
+
+```bash
+npm install apify-client
+```
+
+```javascript
+import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: '<YOUR_APIFY_TOKEN>' });
+const input = {
+  "startUrls": [
+    {
+      "url": "https://www.smythstoys.com/uk/en-gb/search?text=lego"
+    }
+  ],
+  "maxItems": 100,
+  "includeDetails": true,
+  "includeStock": false,
+  "maxConcurrency": 3
+};
+const run = await client.actor('fayoussef/smythstoys-scraper').call(input);
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+console.log(items);
+```
+
+### cURL (run and get the results in one call)
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/fayoussef~smythstoys-scraper/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
+  -H "Content-Type: application/json" \
+  -d '{"startUrls": [{"url": "https://www.smythstoys.com/uk/en-gb/search?text=lego"}], "maxItems": 100, "includeDetails": true, "includeStock": false, "maxConcurrency": 3}'
+```
+
+### From AI agents (MCP)
+
+Add the Apify MCP server to Claude, ChatGPT, Cursor or any MCP client with this URL, and the agent can run the actor for you:
+
+```text
+https://mcp.apify.com?tools=fayoussef/smythstoys-scraper
+```
+
+Your Apify API token is under **Settings > API & Integrations** in the [Apify Console](https://console.apify.com/settings/integrations?fpr=youssef).
+
+### From AI agents with no Apify account (x402 or Skyfire)
+
+This actor accepts [agentic payments](../agentic-payments.md): an AI agent can run it and pay per run with USDC (x402) or a Skyfire token, with no Apify account.
+
+```bash
+# x402: TOKEN is the prepaid token bought from Apify AGI with USDC on Base
+curl -X POST "https://api.apify.com/v2/acts/fayoussef~smythstoys-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" -d '{}'
+
+# Skyfire: send the PAY token instead
+curl -X POST "https://api.apify.com/v2/acts/fayoussef~smythstoys-scraper/run-sync-get-dataset-items" \
+  -H "skyfire-pay-id: $SKYFIRE_PAY_TOKEN" -H "Content-Type: application/json" -d '{}'
+```
+
+With MCP and Skyfire: `https://mcp.apify.com?payment=skyfire&tools=fayoussef/smythstoys-scraper`
+
+## FAQ
+
+### Is Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data free to try?
+
+Yes. You can start it with a free Apify account. Free runs have usage limits, and larger jobs need an [Apify plan](https://apify.com/pricing?fpr=youssef). The current rate is shown on the [Store page](https://apify.com/fayoussef/smythstoys-scraper?fpr=youssef).
+
+### Do I need to know how to code?
+
+No. The actor runs from a form in the Apify Console. Code is only needed if you want to call it from your own app, and the snippets above cover Python, JavaScript and cURL.
+
+### What formats can I export the data in?
+
+JSON, CSV, Excel, XML and HTML from the Console, or directly through the Apify API. Runs can also be scheduled and pushed to Make, Zapier, n8n or any webhook.
+
+### Can AI agents use it?
+
+Yes. Connect the Apify MCP server with `https://mcp.apify.com?tools=fayoussef/smythstoys-scraper` and Claude, ChatGPT, Cursor or any MCP client can run it and read the results.
+
+### Can an AI agent run it without an Apify account?
+
+Yes. This actor accepts agentic payments: an agent can pay per run with USDC through the x402 protocol, or with a Skyfire PAY token, and no Apify account is needed. See [AI agents and x402 payments](../agentic-payments.md).
+
+### Can I get a custom version?
+
+Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24@gmail.com or visit [AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis).
+
+## Related E-commerce & Marketplace Scrapers
+
+- [Wallapop Scraper: Deal Alerts, New Listings & Price Drops](wallapop-scraper.md): Get alerted to new Wallapop listings and price drops, and spot the ones priced under the search median. Works for any search in Spain...
+- [Fnac.com Scraper: Products, Prices, EAN, Stock & Reviews](fnac-data-scraping.md): Scrape fnac.com products from any search, category or product URL, or by keyword with brand, category, price, seller and stock filters. Get...
+- [Skroutz Scraper: Greek Price Comparison, Offers & History](skroutz-scraper.md): Scrape Skroutz, Greece's largest price comparison site, plus Skroutz Cyprus, Bulgaria, Romania, Germany and Malta. Paste any category...
+- [G2G Price Monitor: Undercut & Price Drop Alerts](g2g-offer-scraper.md): Monitor G2G.com prices and get alerted when a seller undercuts you, a price drops or a new offer appears. Also scrapes every offer, seller...
+- [RONA Scraper: Canada Home Improvement Prices, Stock & Specs](rona-scraper.md): Scrape RONA.ca products in English and French from any category, search or product URL. Export price, sale price, regular price, stock by...
+- [Bike24 Scraper: Cycling Product Prices, Stock & Specs](bike24-result-scraper.md): Our bike24.com scraper effortlessly gathers URLs from all pages and extracts detailed information from each product page
+
+## More
+
+- Full catalog: [all 67 actors](../README.md)
+- Website page: [https://automationbyexperts.com/apify/smythstoys-scraper](https://automationbyexperts.com/apify/smythstoys-scraper?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
+- Markdown version for AI tools: [https://automationbyexperts.com/apify/smythstoys-scraper.md](https://automationbyexperts.com/apify/smythstoys-scraper.md)
+
+---
+
 # GitHub Developer Lead Finder & Email Enricher
 
 **GitHub Developer Lead Finder & Email Enricher** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B outreach.
@@ -4988,7 +4988,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/github-developer-leads?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with GitHub Developer Lead Finder & Email Enricher
 
@@ -5126,8 +5126,8 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Canada411 Scraper: Phone Numbers, Names & Addresses](canada411-ca.md): Scrape Canada411.ca, Canada's phone directory: names, phone numbers and full addresses for businesses and people. Search by name or...
 - [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](whop-clipping-campaigns-scraper.md): Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a...
 - [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
-- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
 - [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
+- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
 
 ## More
 
@@ -5152,7 +5152,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/centris-property-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Centris.ca Scraper: Quebec Real Estate Listings & Photos
 
@@ -5304,7 +5304,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/kijiji-business-leads?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use Kijiji Dealer & Business Leads: Phones, Websites, Addresses
 
@@ -5421,173 +5421,14 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Canada411 Scraper: Phone Numbers, Names & Addresses](canada411-ca.md): Scrape Canada411.ca, Canada's phone directory: names, phone numbers and full addresses for businesses and people. Search by name or...
 - [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](whop-clipping-campaigns-scraper.md): Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a...
 - [GitHub Developer Lead Finder & Email Enricher](github-developer-leads.md): Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B...
-- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
 - [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
+- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
 
 ## More
 
 - Full catalog: [all 67 actors](../README.md)
 - Website page: [https://automationbyexperts.com/apify/kijiji-business-leads](https://automationbyexperts.com/apify/kijiji-business-leads?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
 - Markdown version for AI tools: [https://automationbyexperts.com/apify/kijiji-business-leads.md](https://automationbyexperts.com/apify/kijiji-business-leads.md)
-
----
-
-# Luma Events Scraper: New Event Alerts & Organizer Leads
-
-**Luma Events Scraper: New Event Alerts & Organizer Leads** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles. Webhook or Telegram alerts. Also exports dates, venues with GPS, ticket prices and guest counts.
-
-[Run it on Apify](https://apify.com/fayoussef/luma-events-scraper?fpr=youssef) | [Actor page on AutomationByExperts](https://automationbyexperts.com/apify/luma-events-scraper?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) | [All Lead Generation Actors](../categories/lead-generation.md)
-
-## Key facts
-
-| | |
-|---|---|
-| Category | [Lead Generation Actors](../categories/lead-generation.md) |
-| Runs on | Apify cloud, nothing to install and no server to manage |
-| Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
-| Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/luma-events-scraper?fpr=youssef)) |
-| Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
-
-## What you can do with Luma Events Scraper: New Event Alerts & Organizer Leads
-
-- **[Find upcoming AI events in San Francisco](https://apify.com/fayoussef/luma-events-scraper/examples/ai-events-in-san-francisco?fpr=youssef)**: Discovers every AI event listed for San Francisco on Luma and opens each one for the full description, date, venue, ticket types and host profiles with Instagram, LinkedIn and X handles. Sponsors and community managers...
-
-## How to use Luma Events Scraper: New Event Alerts & Organizer Leads
-
-### No code
-
-1. Open the actor on Apify and sign in, or create a free Apify account.
-2. Fill in the input form, or paste the example input below, and click **Start**.
-3. Download the results as JSON, CSV, Excel, XML or HTML, or send them to Make, Zapier, n8n or a webhook.
-
-### Example input
-
-```json
-{
-  "cities": [
-    "sf"
-  ],
-  "category": "ai",
-  "fetchEventDetails": true,
-  "maxEvents": 100
-}
-```
-
-### Python
-
-```bash
-pip install apify-client
-```
-
-```python
-from apify_client import ApifyClient
-
-client = ApifyClient("<YOUR_APIFY_TOKEN>")
-run_input = {'cities': ['sf'], 'category': 'ai', 'fetchEventDetails': True, 'maxEvents': 100}
-run = client.actor("fayoussef/luma-events-scraper").call(run_input=run_input)
-
-for item in client.dataset(run["defaultDatasetId"]).iterate_items():
-    print(item)
-```
-
-### JavaScript / Node.js
-
-```bash
-npm install apify-client
-```
-
-```javascript
-import { ApifyClient } from 'apify-client';
-
-const client = new ApifyClient({ token: '<YOUR_APIFY_TOKEN>' });
-const input = {
-  "cities": [
-    "sf"
-  ],
-  "category": "ai",
-  "fetchEventDetails": true,
-  "maxEvents": 100
-};
-const run = await client.actor('fayoussef/luma-events-scraper').call(input);
-const { items } = await client.dataset(run.defaultDatasetId).listItems();
-console.log(items);
-```
-
-### cURL (run and get the results in one call)
-
-```bash
-curl -X POST "https://api.apify.com/v2/acts/fayoussef~luma-events-scraper/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
-  -H "Content-Type: application/json" \
-  -d '{"cities": ["sf"], "category": "ai", "fetchEventDetails": true, "maxEvents": 100}'
-```
-
-### From AI agents (MCP)
-
-Add the Apify MCP server to Claude, ChatGPT, Cursor or any MCP client with this URL, and the agent can run the actor for you:
-
-```text
-https://mcp.apify.com?tools=fayoussef/luma-events-scraper
-```
-
-Your Apify API token is under **Settings > API & Integrations** in the [Apify Console](https://console.apify.com/settings/integrations?fpr=youssef).
-
-### From AI agents with no Apify account (x402 or Skyfire)
-
-This actor accepts [agentic payments](../agentic-payments.md): an AI agent can run it and pay per run with USDC (x402) or a Skyfire token, with no Apify account.
-
-```bash
-# x402: TOKEN is the prepaid token bought from Apify AGI with USDC on Base
-curl -X POST "https://api.apify.com/v2/acts/fayoussef~luma-events-scraper/run-sync-get-dataset-items" \
-  -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" -d '{}'
-
-# Skyfire: send the PAY token instead
-curl -X POST "https://api.apify.com/v2/acts/fayoussef~luma-events-scraper/run-sync-get-dataset-items" \
-  -H "skyfire-pay-id: $SKYFIRE_PAY_TOKEN" -H "Content-Type: application/json" -d '{}'
-```
-
-With MCP and Skyfire: `https://mcp.apify.com?payment=skyfire&tools=fayoussef/luma-events-scraper`
-
-## FAQ
-
-### Is Luma Events Scraper: New Event Alerts & Organizer Leads free to try?
-
-Yes. You can start it with a free Apify account. Free runs have usage limits, and larger jobs need an [Apify plan](https://apify.com/pricing?fpr=youssef). The current rate is shown on the [Store page](https://apify.com/fayoussef/luma-events-scraper?fpr=youssef).
-
-### Do I need to know how to code?
-
-No. The actor runs from a form in the Apify Console. Code is only needed if you want to call it from your own app, and the snippets above cover Python, JavaScript and cURL.
-
-### What formats can I export the data in?
-
-JSON, CSV, Excel, XML and HTML from the Console, or directly through the Apify API. Runs can also be scheduled and pushed to Make, Zapier, n8n or any webhook.
-
-### Can AI agents use it?
-
-Yes. Connect the Apify MCP server with `https://mcp.apify.com?tools=fayoussef/luma-events-scraper` and Claude, ChatGPT, Cursor or any MCP client can run it and read the results.
-
-### Can an AI agent run it without an Apify account?
-
-Yes. This actor accepts agentic payments: an agent can pay per run with USDC through the x402 protocol, or with a Skyfire PAY token, and no Apify account is needed. See [AI agents and x402 payments](../agentic-payments.md).
-
-### Can I get a custom version?
-
-Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24@gmail.com or visit [AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis).
-
-## Related Lead Generation Actors
-
-- [Journalist Request Finder: HARO Alternative for Digital PR](journalist-request-finder.md): Find live journalist source requests in one feed, pulled from SourceBottle call-outs and #journorequest posts on Bluesky and Mastodon...
-- [Canada411 Scraper: Phone Numbers, Names & Addresses](canada411-ca.md): Scrape Canada411.ca, Canada's phone directory: names, phone numbers and full addresses for businesses and people. Search by name or...
-- [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](whop-clipping-campaigns-scraper.md): Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a...
-- [GitHub Developer Lead Finder & Email Enricher](github-developer-leads.md): Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B...
-- [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
-- [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
-
-## More
-
-- Full catalog: [all 67 actors](../README.md)
-- Website page: [https://automationbyexperts.com/apify/luma-events-scraper](https://automationbyexperts.com/apify/luma-events-scraper?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
-- Markdown version for AI tools: [https://automationbyexperts.com/apify/luma-events-scraper.md](https://automationbyexperts.com/apify/luma-events-scraper.md)
 
 ---
 
@@ -5606,7 +5447,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/naukrigulf-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages
 
@@ -5765,6 +5606,315 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 
 ---
 
+# Luma Events Scraper: New Event Alerts & Organizer Leads
+
+**Luma Events Scraper: New Event Alerts & Organizer Leads** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles. Webhook or Telegram alerts. Also exports dates, venues with GPS, ticket prices and guest counts.
+
+[Run it on Apify](https://apify.com/fayoussef/luma-events-scraper?fpr=youssef) | [Actor page on AutomationByExperts](https://automationbyexperts.com/apify/luma-events-scraper?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) | [All Lead Generation Actors](../categories/lead-generation.md)
+
+## Key facts
+
+| | |
+|---|---|
+| Category | [Lead Generation Actors](../categories/lead-generation.md) |
+| Runs on | Apify cloud, nothing to install and no server to manage |
+| Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
+| Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/luma-events-scraper?fpr=youssef)) |
+| Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
+| Catalog updated | 2026-12-08 |
+
+## What you can do with Luma Events Scraper: New Event Alerts & Organizer Leads
+
+- **[Find upcoming AI events in San Francisco](https://apify.com/fayoussef/luma-events-scraper/examples/ai-events-in-san-francisco?fpr=youssef)**: Discovers every AI event listed for San Francisco on Luma and opens each one for the full description, date, venue, ticket types and host profiles with Instagram, LinkedIn and X handles. Sponsors and community managers...
+
+## How to use Luma Events Scraper: New Event Alerts & Organizer Leads
+
+### No code
+
+1. Open the actor on Apify and sign in, or create a free Apify account.
+2. Fill in the input form, or paste the example input below, and click **Start**.
+3. Download the results as JSON, CSV, Excel, XML or HTML, or send them to Make, Zapier, n8n or a webhook.
+
+### Example input
+
+```json
+{
+  "cities": [
+    "sf"
+  ],
+  "category": "ai",
+  "fetchEventDetails": true,
+  "maxEvents": 100
+}
+```
+
+### Python
+
+```bash
+pip install apify-client
+```
+
+```python
+from apify_client import ApifyClient
+
+client = ApifyClient("<YOUR_APIFY_TOKEN>")
+run_input = {'cities': ['sf'], 'category': 'ai', 'fetchEventDetails': True, 'maxEvents': 100}
+run = client.actor("fayoussef/luma-events-scraper").call(run_input=run_input)
+
+for item in client.dataset(run["defaultDatasetId"]).iterate_items():
+    print(item)
+```
+
+### JavaScript / Node.js
+
+```bash
+npm install apify-client
+```
+
+```javascript
+import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: '<YOUR_APIFY_TOKEN>' });
+const input = {
+  "cities": [
+    "sf"
+  ],
+  "category": "ai",
+  "fetchEventDetails": true,
+  "maxEvents": 100
+};
+const run = await client.actor('fayoussef/luma-events-scraper').call(input);
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+console.log(items);
+```
+
+### cURL (run and get the results in one call)
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/fayoussef~luma-events-scraper/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
+  -H "Content-Type: application/json" \
+  -d '{"cities": ["sf"], "category": "ai", "fetchEventDetails": true, "maxEvents": 100}'
+```
+
+### From AI agents (MCP)
+
+Add the Apify MCP server to Claude, ChatGPT, Cursor or any MCP client with this URL, and the agent can run the actor for you:
+
+```text
+https://mcp.apify.com?tools=fayoussef/luma-events-scraper
+```
+
+Your Apify API token is under **Settings > API & Integrations** in the [Apify Console](https://console.apify.com/settings/integrations?fpr=youssef).
+
+### From AI agents with no Apify account (x402 or Skyfire)
+
+This actor accepts [agentic payments](../agentic-payments.md): an AI agent can run it and pay per run with USDC (x402) or a Skyfire token, with no Apify account.
+
+```bash
+# x402: TOKEN is the prepaid token bought from Apify AGI with USDC on Base
+curl -X POST "https://api.apify.com/v2/acts/fayoussef~luma-events-scraper/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" -d '{}'
+
+# Skyfire: send the PAY token instead
+curl -X POST "https://api.apify.com/v2/acts/fayoussef~luma-events-scraper/run-sync-get-dataset-items" \
+  -H "skyfire-pay-id: $SKYFIRE_PAY_TOKEN" -H "Content-Type: application/json" -d '{}'
+```
+
+With MCP and Skyfire: `https://mcp.apify.com?payment=skyfire&tools=fayoussef/luma-events-scraper`
+
+## FAQ
+
+### Is Luma Events Scraper: New Event Alerts & Organizer Leads free to try?
+
+Yes. You can start it with a free Apify account. Free runs have usage limits, and larger jobs need an [Apify plan](https://apify.com/pricing?fpr=youssef). The current rate is shown on the [Store page](https://apify.com/fayoussef/luma-events-scraper?fpr=youssef).
+
+### Do I need to know how to code?
+
+No. The actor runs from a form in the Apify Console. Code is only needed if you want to call it from your own app, and the snippets above cover Python, JavaScript and cURL.
+
+### What formats can I export the data in?
+
+JSON, CSV, Excel, XML and HTML from the Console, or directly through the Apify API. Runs can also be scheduled and pushed to Make, Zapier, n8n or any webhook.
+
+### Can AI agents use it?
+
+Yes. Connect the Apify MCP server with `https://mcp.apify.com?tools=fayoussef/luma-events-scraper` and Claude, ChatGPT, Cursor or any MCP client can run it and read the results.
+
+### Can an AI agent run it without an Apify account?
+
+Yes. This actor accepts agentic payments: an agent can pay per run with USDC through the x402 protocol, or with a Skyfire PAY token, and no Apify account is needed. See [AI agents and x402 payments](../agentic-payments.md).
+
+### Can I get a custom version?
+
+Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24@gmail.com or visit [AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis).
+
+## Related Lead Generation Actors
+
+- [Journalist Request Finder: HARO Alternative for Digital PR](journalist-request-finder.md): Find live journalist source requests in one feed, pulled from SourceBottle call-outs and #journorequest posts on Bluesky and Mastodon...
+- [Canada411 Scraper: Phone Numbers, Names & Addresses](canada411-ca.md): Scrape Canada411.ca, Canada's phone directory: names, phone numbers and full addresses for businesses and people. Search by name or...
+- [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](whop-clipping-campaigns-scraper.md): Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a...
+- [GitHub Developer Lead Finder & Email Enricher](github-developer-leads.md): Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B...
+- [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
+- [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
+
+## More
+
+- Full catalog: [all 67 actors](../README.md)
+- Website page: [https://automationbyexperts.com/apify/luma-events-scraper](https://automationbyexperts.com/apify/luma-events-scraper?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
+- Markdown version for AI tools: [https://automationbyexperts.com/apify/luma-events-scraper.md](https://automationbyexperts.com/apify/luma-events-scraper.md)
+
+---
+
+# llms.txt Generator: llms-full.txt for Any Website (AI SEO)
+
+**llms.txt Generator: llms-full.txt for Any Website (AI SEO)** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Generate a spec-compliant llms.txt and llms-full.txt for any website in one run. Crawls your sitemap or internal links, extracts every page's title, meta description and full Markdown content, and outputs two ready-to-upload files for ChatGPT, Claude, Perplexity and Gemini.
+
+[Run it on Apify](https://apify.com/fayoussef/llms-txt-generator?fpr=youssef) | [Actor page on AutomationByExperts](https://automationbyexperts.com/apify/llms-txt-generator?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) | [All SEO & AI Visibility](../categories/seo-ai-visibility.md)
+
+## Key facts
+
+| | |
+|---|---|
+| Category | [SEO & AI Visibility](../categories/seo-ai-visibility.md) |
+| Runs on | Apify cloud, nothing to install and no server to manage |
+| Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
+| Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/llms-txt-generator?fpr=youssef)) |
+| Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
+| Catalog updated | 2026-12-08 |
+
+## What you can do with llms.txt Generator: llms-full.txt for Any Website (AI SEO)
+
+- **[Generate llms.txt and llms-full.txt for any website](https://apify.com/fayoussef/llms-txt-generator/examples/generate-llms-txt-for-any-website?fpr=youssef)**: Paste a homepage and the Actor finds the sitemap, picks the 50 most important pages, and writes a spec compliant llms.txt index plus an llms-full.txt with the complete Markdown content of every page, ready to upload to...
+
+## How to use llms.txt Generator: llms-full.txt for Any Website (AI SEO)
+
+### No code
+
+1. Open the actor on Apify and sign in, or create a free Apify account.
+2. Fill in the input form, or paste the example input below, and click **Start**.
+3. Download the results as JSON, CSV, Excel, XML or HTML, or send them to Make, Zapier, n8n or a webhook.
+
+### Example input
+
+```json
+{
+  "websiteUrl": "https://books.toscrape.com",
+  "maxPages": 50,
+  "includeFullText": true
+}
+```
+
+### Python
+
+```bash
+pip install apify-client
+```
+
+```python
+from apify_client import ApifyClient
+
+client = ApifyClient("<YOUR_APIFY_TOKEN>")
+run_input = {'websiteUrl': 'https://books.toscrape.com', 'maxPages': 50, 'includeFullText': True}
+run = client.actor("fayoussef/llms-txt-generator").call(run_input=run_input)
+
+for item in client.dataset(run["defaultDatasetId"]).iterate_items():
+    print(item)
+```
+
+### JavaScript / Node.js
+
+```bash
+npm install apify-client
+```
+
+```javascript
+import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: '<YOUR_APIFY_TOKEN>' });
+const input = {
+  "websiteUrl": "https://books.toscrape.com",
+  "maxPages": 50,
+  "includeFullText": true
+};
+const run = await client.actor('fayoussef/llms-txt-generator').call(input);
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+console.log(items);
+```
+
+### cURL (run and get the results in one call)
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/fayoussef~llms-txt-generator/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
+  -H "Content-Type: application/json" \
+  -d '{"websiteUrl": "https://books.toscrape.com", "maxPages": 50, "includeFullText": true}'
+```
+
+### From AI agents (MCP)
+
+Add the Apify MCP server to Claude, ChatGPT, Cursor or any MCP client with this URL, and the agent can run the actor for you:
+
+```text
+https://mcp.apify.com?tools=fayoussef/llms-txt-generator
+```
+
+Your Apify API token is under **Settings > API & Integrations** in the [Apify Console](https://console.apify.com/settings/integrations?fpr=youssef).
+
+### From AI agents with no Apify account (x402 or Skyfire)
+
+This actor accepts [agentic payments](../agentic-payments.md): an AI agent can run it and pay per run with USDC (x402) or a Skyfire token, with no Apify account.
+
+```bash
+# x402: TOKEN is the prepaid token bought from Apify AGI with USDC on Base
+curl -X POST "https://api.apify.com/v2/acts/fayoussef~llms-txt-generator/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" -d '{}'
+
+# Skyfire: send the PAY token instead
+curl -X POST "https://api.apify.com/v2/acts/fayoussef~llms-txt-generator/run-sync-get-dataset-items" \
+  -H "skyfire-pay-id: $SKYFIRE_PAY_TOKEN" -H "Content-Type: application/json" -d '{}'
+```
+
+With MCP and Skyfire: `https://mcp.apify.com?payment=skyfire&tools=fayoussef/llms-txt-generator`
+
+## FAQ
+
+### Is llms.txt Generator: llms-full.txt for Any Website (AI SEO) free to try?
+
+Yes. You can start it with a free Apify account. Free runs have usage limits, and larger jobs need an [Apify plan](https://apify.com/pricing?fpr=youssef). The current rate is shown on the [Store page](https://apify.com/fayoussef/llms-txt-generator?fpr=youssef).
+
+### Do I need to know how to code?
+
+No. The actor runs from a form in the Apify Console. Code is only needed if you want to call it from your own app, and the snippets above cover Python, JavaScript and cURL.
+
+### What formats can I export the data in?
+
+JSON, CSV, Excel, XML and HTML from the Console, or directly through the Apify API. Runs can also be scheduled and pushed to Make, Zapier, n8n or any webhook.
+
+### Can AI agents use it?
+
+Yes. Connect the Apify MCP server with `https://mcp.apify.com?tools=fayoussef/llms-txt-generator` and Claude, ChatGPT, Cursor or any MCP client can run it and read the results.
+
+### Can an AI agent run it without an Apify account?
+
+Yes. This actor accepts agentic payments: an agent can pay per run with USDC through the x402 protocol, or with a Skyfire PAY token, and no Apify account is needed. See [AI agents and x402 payments](../agentic-payments.md).
+
+### Can I get a custom version?
+
+Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24@gmail.com or visit [AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis).
+
+## Related SEO & AI Visibility
+
+- [SEO Audit + AI Crawler Check: SEO, GEO & AEO Score](seo-geo-aeo-audit.md): SEO audit and AI crawler checker in one run. See what GPTBot, ClaudeBot and PerplexityBot really receive, check robots.txt and llms.txt...
+- [Google Maps Local Rank Tracker with Weekly Change Alerts](geo-grid-local-rank-tracker.md): Track where a business ranks on Google Maps across a grid, week after week. Get alerted when your Share of Local Voice drops, see which...
+- [AI Brand Visibility Tracker (ChatGPT, Perplexity & Gemini)](ai-brand-visibility-tracker.md): Is AI recommending you or your competitors? Track brand mentions, ranking position, sentiment, share of voice and cited sources in ChatGPT...
+
+## More
+
+- Full catalog: [all 67 actors](../README.md)
+- Website page: [https://automationbyexperts.com/apify/llms-txt-generator](https://automationbyexperts.com/apify/llms-txt-generator?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
+- Markdown version for AI tools: [https://automationbyexperts.com/apify/llms-txt-generator.md](https://automationbyexperts.com/apify/llms-txt-generator.md)
+
+---
+
 # Translate Excel, CSV & Websites in Bulk with AI | No API Key
 
 **Translate Excel, CSV & Websites in Bulk with AI | No API Key** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Translate Excel, CSV and Google Sheets files, whole websites, PDFs and SRT/VTT subtitles into 42 languages in one run, and get the same file back translated. Pick from 150+ AI models. Brand terms, HTML and {{variables}} stay intact, and repeat runs only pay for what changed. No API key needed.
@@ -5780,7 +5930,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/bulk-ai-translator?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use Translate Excel, CSV & Websites in Bulk with AI | No API Key
 
@@ -5920,7 +6070,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/dealer-reputation-monitor?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use Car Dealer Review Alerts: DealerRater Bad Review Monitor
 
@@ -6048,156 +6198,6 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 
 ---
 
-# llms.txt Generator: llms-full.txt for Any Website (AI SEO)
-
-**llms.txt Generator: llms-full.txt for Any Website (AI SEO)** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Generate a spec-compliant llms.txt and llms-full.txt for any website in one run. Crawls your sitemap or internal links, extracts every page's title, meta description and full Markdown content, and outputs two ready-to-upload files for ChatGPT, Claude, Perplexity and Gemini.
-
-[Run it on Apify](https://apify.com/fayoussef/llms-txt-generator?fpr=youssef) | [Actor page on AutomationByExperts](https://automationbyexperts.com/apify/llms-txt-generator?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) | [All SEO & AI Visibility](../categories/seo-ai-visibility.md)
-
-## Key facts
-
-| | |
-|---|---|
-| Category | [SEO & AI Visibility](../categories/seo-ai-visibility.md) |
-| Runs on | Apify cloud, nothing to install and no server to manage |
-| Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
-| Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/llms-txt-generator?fpr=youssef)) |
-| Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
-
-## What you can do with llms.txt Generator: llms-full.txt for Any Website (AI SEO)
-
-- **[Generate llms.txt and llms-full.txt for any website](https://apify.com/fayoussef/llms-txt-generator/examples/generate-llms-txt-for-any-website?fpr=youssef)**: Paste a homepage and the Actor finds the sitemap, picks the 50 most important pages, and writes a spec compliant llms.txt index plus an llms-full.txt with the complete Markdown content of every page, ready to upload to...
-
-## How to use llms.txt Generator: llms-full.txt for Any Website (AI SEO)
-
-### No code
-
-1. Open the actor on Apify and sign in, or create a free Apify account.
-2. Fill in the input form, or paste the example input below, and click **Start**.
-3. Download the results as JSON, CSV, Excel, XML or HTML, or send them to Make, Zapier, n8n or a webhook.
-
-### Example input
-
-```json
-{
-  "websiteUrl": "https://books.toscrape.com",
-  "maxPages": 50,
-  "includeFullText": true
-}
-```
-
-### Python
-
-```bash
-pip install apify-client
-```
-
-```python
-from apify_client import ApifyClient
-
-client = ApifyClient("<YOUR_APIFY_TOKEN>")
-run_input = {'websiteUrl': 'https://books.toscrape.com', 'maxPages': 50, 'includeFullText': True}
-run = client.actor("fayoussef/llms-txt-generator").call(run_input=run_input)
-
-for item in client.dataset(run["defaultDatasetId"]).iterate_items():
-    print(item)
-```
-
-### JavaScript / Node.js
-
-```bash
-npm install apify-client
-```
-
-```javascript
-import { ApifyClient } from 'apify-client';
-
-const client = new ApifyClient({ token: '<YOUR_APIFY_TOKEN>' });
-const input = {
-  "websiteUrl": "https://books.toscrape.com",
-  "maxPages": 50,
-  "includeFullText": true
-};
-const run = await client.actor('fayoussef/llms-txt-generator').call(input);
-const { items } = await client.dataset(run.defaultDatasetId).listItems();
-console.log(items);
-```
-
-### cURL (run and get the results in one call)
-
-```bash
-curl -X POST "https://api.apify.com/v2/acts/fayoussef~llms-txt-generator/run-sync-get-dataset-items?token=<YOUR_APIFY_TOKEN>" \
-  -H "Content-Type: application/json" \
-  -d '{"websiteUrl": "https://books.toscrape.com", "maxPages": 50, "includeFullText": true}'
-```
-
-### From AI agents (MCP)
-
-Add the Apify MCP server to Claude, ChatGPT, Cursor or any MCP client with this URL, and the agent can run the actor for you:
-
-```text
-https://mcp.apify.com?tools=fayoussef/llms-txt-generator
-```
-
-Your Apify API token is under **Settings > API & Integrations** in the [Apify Console](https://console.apify.com/settings/integrations?fpr=youssef).
-
-### From AI agents with no Apify account (x402 or Skyfire)
-
-This actor accepts [agentic payments](../agentic-payments.md): an AI agent can run it and pay per run with USDC (x402) or a Skyfire token, with no Apify account.
-
-```bash
-# x402: TOKEN is the prepaid token bought from Apify AGI with USDC on Base
-curl -X POST "https://api.apify.com/v2/acts/fayoussef~llms-txt-generator/run-sync-get-dataset-items" \
-  -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" -d '{}'
-
-# Skyfire: send the PAY token instead
-curl -X POST "https://api.apify.com/v2/acts/fayoussef~llms-txt-generator/run-sync-get-dataset-items" \
-  -H "skyfire-pay-id: $SKYFIRE_PAY_TOKEN" -H "Content-Type: application/json" -d '{}'
-```
-
-With MCP and Skyfire: `https://mcp.apify.com?payment=skyfire&tools=fayoussef/llms-txt-generator`
-
-## FAQ
-
-### Is llms.txt Generator: llms-full.txt for Any Website (AI SEO) free to try?
-
-Yes. You can start it with a free Apify account. Free runs have usage limits, and larger jobs need an [Apify plan](https://apify.com/pricing?fpr=youssef). The current rate is shown on the [Store page](https://apify.com/fayoussef/llms-txt-generator?fpr=youssef).
-
-### Do I need to know how to code?
-
-No. The actor runs from a form in the Apify Console. Code is only needed if you want to call it from your own app, and the snippets above cover Python, JavaScript and cURL.
-
-### What formats can I export the data in?
-
-JSON, CSV, Excel, XML and HTML from the Console, or directly through the Apify API. Runs can also be scheduled and pushed to Make, Zapier, n8n or any webhook.
-
-### Can AI agents use it?
-
-Yes. Connect the Apify MCP server with `https://mcp.apify.com?tools=fayoussef/llms-txt-generator` and Claude, ChatGPT, Cursor or any MCP client can run it and read the results.
-
-### Can an AI agent run it without an Apify account?
-
-Yes. This actor accepts agentic payments: an agent can pay per run with USDC through the x402 protocol, or with a Skyfire PAY token, and no Apify account is needed. See [AI agents and x402 payments](../agentic-payments.md).
-
-### Can I get a custom version?
-
-Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24@gmail.com or visit [AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis).
-
-## Related SEO & AI Visibility
-
-- [SEO Audit + AI Crawler Check: SEO, GEO & AEO Score](seo-geo-aeo-audit.md): SEO audit and AI crawler checker in one run. See what GPTBot, ClaudeBot and PerplexityBot really receive, check robots.txt and llms.txt...
-- [Google Maps Local Rank Tracker with Weekly Change Alerts](geo-grid-local-rank-tracker.md): Track where a business ranks on Google Maps across a grid, week after week. Get alerted when your Share of Local Voice drops, see which...
-- [AI Brand Visibility Tracker (ChatGPT, Perplexity & Gemini)](ai-brand-visibility-tracker.md): Is AI recommending you or your competitors? Track brand mentions, ranking position, sentiment, share of voice and cited sources in ChatGPT...
-
-## More
-
-- Full catalog: [all 67 actors](../README.md)
-- Website page: [https://automationbyexperts.com/apify/llms-txt-generator](https://automationbyexperts.com/apify/llms-txt-generator?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
-- Markdown version for AI tools: [https://automationbyexperts.com/apify/llms-txt-generator.md](https://automationbyexperts.com/apify/llms-txt-generator.md)
-
----
-
 # Plot.gr Scraper: Greek Real Estate Listings with Agent Phones
 
 **Plot.gr Scraper: Greek Real Estate Listings with Agent Phones** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Scrape plot.gr property listings in Greece: apartments, houses, land and commercial, for sale or rent. Prices, area, bedrooms, coordinates, photos and the agent's phone, email and website. Filter by area, price and size.
@@ -6213,7 +6213,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/plot-gr-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Plot.gr Scraper: Greek Real Estate Listings with Agent Phones
 
@@ -6385,7 +6385,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/podcast-guest-finder?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Podcast Scraper for Guest Booking: Shows & Host Emails
 
@@ -6527,7 +6527,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](whop-clipping-campaigns-scraper.md): Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a...
 - [GitHub Developer Lead Finder & Email Enricher](github-developer-leads.md): Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B...
 - [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
-- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
+- [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
 
 ## More
 
@@ -6552,7 +6552,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/spiti24-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Spiti24.gr Scraper: Greek Property Listings with Agent Phones
 
@@ -6724,7 +6724,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/brand-abuse-counterfeit-detector?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use Brand Protection: Fake Shop, Counterfeit & Typosquat Finder
 
@@ -6865,7 +6865,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/clinical-trials-intelligence?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use Clinical Trials Scraper: ClinicalTrials.gov Data & Monitor
 
@@ -6983,7 +6983,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](whop-clipping-campaigns-scraper.md): Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a...
 - [GitHub Developer Lead Finder & Email Enricher](github-developer-leads.md): Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B...
 - [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
-- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
+- [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
 
 ## More
 
@@ -7008,7 +7008,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/clutch-ca-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Clutch.ca Car Scraper: Used Car Prices, VIN & Carfax
 
@@ -7180,7 +7180,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/indomio-gr-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Indomio.gr Scraper: Greek Property Listings with Agency Phones
 
@@ -7352,7 +7352,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/11888-gr-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with 11888.gr Scraper: Greek Business Phones, Emails & Websites
 
@@ -7494,7 +7494,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](whop-clipping-campaigns-scraper.md): Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a...
 - [GitHub Developer Lead Finder & Email Enricher](github-developer-leads.md): Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B...
 - [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
-- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
+- [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
 
 ## More
 
@@ -7519,7 +7519,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/ai-account-watch?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use AI Account Watch: Custom Sales Trigger Alerts
 
@@ -7637,7 +7637,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](whop-clipping-campaigns-scraper.md): Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a...
 - [GitHub Developer Lead Finder & Email Enricher](github-developer-leads.md): Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B...
 - [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
-- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
+- [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
 
 ## More
 
@@ -7662,7 +7662,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/amazon-bestsellers-tracker?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use Amazon Best Sellers Scraper: Rank Tracker, 21 Marketplaces
 
@@ -7803,7 +7803,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/bazaraki-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Bazaraki Scraper: Cyprus Property, Cars & Classifieds
 
@@ -7972,7 +7972,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/business-license-feed?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use New Business License Feed: Fresh Openings by City
 
@@ -8090,7 +8090,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](whop-clipping-campaigns-scraper.md): Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a...
 - [GitHub Developer Lead Finder & Email Enricher](github-developer-leads.md): Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B...
 - [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
-- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
+- [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
 
 ## More
 
@@ -8115,7 +8115,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/business-youtube-channel-finder?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Business YouTube Channel Finder: Subscribers & Activity
 
@@ -8264,7 +8264,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](whop-clipping-campaigns-scraper.md): Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a...
 - [GitHub Developer Lead Finder & Email Enricher](github-developer-leads.md): Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B...
 - [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
-- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
+- [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
 
 ## More
 
@@ -8289,7 +8289,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/canada-vin-report?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use Canada VIN Decoder: Recalls & Market Value Report
 
@@ -8432,7 +8432,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/dataset-diff?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use Dataset Diff & Change Monitor: Only New Items From Any Actor
 
@@ -8575,7 +8575,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/eu-vat-compliance-monitor?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use VIES VAT Number Validator: Bulk EU VAT Check & Monitor
 
@@ -8718,7 +8718,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/license-roster-monitor?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use License Lookup & Verification: Bulk Contractor, Nurse, NPI
 
@@ -8861,7 +8861,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/map-violation-monitor?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use MAP Price Monitor: Amazon, eBay Violations & Rogue Sellers
 
@@ -9002,7 +9002,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/multi-marketplace-price-checker?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use Amazon, eBay, Best Buy & Newegg Price Checker by ASIN or UPC
 
@@ -9143,7 +9143,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/saas-price-hike-monitor?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with SaaS Price Hike Monitor: Pricing Page Change Alerts
 
@@ -9322,7 +9322,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/spitogatos-cy-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Cyprus Property Alerts: New Listings and Price Drops
 
@@ -9493,7 +9493,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/usda-report-watcher?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with USDA Report Watcher: New WASDE & ERS Data File Alerts
 
@@ -9671,7 +9671,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/website-change-monitor?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## How to use Website Change Monitor and Competitor Price Tracker
 
@@ -9814,7 +9814,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/xe-gr-price-drop-radar?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with XE.gr Price Drop Alerts: Greek Property Price Cuts & Relists
 
@@ -9994,7 +9994,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/xo-gr-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Greek Business Leads: New Business Alerts from XO.gr
 
@@ -10139,7 +10139,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](whop-clipping-campaigns-scraper.md): Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a...
 - [GitHub Developer Lead Finder & Email Enricher](github-developer-leads.md): Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B...
 - [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
-- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
+- [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
 
 ## More
 
@@ -10164,7 +10164,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/coches-net-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with coches.net Scraper: Spain Used Car Prices, Deals & Dealers
 
@@ -10335,7 +10335,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/company-domain-to-job-postings?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Hiring Signal Alerts: New Jobs at Companies You Watch
 
@@ -10481,7 +10481,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](whop-clipping-campaigns-scraper.md): Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a...
 - [GitHub Developer Lead Finder & Email Enricher](github-developer-leads.md): Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B...
 - [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
-- [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
+- [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
 
 ## More
 
@@ -10506,7 +10506,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/fotocasa-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Fotocasa Scraper: Spain Property Listings, Agency Phones
 
@@ -10674,7 +10674,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/invoice-utility-bill-extractor?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Invoice & Utility Bill Data Extractor: Totals, kWh, Line Items
 
@@ -10844,7 +10844,7 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/tennis-abstract-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-06 |
+| Catalog updated | 2026-12-08 |
 
 ## What you can do with Tennis Abstract Scraper: ATP & WTA Match Stats
 
