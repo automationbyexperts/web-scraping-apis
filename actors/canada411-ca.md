@@ -1,6 +1,6 @@
 # Canada411 Scraper: Phone Numbers, Names & Addresses
 
-**Canada411 Scraper: Phone Numbers, Names & Addresses** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Scrape Canada411.ca, Canada's phone directory: names, phone numbers and full addresses for businesses and people. Search by name or category and city, or by street address to find who lives or works there. Export to JSON, CSV or Excel.
+**Canada411 Scraper: Phone Numbers, Names & Addresses** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Scrape Canada411.ca, Canada's phone directory: names, phone numbers and addresses. Look up hundreds of names across many cities in one run, reverse-lookup phone numbers, or find who is listed at a street address. Export to JSON, CSV or Excel.
 
 [Run it on Apify](https://apify.com/fayoussef/canada411-ca?fpr=youssef) | [Actor page on AutomationByExperts](https://automationbyexperts.com/apify/canada411-ca?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) | [All Lead Generation Actors](../categories/lead-generation.md)
 
@@ -13,7 +13,7 @@
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/canada411-ca?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-08 |
+| Catalog updated | 2026-12-15 |
 
 ## What you can do with Canada411 Scraper: Phone Numbers, Names & Addresses
 
@@ -140,12 +140,12 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Journalist Request Finder: HARO Alternative for Digital PR](journalist-request-finder.md): Find live journalist source requests in one feed, pulled from SourceBottle call-outs and #journorequest posts on Bluesky and Mastodon...
 - [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](whop-clipping-campaigns-scraper.md): Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a...
 - [GitHub Developer Lead Finder & Email Enricher](github-developer-leads.md): Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B...
-- [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
 - [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](naukrigulf-scraper.md): Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8...
+- [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](kijiji-business-leads.md): Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address...
 - [Luma Events Scraper: New Event Alerts & Organizer Leads](luma-events-scraper.md): Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles...
 
 ## More
 
-- Full catalog: [all 67 actors](../README.md)
+- Full catalog: [all 68 actors](../README.md)
 - Website page: [https://automationbyexperts.com/apify/canada411-ca](https://automationbyexperts.com/apify/canada411-ca?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
 - Markdown version for AI tools: [https://automationbyexperts.com/apify/canada411-ca.md](https://automationbyexperts.com/apify/canada411-ca.md)

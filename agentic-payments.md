@@ -1,8 +1,8 @@
 # Web Scraping APIs for AI Agents: Pay per Run with x402 (USDC) or Skyfire, No Account
 
-> 67 ready-to-run scrapers by AutomationByExperts that an AI agent can discover, run and pay for on its own: no Apify account, no API key sign-up, no subscription. The agent pays per run with USDC on Base through the x402 protocol, or with a Skyfire PAY token, and gets structured JSON back in the same HTTP call.
+> 68 ready-to-run scrapers by AutomationByExperts that an AI agent can discover, run and pay for on its own: no Apify account, no API key sign-up, no subscription. The agent pays per run with USDC on Base through the x402 protocol, or with a Skyfire PAY token, and gets structured JSON back in the same HTTP call.
 
-**67 agent-payable actors** | Updated 2026-12-08 | [Full catalog](README.md) | [llms.txt](llms.txt)
+**68 agent-payable actors** | Updated 2026-12-15 | [Full catalog](README.md) | [llms.txt](llms.txt)
 
 ## How it works
 
@@ -111,20 +111,20 @@ Replace `<actor-name>` above with the name in the second column. Each guide has 
 |---|---|---|---|
 | [Brand Protection: Fake Shop, Counterfeit & Typosquat Finder](https://apify.com/fayoussef/brand-abuse-counterfeit-detector?fpr=youssef) | `brand-abuse-counterfeit-detector` | Find fake webshops, counterfeit marketplace listings, typosquatted domains and impersonation profiles abusing your brand. AI classifies... | [Guide](actors/brand-abuse-counterfeit-detector.md) |
 | [Amazon Best Sellers Scraper: Rank Tracker, 21 Marketplaces](https://apify.com/fayoussef/amazon-bestsellers-tracker?fpr=youssef) | `amazon-bestsellers-tracker` | Track Amazon Best Sellers and New Releases ranks 1-100 in 21 marketplaces (US, UK, DE, FR, JP, IN, BR and more). Each run shows what moved... | [Guide](actors/amazon-bestsellers-tracker.md) |
-| [MAP Price Monitor: Amazon, eBay Violations & Rogue Sellers](https://apify.com/fayoussef/map-violation-monitor?fpr=youssef) | `map-violation-monitor` | Enter your products and MAP prices and get every public offer advertised below them on Amazon, eBay, Best Buy and Newegg. AI verifies each... | [Guide](actors/map-violation-monitor.md) |
 | [Amazon, eBay, Best Buy & Newegg Price Checker by ASIN or UPC](https://apify.com/fayoussef/multi-marketplace-price-checker?fpr=youssef) | `multi-marketplace-price-checker` | Paste ASINs, UPCs, model numbers or product names and get what that exact product sells for on Amazon, eBay, Best Buy and Newegg. AI... | [Guide](actors/multi-marketplace-price-checker.md) |
 | [SaaS Price Hike Monitor: Pricing Page Change Alerts](https://apify.com/fayoussef/saas-price-hike-monitor?fpr=youssef) | `saas-price-hike-monitor` | Watch the pricing pages of the software you pay for and get warned before renewal: price increases with old and new price, removed free... | [Guide](actors/saas-price-hike-monitor.md) |
+| [Amazon MAP Violation Alerts: Sellers Below Your MAP](https://apify.com/fayoussef/map-violation-monitor?fpr=youssef) | `map-violation-monitor` | Get a Slack, Discord, Telegram or webhook alert when an Amazon seller advertises your ASIN below MAP. Reads every new offer on each ASIN... | [Guide](actors/map-violation-monitor.md) |
 
 ### Lead Generation Actors
 
 | Actor | Actor name for the API | What it does | Guide |
 |---|---|---|---|
 | [Journalist Request Finder: HARO Alternative for Digital PR](https://apify.com/fayoussef/journalist-request-finder?fpr=youssef) | `journalist-request-finder` | Find live journalist source requests in one feed, pulled from SourceBottle call-outs and #journorequest posts on Bluesky and Mastodon... | [Guide](actors/journalist-request-finder.md) |
-| [Canada411 Scraper: Phone Numbers, Names & Addresses](https://apify.com/fayoussef/canada411-ca?fpr=youssef) | `canada411-ca` | Scrape Canada411.ca, Canada's phone directory: names, phone numbers and full addresses for businesses and people. Search by name or... | [Guide](actors/canada411-ca.md) |
+| [Canada411 Scraper: Phone Numbers, Names & Addresses](https://apify.com/fayoussef/canada411-ca?fpr=youssef) | `canada411-ca` | Scrape Canada411.ca, Canada's phone directory: names, phone numbers and addresses. Look up hundreds of names across many cities in one run... | [Guide](actors/canada411-ca.md) |
 | [Whop Scraper: Content Rewards, Clipping & UGC Campaigns](https://apify.com/fayoussef/whop-clipping-campaigns-scraper?fpr=youssef) | `whop-clipping-campaigns-scraper` | Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a... | [Guide](actors/whop-clipping-campaigns-scraper.md) |
 | [GitHub Developer Lead Finder & Email Enricher](https://apify.com/fayoussef/github-developer-leads?fpr=youssef) | `github-developer-leads` | Find developers on GitHub and enrich each one with verified email, company, location, skills, and social links for recruiting and B2B... | [Guide](actors/github-developer-leads.md) |
-| [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](https://apify.com/fayoussef/kijiji-business-leads?fpr=youssef) | `kijiji-business-leads` | Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address... | [Guide](actors/kijiji-business-leads.md) |
 | [Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages](https://apify.com/fayoussef/naukrigulf-scraper?fpr=youssef) | `naukrigulf-scraper` | Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8... | [Guide](actors/naukrigulf-scraper.md) |
+| [Kijiji Dealer & Business Leads: Phones, Websites, Addresses](https://apify.com/fayoussef/kijiji-business-leads?fpr=youssef) | `kijiji-business-leads` | Turn any Kijiji.ca search into a B2B lead list: one row per dealer, property manager or local business, with phone, website, address... | [Guide](actors/kijiji-business-leads.md) |
 | [Luma Events Scraper: New Event Alerts & Organizer Leads](https://apify.com/fayoussef/luma-events-scraper?fpr=youssef) | `luma-events-scraper` | Get alerted to new Luma (lu.ma) events in your city or calendar, with the organizer's Instagram, LinkedIn, TikTok, X and YouTube handles... | [Guide](actors/luma-events-scraper.md) |
 | [Podcast Scraper for Guest Booking: Shows & Host Emails](https://apify.com/fayoussef/podcast-guest-finder?fpr=youssef) | `podcast-guest-finder` | Find podcasts that book guests, with the host's contact email. Search any niche across Apple Podcasts, keep active, guest-friendly shows... | [Guide](actors/podcast-guest-finder.md) |
 | [Clinical Trials Scraper: ClinicalTrials.gov Data & Monitor](https://apify.com/fayoussef/clinical-trials-intelligence?fpr=youssef) | `clinical-trials-intelligence` | Scrape clinical trials from ClinicalTrials.gov via the official v2 API. Search 500,000+ studies by condition, sponsor, drug, phase, status... | [Guide](actors/clinical-trials-intelligence.md) |
@@ -132,8 +132,8 @@ Replace `<actor-name>` above with the name in the second column. Each guide has 
 | [AI Account Watch: Custom Sales Trigger Alerts](https://apify.com/fayoussef/ai-account-watch?fpr=youssef) | `ai-account-watch` | Watch a list of companies and get alerted when one does what you describe in plain English: raises funding, hires a CMO, opens a location... | [Guide](actors/ai-account-watch.md) |
 | [New Business License Feed: Fresh Openings by City](https://apify.com/fayoussef/business-license-feed?fpr=youssef) | `business-license-feed` | Every business, food, liquor and trade license newly issued in Chicago, Los Angeles, New York, Seattle and New Orleans, filtered to the... | [Guide](actors/business-license-feed.md) |
 | [Business YouTube Channel Finder: Subscribers & Activity](https://apify.com/fayoussef/business-youtube-channel-finder?fpr=youssef) | `business-youtube-channel-finder` | Find the YouTube channel of any business from its website, name or a Google Maps dataset. Get subscribers, videos, views, join date, latest... | [Guide](actors/business-youtube-channel-finder.md) |
-| [Greek Business Leads: New Business Alerts from XO.gr](https://apify.com/fayoussef/xo-gr-scraper?fpr=youssef) | `xo-gr-scraper` | Get Greek business leads from xo.gr (Chrysos Odigos, the Greek Yellow Pages) by category and place, and get alerted when new businesses... | [Guide](actors/xo-gr-scraper.md) |
 | [Hiring Signal Alerts: New Jobs at Companies You Watch](https://apify.com/fayoussef/company-domain-to-job-postings?fpr=youssef) | `company-domain-to-job-postings` | Watch a list of company domains and get alerted when they post a new job matching your keywords. Finds each company's Greenhouse, Lever... | [Guide](actors/company-domain-to-job-postings.md) |
+| [Greek Business Leads: New Business Alerts from XO.gr](https://apify.com/fayoussef/xo-gr-scraper?fpr=youssef) | `xo-gr-scraper` | Get Greek business leads from xo.gr (Chrysos Odigos, the Greek Yellow Pages) by category and place, and get alerted when new businesses... | [Guide](actors/xo-gr-scraper.md) |
 
 ### Bulk AI Tools
 
@@ -143,6 +143,7 @@ Replace `<actor-name>` above with the name in the second column. Each guide has 
 | [Bulk AI Image Generator & Photo Editor: Nano Banana Pro](https://apify.com/fayoussef/bulk-ai-image-generator?fpr=youssef) | `bulk-ai-image-generator` | Generate hundreds of AI images from prompts or an Excel/CSV file, or edit your own product photos in bulk: white or transparent background... | [Guide](actors/bulk-ai-image-generator.md) |
 | [Bulk Text to Speech: MP3 + SRT Subtitles \| No API Key](https://apify.com/fayoussef/bulk-text-to-speech?fpr=youssef) | `bulk-text-to-speech` | Convert texts or an Excel/CSV file into MP3 voiceovers with perfectly timed SRT/VTT subtitles. 322 neural voices in 75 languages... | [Guide](actors/bulk-text-to-speech.md) |
 | [Translate Excel, CSV & Websites in Bulk with AI \| No API Key](https://apify.com/fayoussef/bulk-ai-translator?fpr=youssef) | `bulk-ai-translator` | Translate Excel, CSV and Google Sheets files, whole websites, PDFs and SRT/VTT subtitles into 42 languages in one run, and get the same... | [Guide](actors/bulk-ai-translator.md) |
+| [Ask YouTube: Bulk YouTube Video Analyzer & AI Extractor](https://apify.com/fayoussef/ask-youtube?fpr=youssef) | `ask-youtube` | AI watches YouTube videos for you (picture and sound, no captions needed). Ask questions and get answers with timestamps, a combined answer... | [Guide](actors/ask-youtube.md) |
 
 ### SEO & AI Visibility
 

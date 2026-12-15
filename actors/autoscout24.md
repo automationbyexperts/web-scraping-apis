@@ -13,7 +13,7 @@
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/autoscout24?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-08 |
+| Catalog updated | 2026-12-15 |
 
 ## What you can do with AutoScout24 Scraper: Car Listings, Price Drop Alerts & Dealers
 
@@ -182,6 +182,6 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 
 ## More
 
-- Full catalog: [all 67 actors](../README.md)
+- Full catalog: [all 68 actors](../README.md)
 - Website page: [https://automationbyexperts.com/apify/autoscout24](https://automationbyexperts.com/apify/autoscout24?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
 - Markdown version for AI tools: [https://automationbyexperts.com/apify/autoscout24.md](https://automationbyexperts.com/apify/autoscout24.md)

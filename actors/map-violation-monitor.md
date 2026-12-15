@@ -1,6 +1,6 @@
-# MAP Price Monitor: Amazon, eBay Violations & Rogue Sellers
+# Amazon MAP Violation Alerts: Sellers Below Your MAP
 
-**MAP Price Monitor: Amazon, eBay Violations & Rogue Sellers** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Enter your products and MAP prices and get every public offer advertised below them on Amazon, eBay, Best Buy and Newegg. AI verifies each listing is your exact product, so accessories and variants never trigger a false violation. Graded severity, seller identity and an evidence link per row.
+**Amazon MAP Violation Alerts: Sellers Below Your MAP** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Get a Slack, Discord, Telegram or webhook alert when an Amazon seller advertises your ASIN below MAP. Reads every new offer on each ASIN with seller name, seller ID, Buy Box, shortfall and severity, and flags unauthorized sellers.
 
 [Run it on Apify](https://apify.com/fayoussef/map-violation-monitor?fpr=youssef) | [Actor page on AutomationByExperts](https://automationbyexperts.com/apify/map-violation-monitor?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) | [All Price & Brand Monitoring](../categories/price-monitoring.md)
 
@@ -13,9 +13,9 @@
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/map-violation-monitor?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-08 |
+| Catalog updated | 2026-12-15 |
 
-## How to use MAP Price Monitor: Amazon, eBay Violations & Rogue Sellers
+## How to use Amazon MAP Violation Alerts: Sellers Below Your MAP
 
 ### No code
 
@@ -100,7 +100,7 @@ With MCP and Skyfire: `https://mcp.apify.com?payment=skyfire&tools=fayoussef/map
 
 ## FAQ
 
-### Is MAP Price Monitor: Amazon, eBay Violations & Rogue Sellers free to try?
+### Is Amazon MAP Violation Alerts: Sellers Below Your MAP free to try?
 
 Yes. You can start it with a free Apify account. Free runs have usage limits, and larger jobs need an [Apify plan](https://apify.com/pricing?fpr=youssef). The current rate is shown on the [Store page](https://apify.com/fayoussef/map-violation-monitor?fpr=youssef).
 
@@ -133,6 +133,6 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 
 ## More
 
-- Full catalog: [all 67 actors](../README.md)
+- Full catalog: [all 68 actors](../README.md)
 - Website page: [https://automationbyexperts.com/apify/map-violation-monitor](https://automationbyexperts.com/apify/map-violation-monitor?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
 - Markdown version for AI tools: [https://automationbyexperts.com/apify/map-violation-monitor.md](https://automationbyexperts.com/apify/map-violation-monitor.md)
