@@ -13,7 +13,7 @@
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/amazon-bestsellers-tracker?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-15 |
+| Catalog updated | 2026-12-21 |
 
 ## How to use Amazon Best Sellers Scraper: Rank Tracker, 21 Marketplaces
 
@@ -126,13 +126,13 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 
 ## Related Price & Brand Monitoring
 
-- [Brand Protection: Fake Shop, Counterfeit & Typosquat Finder](brand-abuse-counterfeit-detector.md): Find fake webshops, counterfeit marketplace listings, typosquatted domains and impersonation profiles abusing your brand. AI classifies...
 - [Amazon, eBay, Best Buy & Newegg Price Checker by ASIN or UPC](multi-marketplace-price-checker.md): Paste ASINs, UPCs, model numbers or product names and get what that exact product sells for on Amazon, eBay, Best Buy and Newegg. AI...
 - [SaaS Price Hike Monitor: Pricing Page Change Alerts](saas-price-hike-monitor.md): Watch the pricing pages of the software you pay for and get warned before renewal: price increases with old and new price, removed free...
+- [Brand Protection: Fake Shop, Counterfeit & Typosquat Finder](brand-abuse-counterfeit-detector.md): Find fake webshops, counterfeit marketplace listings, typosquatted domains and impersonation profiles abusing your brand. AI classifies...
 - [Amazon MAP Violation Alerts: Sellers Below Your MAP](map-violation-monitor.md): Get a Slack, Discord, Telegram or webhook alert when an Amazon seller advertises your ASIN below MAP. Reads every new offer on each ASIN...
 
 ## More
 
-- Full catalog: [all 68 actors](../README.md)
+- Full catalog: [all 69 actors](../README.md)
 - Website page: [https://automationbyexperts.com/apify/amazon-bestsellers-tracker](https://automationbyexperts.com/apify/amazon-bestsellers-tracker?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
 - Markdown version for AI tools: [https://automationbyexperts.com/apify/amazon-bestsellers-tracker.md](https://automationbyexperts.com/apify/amazon-bestsellers-tracker.md)

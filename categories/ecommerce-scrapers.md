@@ -1,8 +1,8 @@
 # E-commerce & Marketplace Scrapers: Apify Actors by AutomationByExperts
 
-8 ready-to-run e-commerce & marketplace scrapers on Apify, built and maintained by Youssef Farhan. Product data, prices, EAN/SKU, stock and seller info from major marketplaces. Each one runs in the cloud with no code and exports to JSON, CSV or Excel.
+9 ready-to-run e-commerce & marketplace scrapers on Apify, built and maintained by Youssef Farhan. Product data, prices, EAN/SKU, stock and seller info from major marketplaces. Each one runs in the cloud with no code and exports to JSON, CSV or Excel.
 
-Updated 2026-12-15.
+Updated 2026-12-21.
 
 | Actor | What it does | Example use cases | Guide |
 |---|---|---|---|
@@ -14,6 +14,7 @@ Updated 2026-12-15.
 | [Bike24 Scraper: Cycling Product Prices, Stock & Specs](https://apify.com/fayoussef/bike24-result-scraper?fpr=youssef) | Our bike24.com scraper effortlessly gathers URLs from all pages and extracts detailed information from each product page | [Track Bike24 prices and stock for a product category](https://apify.com/fayoussef/bike24-result-scraper/examples/bike24-category-price-and-stock-tracker?fpr=youssef) | [Guide](../actors/bike24-result-scraper.md) |
 | [Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data](https://apify.com/fayoussef/smythstoys-scraper?fpr=youssef) | Scrape Smyths Toys UK and Ireland by category, search or product URL. Get prices, was prices, discounts, EAN barcodes, brand, ratings, reviews, images and descriptions... | [Scrape LEGO prices and EAN codes from Smyths Toys UK](https://apify.com/fayoussef/smythstoys-scraper/examples/smyths-toys-lego-prices-ean?fpr=youssef) | [Guide](../actors/smythstoys-scraper.md) |
 | [Bazaraki Scraper: Cyprus Property, Cars & Classifieds](https://apify.com/fayoussef/bazaraki-scraper?fpr=youssef) | Scrape Bazaraki.com, Cyprus's biggest classifieds site: property for sale and rent, cars, jobs and every other category. Filter by district, price and keyword or paste... | [Limassol Apartments for Rent: Rents, Size and Location](https://apify.com/fayoussef/bazaraki-scraper/examples/limassol-apartments-for-rent?fpr=youssef) | [Guide](../actors/bazaraki-scraper.md) |
+| [Copart Deal Finder: Salvage Car Bids vs Value, US and Canada](https://apify.com/fayoussef/copart-deal-finder?fpr=youssef) | Find underpriced Copart salvage and used cars in the US and Canada. Scores every lot by price vs estimated retail value, repair estimate and transport from your ZIP... | - | [Guide](../actors/copart-deal-finder.md) |
 
 ## Other categories
 

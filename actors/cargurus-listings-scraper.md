@@ -13,7 +13,7 @@
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/cargurus-listings-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-15 |
+| Catalog updated | 2026-12-21 |
 
 ## What you can do with CarGurus Scraper: US, Canada & UK Car Listings, VIN & Prices
 
@@ -153,10 +153,10 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Kijiji.ca Scraper: Autos, Real Estate & Classifieds](kijiji-scraper.md): Scrape Kijiji.ca listings from any search or ad URL: cars, real estate and every other category. Get price, location, phone number, specs...
 - [AutoTrader.ca Price Drop Monitor & Car Scraper](autotrader-ca.md): Monitor AutoTrader Canada searches and get only new listings, price drops and sold cars since the last run, with price history. Schedule it...
 - [AutoTrader South Africa Price Drop Monitor and Scraper](autotrader-co-za-scraper.md): Track autotrader.co.za for new listings, price drops and sold cars, or scrape every listing with price, mileage, specs and dealer. Optional...
-- [Car Dealer Website Inventory Scraper: VIN, Price & Stock](dealer-inventory-scraper.md): Scrape live vehicle inventory from any car dealership's own website, not a marketplace. Paste a dealer homepage and get every car at VIN...
+- [Car Dealer Website Inventory Scraper: VIN, Price & Stock](dealer-inventory-scraper.md): Scrape vehicle inventory from any car dealership's own website, not a marketplace. Get every car at VIN level with price, mileage, days on...
 
 ## More
 
-- Full catalog: [all 68 actors](../README.md)
+- Full catalog: [all 69 actors](../README.md)
 - Website page: [https://automationbyexperts.com/apify/cargurus-listings-scraper](https://automationbyexperts.com/apify/cargurus-listings-scraper?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
 - Markdown version for AI tools: [https://automationbyexperts.com/apify/cargurus-listings-scraper.md](https://automationbyexperts.com/apify/cargurus-listings-scraper.md)

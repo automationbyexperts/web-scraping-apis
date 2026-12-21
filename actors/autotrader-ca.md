@@ -13,7 +13,7 @@
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/autotrader-ca?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-15 |
+| Catalog updated | 2026-12-21 |
 
 ## What you can do with AutoTrader.ca Price Drop Monitor & Car Scraper
 
@@ -165,10 +165,10 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [AutoScout24 Scraper: Car Listings, Price Drop Alerts & Dealers](autoscout24.md): Scrape AutoScout24 car listings from 9 European sites, or monitor a search: each scheduled run returns only new cars, price drops and sold...
 - [Kijiji.ca Scraper: Autos, Real Estate & Classifieds](kijiji-scraper.md): Scrape Kijiji.ca listings from any search or ad URL: cars, real estate and every other category. Get price, location, phone number, specs...
 - [AutoTrader South Africa Price Drop Monitor and Scraper](autotrader-co-za-scraper.md): Track autotrader.co.za for new listings, price drops and sold cars, or scrape every listing with price, mileage, specs and dealer. Optional...
-- [Car Dealer Website Inventory Scraper: VIN, Price & Stock](dealer-inventory-scraper.md): Scrape live vehicle inventory from any car dealership's own website, not a marketplace. Paste a dealer homepage and get every car at VIN...
+- [Car Dealer Website Inventory Scraper: VIN, Price & Stock](dealer-inventory-scraper.md): Scrape vehicle inventory from any car dealership's own website, not a marketplace. Get every car at VIN level with price, mileage, days on...
 
 ## More
 
-- Full catalog: [all 68 actors](../README.md)
+- Full catalog: [all 69 actors](../README.md)
 - Website page: [https://automationbyexperts.com/apify/autotrader-ca](https://automationbyexperts.com/apify/autotrader-ca?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
 - Markdown version for AI tools: [https://automationbyexperts.com/apify/autotrader-ca.md](https://automationbyexperts.com/apify/autotrader-ca.md)
