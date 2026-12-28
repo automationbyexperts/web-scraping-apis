@@ -1,8 +1,8 @@
 # Car & Vehicle Scrapers: Apify Actors by AutomationByExperts
 
-14 ready-to-run car & vehicle scrapers on Apify, built and maintained by Youssef Farhan. Live car and classifieds listings, dealer website inventory and dealer reviews. Each one runs in the cloud with no code and exports to JSON, CSV or Excel.
+15 ready-to-run car & vehicle scrapers on Apify, built and maintained by Youssef Farhan. Live car and classifieds listings, dealer website inventory and dealer reviews. Each one runs in the cloud with no code and exports to JSON, CSV or Excel.
 
-Updated 2026-12-21.
+Updated 2026-12-28.
 
 | Actor | What it does | Example use cases | Guide |
 |---|---|---|---|
@@ -20,6 +20,7 @@ Updated 2026-12-21.
 | [Clutch.ca Car Scraper: Used Car Prices, VIN & Carfax](https://apify.com/fayoussef/clutch-ca-scraper?fpr=youssef) | Scrape used cars from Clutch.ca, Canada's online car retailer. Filter by make, model, price, biweekly or monthly payment, year, mileage, body, fuel, features, colour and... | [Find used Toyota RAV4s for sale on Clutch in Ontario](https://apify.com/fayoussef/clutch-ca-scraper/examples/toyota-rav4-used-ontario?fpr=youssef) | [Guide](../actors/clutch-ca-scraper.md) |
 | [Canada VIN Decoder: Recalls & Market Value Report](https://apify.com/fayoussef/canada-vin-report?fpr=youssef) | Decode VINs in bulk and get US and Transport Canada recalls, NHTSA safety stars and complaints, plus the live Canadian market value from AutoTrader.ca, Kijiji and... | - | [Guide](../actors/canada-vin-report.md) |
 | [coches.net Scraper: Spain Used Car Prices, Deals & Dealers](https://apify.com/fayoussef/coches-net-scraper?fpr=youssef) | Scrape used cars from coches.net, Spain's largest car marketplace. Filter by make, model, price, year, km, province or radius, fuel, DGT label and price rating. Export... | [Find underpriced used cars for sale in Madrid](https://apify.com/fayoussef/coches-net-scraper/examples/underpriced-used-cars-madrid?fpr=youssef) | [Guide](../actors/coches-net-scraper.md) |
+| [Copart Deal Finder: Salvage Car Bids vs Value, US and Canada](https://apify.com/fayoussef/copart-deal-finder?fpr=youssef) | Find underpriced Copart salvage and used cars in the US and Canada. Scores every lot by price vs estimated retail value, repair estimate and transport from your ZIP... | - | [Guide](../actors/copart-deal-finder.md) |
 
 ## Other categories
 

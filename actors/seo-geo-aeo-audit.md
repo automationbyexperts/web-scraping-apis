@@ -13,7 +13,7 @@
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/seo-geo-aeo-audit?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-21 |
+| Catalog updated | 2026-12-28 |
 
 ## What you can do with SEO Audit + AI Crawler Check: SEO, GEO & AEO Score
 
@@ -138,10 +138,9 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 
 - [Google Maps Local Rank Tracker with Weekly Change Alerts](geo-grid-local-rank-tracker.md): Track where a business ranks on Google Maps across a grid, week after week. Get alerted when your Share of Local Voice drops, see which...
 - [AI Brand Visibility Tracker (ChatGPT, Perplexity & Gemini)](ai-brand-visibility-tracker.md): Is AI recommending you or your competitors? Track brand mentions, ranking position, sentiment, share of voice and cited sources in ChatGPT...
-- [llms.txt Generator: llms-full.txt for Any Website (AI SEO)](llms-txt-generator.md): Generate a spec-compliant llms.txt and llms-full.txt for any website in one run. Crawls your sitemap or internal links, extracts every...
 
 ## More
 
-- Full catalog: [all 69 actors](../README.md)
+- Full catalog: [all 66 actors](../README.md)
 - Website page: [https://automationbyexperts.com/apify/seo-geo-aeo-audit](https://automationbyexperts.com/apify/seo-geo-aeo-audit?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
 - Markdown version for AI tools: [https://automationbyexperts.com/apify/seo-geo-aeo-audit.md](https://automationbyexperts.com/apify/seo-geo-aeo-audit.md)

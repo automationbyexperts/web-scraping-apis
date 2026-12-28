@@ -13,7 +13,7 @@
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/rona-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-21 |
+| Catalog updated | 2026-12-28 |
 
 ## How to use RONA Scraper: Canada Home Improvement Prices, Stock & Specs
 
@@ -130,11 +130,11 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Fnac.com Scraper: Products, Prices, EAN, Stock & Reviews](fnac-data-scraping.md): Scrape fnac.com products from any search, category or product URL, or by keyword with brand, category, price, seller and stock filters. Get...
 - [Skroutz Scraper: Greek Price Comparison, Offers & History](skroutz-scraper.md): Scrape Skroutz, Greece's largest price comparison site, plus Skroutz Cyprus, Bulgaria, Romania, Germany and Malta. Paste any category...
 - [G2G Price Monitor: Undercut & Price Drop Alerts](g2g-offer-scraper.md): Monitor G2G.com prices and get alerted when a seller undercuts you, a price drops or a new offer appears. Also scrapes every offer, seller...
-- [Bike24 Scraper: Cycling Product Prices, Stock & Specs](bike24-result-scraper.md): Our bike24.com scraper effortlessly gathers URLs from all pages and extracts detailed information from each product page
 - [Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data](smythstoys-scraper.md): Scrape Smyths Toys UK and Ireland by category, search or product URL. Get prices, was prices, discounts, EAN barcodes, brand, ratings...
+- [Bike24 Scraper & Price Tracker: Stock per Size, EAN](bike24-result-scraper.md): Get Bike24 prices, discounts, EAN codes and the exact stock of every size from any category on bike24.com, bike24.de and other country...
 
 ## More
 
-- Full catalog: [all 69 actors](../README.md)
+- Full catalog: [all 66 actors](../README.md)
 - Website page: [https://automationbyexperts.com/apify/rona-scraper](https://automationbyexperts.com/apify/rona-scraper?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
 - Markdown version for AI tools: [https://automationbyexperts.com/apify/rona-scraper.md](https://automationbyexperts.com/apify/rona-scraper.md)

@@ -2,18 +2,18 @@
 
 **Copart Deal Finder: Salvage Car Bids vs Value, US and Canada** is a ready-to-run Apify actor from AutomationByExperts by Youssef Farhan. Find underpriced Copart salvage and used cars in the US and Canada. Scores every lot by price vs estimated retail value, repair estimate and transport from your ZIP, then returns the best deals first. Daily watchlist for new lots and price changes.
 
-[Run it on Apify](https://apify.com/fayoussef/copart-deal-finder?fpr=youssef) | [Actor page on AutomationByExperts](https://automationbyexperts.com/apify/copart-deal-finder?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) | [All E-commerce & Marketplace Scrapers](../categories/ecommerce-scrapers.md)
+[Run it on Apify](https://apify.com/fayoussef/copart-deal-finder?fpr=youssef) | [Actor page on AutomationByExperts](https://automationbyexperts.com/apify/copart-deal-finder?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) | [All Car & Vehicle Scrapers](../categories/vehicle-scrapers.md)
 
 ## Key facts
 
 | | |
 |---|---|
-| Category | [E-commerce & Marketplace Scrapers](../categories/ecommerce-scrapers.md) |
+| Category | [Car & Vehicle Scrapers](../categories/vehicle-scrapers.md) |
 | Runs on | Apify cloud, nothing to install and no server to manage |
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/copart-deal-finder?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-21 |
+| Catalog updated | 2026-12-28 |
 
 ## How to use Copart Deal Finder: Salvage Car Bids vs Value, US and Canada
 
@@ -124,17 +124,17 @@ Yes. This actor accepts agentic payments: an agent can pay per run with USDC thr
 
 Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24@gmail.com or visit [AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis).
 
-## Related E-commerce & Marketplace Scrapers
+## Related Car & Vehicle Scrapers
 
-- [Wallapop Scraper: Deal Alerts, New Listings & Price Drops](wallapop-scraper.md): Get alerted to new Wallapop listings and price drops, and spot the ones priced under the search median. Works for any search in Spain...
-- [Fnac.com Scraper: Products, Prices, EAN, Stock & Reviews](fnac-data-scraping.md): Scrape fnac.com products from any search, category or product URL, or by keyword with brand, category, price, seller and stock filters. Get...
-- [Skroutz Scraper: Greek Price Comparison, Offers & History](skroutz-scraper.md): Scrape Skroutz, Greece's largest price comparison site, plus Skroutz Cyprus, Bulgaria, Romania, Germany and Malta. Paste any category...
-- [G2G Price Monitor: Undercut & Price Drop Alerts](g2g-offer-scraper.md): Monitor G2G.com prices and get alerted when a seller undercuts you, a price drops or a new offer appears. Also scrapes every offer, seller...
-- [RONA Scraper: Canada Home Improvement Prices, Stock & Specs](rona-scraper.md): Scrape RONA.ca products in English and French from any category, search or product URL. Export price, sale price, regular price, stock by...
-- [Bike24 Scraper: Cycling Product Prices, Stock & Specs](bike24-result-scraper.md): Our bike24.com scraper effortlessly gathers URLs from all pages and extracts detailed information from each product page
+- [AutoTrader.ca Scraper: Car Prices, VIN, Mileage & Dealers](autotrader-canada.md): Scrape AutoTrader.ca car listings: price, mileage, VIN, specs, dealer phone and photos from any search or the filter form. Optional Find...
+- [CarGurus Scraper: US, Canada & UK Car Listings, VIN & Prices](cargurus-listings-scraper.md): Scrape CarGurus car listings from cargurus.com, .ca and .co.uk by search URL or ZIP code: price, deal rating, mileage, VIN, specs, dealer...
+- [AutoScout24 Scraper: Car Listings, Price Drop Alerts & Dealers](autoscout24.md): Scrape AutoScout24 car listings from 9 European sites, or monitor a search: each scheduled run returns only new cars, price drops and sold...
+- [Kijiji.ca Scraper: Autos, Real Estate & Classifieds](kijiji-scraper.md): Scrape Kijiji.ca listings from any search or ad URL: cars, real estate and every other category. Get price, location, phone number, specs...
+- [AutoTrader.ca Price Drop Monitor & Car Scraper](autotrader-ca.md): Monitor AutoTrader Canada searches and get only new listings, price drops and sold cars since the last run, with price history. Schedule it...
+- [AutoTrader South Africa Price Drop Monitor and Scraper](autotrader-co-za-scraper.md): Track autotrader.co.za for new listings, price drops and sold cars, or scrape every listing with price, mileage, specs and dealer. Optional...
 
 ## More
 
-- Full catalog: [all 69 actors](../README.md)
+- Full catalog: [all 66 actors](../README.md)
 - Website page: [https://automationbyexperts.com/apify/copart-deal-finder](https://automationbyexperts.com/apify/copart-deal-finder?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
 - Markdown version for AI tools: [https://automationbyexperts.com/apify/copart-deal-finder.md](https://automationbyexperts.com/apify/copart-deal-finder.md)

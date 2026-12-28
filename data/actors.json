@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "https://github.com/automationbyexperts/web-scraping-apis",
   "author": {
     "name": "Youssef Farhan",
@@ -59,8 +59,8 @@
       "apifyUrl": "https://apify.com/fayoussef/bulk-ai-image-generator?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/bulk-ai-image-generator",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bulk-ai-image-generator.md",
-      "users": 1273,
-      "users30Days": 511,
+      "users": 1322,
+      "users30Days": 190,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -131,8 +131,8 @@
       "apifyUrl": "https://apify.com/fayoussef/bulk-llm-runner?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/bulk-llm-runner",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bulk-llm-runner.md",
-      "users": 955,
-      "users30Days": 85,
+      "users": 976,
+      "users30Days": 97,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -166,8 +166,8 @@
       "apifyUrl": "https://apify.com/fayoussef/spitogatos-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/spitogatos-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/spitogatos-scraper.md",
-      "users": 392,
-      "users30Days": 47,
+      "users": 402,
+      "users30Days": 50,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -240,8 +240,8 @@
       "apifyUrl": "https://apify.com/fayoussef/journalist-request-finder?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/journalist-request-finder",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/journalist-request-finder.md",
-      "users": 381,
-      "users30Days": 210,
+      "users": 382,
+      "users30Days": 164,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -297,8 +297,8 @@
       "apifyUrl": "https://apify.com/fayoussef/autotrader-canada?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/autotrader-canada",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/autotrader-canada.md",
-      "users": 374,
-      "users30Days": 34,
+      "users": 379,
+      "users30Days": 33,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -341,6 +341,41 @@
       ]
     },
     {
+      "slug": "bulk-text-to-speech",
+      "title": "Bulk Text to Speech: MP3 + SRT Subtitles | No API Key",
+      "description": "Convert texts or an Excel/CSV file into MP3 voiceovers with perfectly timed SRT/VTT subtitles. 322 neural voices in 75 languages, word-by-word TikTok captions, personalized messages from spreadsheet rows, and one merged file option. No API key needed.",
+      "category": "Bulk AI Tools",
+      "categorySlug": "ai-bulk-tools",
+      "apifyUrl": "https://apify.com/fayoussef/bulk-text-to-speech?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/bulk-text-to-speech",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bulk-text-to-speech.md",
+      "users": 283,
+      "users30Days": 150,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": [
+        {
+          "title": "Generate TikTok voiceovers with word by word captions",
+          "description": "Turns each script into an MP3 voiceover at 25 percent faster pace with a matching SRT where every word is its own cue, the format CapCut and Premiere use for animated captions. Paste 50 scripts and get 50 clips plus 50 subtitle files in one run, no ElevenLabs account needed.",
+          "url": "https://apify.com/fayoussef/bulk-text-to-speech/examples/tiktok-voiceovers-word-captions?fpr=youssef",
+          "input": {
+            "texts": [
+              "Three things nobody tells you before you start a side business. Number one: your first customer is probably someone you already know.",
+              "Stop scrolling. This is the only productivity tip that actually worked for me, and it takes ten seconds.",
+              "Here is how I plan my whole week in five minutes every Sunday night."
+            ],
+            "voice": "en-US-AvaMultilingualNeural",
+            "speed": "+25%",
+            "generateSubtitles": true,
+            "subtitleGranularity": "word",
+            "subtitleFormat": "srt"
+          }
+        }
+      ]
+    },
+    {
       "slug": "wallapop-scraper",
       "title": "Wallapop Scraper: Deal Alerts, New Listings & Price Drops",
       "description": "Get alerted to new Wallapop listings and price drops, and spot the ones priced under the search median. Works for any search in Spain, Italy, Portugal and France. Also scrapes full listing data with seller info and phone numbers.",
@@ -349,8 +384,8 @@
       "apifyUrl": "https://apify.com/fayoussef/wallapop-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/wallapop-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/wallapop-scraper.md",
-      "users": 254,
-      "users30Days": 40,
+      "users": 262,
+      "users30Days": 38,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -395,8 +430,8 @@
       "apifyUrl": "https://apify.com/fayoussef/canada411-ca?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/canada411-ca",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/canada411-ca.md",
-      "users": 218,
-      "users30Days": 5,
+      "users": 219,
+      "users30Days": 4,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -425,41 +460,6 @@
       ]
     },
     {
-      "slug": "bulk-text-to-speech",
-      "title": "Bulk Text to Speech: MP3 + SRT Subtitles | No API Key",
-      "description": "Convert texts or an Excel/CSV file into MP3 voiceovers with perfectly timed SRT/VTT subtitles. 322 neural voices in 75 languages, word-by-word TikTok captions, personalized messages from spreadsheet rows, and one merged file option. No API key needed.",
-      "category": "Bulk AI Tools",
-      "categorySlug": "ai-bulk-tools",
-      "apifyUrl": "https://apify.com/fayoussef/bulk-text-to-speech?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/bulk-text-to-speech",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bulk-text-to-speech.md",
-      "users": 197,
-      "users30Days": 101,
-      "rating": null,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": [
-        {
-          "title": "Generate TikTok voiceovers with word by word captions",
-          "description": "Turns each script into an MP3 voiceover at 25 percent faster pace with a matching SRT where every word is its own cue, the format CapCut and Premiere use for animated captions. Paste 50 scripts and get 50 clips plus 50 subtitle files in one run, no ElevenLabs account needed.",
-          "url": "https://apify.com/fayoussef/bulk-text-to-speech/examples/tiktok-voiceovers-word-captions?fpr=youssef",
-          "input": {
-            "texts": [
-              "Three things nobody tells you before you start a side business. Number one: your first customer is probably someone you already know.",
-              "Stop scrolling. This is the only productivity tip that actually worked for me, and it takes ten seconds.",
-              "Here is how I plan my whole week in five minutes every Sunday night."
-            ],
-            "voice": "en-US-AvaMultilingualNeural",
-            "speed": "+25%",
-            "generateSubtitles": true,
-            "subtitleGranularity": "word",
-            "subtitleFormat": "srt"
-          }
-        }
-      ]
-    },
-    {
       "slug": "whop-clipping-campaigns-scraper",
       "title": "Whop Scraper: Content Rewards, Clipping & UGC Campaigns",
       "description": "Scrape the Whop Content Rewards directory: reward per 1K views, budget left, burn rate, platforms, payout type and campaign URLs. Builds a private archive of campaigns that have rotated off the public page, so you can benchmark CPM rates, track budget burn and catch new clipping campaigns.",
@@ -468,8 +468,8 @@
       "apifyUrl": "https://apify.com/fayoussef/whop-clipping-campaigns-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/whop-clipping-campaigns-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/whop-clipping-campaigns-scraper.md",
-      "users": 180,
-      "users30Days": 24,
+      "users": 185,
+      "users30Days": 26,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -514,8 +514,8 @@
       "apifyUrl": "https://apify.com/fayoussef/seo-geo-aeo-audit?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/seo-geo-aeo-audit",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/seo-geo-aeo-audit.md",
-      "users": 134,
-      "users30Days": 39,
+      "users": 153,
+      "users30Days": 53,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -542,8 +542,8 @@
       "apifyUrl": "https://apify.com/fayoussef/cargurus-listings-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/cargurus-listings-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/cargurus-listings-scraper.md",
-      "users": 133,
-      "users30Days": 27,
+      "users": 135,
+      "users30Days": 26,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -586,8 +586,8 @@
       "apifyUrl": "https://apify.com/fayoussef/autoscout24?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/autoscout24",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/autoscout24.md",
-      "users": 112,
-      "users30Days": 10,
+      "users": 113,
+      "users30Days": 9,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -647,8 +647,8 @@
       "apifyUrl": "https://apify.com/fayoussef/fnac-data-scraping?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/fnac-data-scraping",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/fnac-data-scraping.md",
-      "users": 92,
-      "users30Days": 5,
+      "users": 96,
+      "users30Days": 6,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -709,8 +709,8 @@
       "apifyUrl": "https://apify.com/fayoussef/autotrader-ca?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/autotrader-ca",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/autotrader-ca.md",
-      "users": 79,
-      "users30Days": 3,
+      "users": 80,
+      "users30Days": 4,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -739,38 +739,6 @@
       ]
     },
     {
-      "slug": "autotrader-co-za-scraper",
-      "title": "AutoTrader South Africa Price Drop Monitor and Scraper",
-      "description": "Track autotrader.co.za for new listings, price drops and sold cars, or scrape every listing with price, mileage, specs and dealer. Optional seller phone numbers. Schedule it and only the changes come back.",
-      "category": "Car & Vehicle Scrapers",
-      "categorySlug": "vehicle-scrapers",
-      "apifyUrl": "https://apify.com/fayoussef/autotrader-co-za-scraper?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/autotrader-co-za-scraper",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/autotrader-co-za-scraper.md",
-      "users": 53,
-      "users30Days": 6,
-      "rating": null,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": [
-        {
-          "title": "Find used Toyota Hilux bakkies with seller phone numbers",
-          "description": "Scrapes Toyota Hilux listings on AutoTrader South Africa and, on a paid plan, also returns the seller phone number AutoTrader hides behind a captcha, so the row is ready to call. Includes ZAR price, mileage, year, engine, dealer rating, suburb and province.",
-          "url": "https://apify.com/fayoussef/autotrader-co-za-scraper/examples/used-bakkies-with-seller-phone-numbers?fpr=youssef",
-          "input": {
-            "start_urls": [
-              {
-                "url": "https://www.autotrader.co.za/cars-for-sale/toyota/hilux"
-              }
-            ],
-            "scrape_phone_numbers": true,
-            "max_items": 200
-          }
-        }
-      ]
-    },
-    {
       "slug": "geo-grid-local-rank-tracker",
       "title": "Google Maps Local Rank Tracker with Weekly Change Alerts",
       "description": "Track where a business ranks on Google Maps across a grid, week after week. Get alerted when your Share of Local Voice drops, see which grid points you lost, and get an HTML heatmap. No Google API key.",
@@ -779,8 +747,8 @@
       "apifyUrl": "https://apify.com/fayoussef/geo-grid-local-rank-tracker?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/geo-grid-local-rank-tracker",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/geo-grid-local-rank-tracker.md",
-      "users": 52,
-      "users30Days": 8,
+      "users": 54,
+      "users30Days": 9,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -805,6 +773,38 @@
       ]
     },
     {
+      "slug": "autotrader-co-za-scraper",
+      "title": "AutoTrader South Africa Price Drop Monitor and Scraper",
+      "description": "Track autotrader.co.za for new listings, price drops and sold cars, or scrape every listing with price, mileage, specs and dealer. Optional seller phone numbers. Schedule it and only the changes come back.",
+      "category": "Car & Vehicle Scrapers",
+      "categorySlug": "vehicle-scrapers",
+      "apifyUrl": "https://apify.com/fayoussef/autotrader-co-za-scraper?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/autotrader-co-za-scraper",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/autotrader-co-za-scraper.md",
+      "users": 53,
+      "users30Days": 5,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": [
+        {
+          "title": "Find used Toyota Hilux bakkies with seller phone numbers",
+          "description": "Scrapes Toyota Hilux listings on AutoTrader South Africa and, on a paid plan, also returns the seller phone number AutoTrader hides behind a captcha, so the row is ready to call. Includes ZAR price, mileage, year, engine, dealer rating, suburb and province.",
+          "url": "https://apify.com/fayoussef/autotrader-co-za-scraper/examples/used-bakkies-with-seller-phone-numbers?fpr=youssef",
+          "input": {
+            "start_urls": [
+              {
+                "url": "https://www.autotrader.co.za/cars-for-sale/toyota/hilux"
+              }
+            ],
+            "scrape_phone_numbers": true,
+            "max_items": 200
+          }
+        }
+      ]
+    },
+    {
       "slug": "skroutz-scraper",
       "title": "Skroutz Scraper: Greek Price Comparison, Offers & History",
       "description": "Scrape Skroutz, Greece's largest price comparison site, plus Skroutz Cyprus, Bulgaria, Romania, Germany and Malta. Paste any category, brand, shop or search URL, or search by keyword, and get prices, ratings, specs, every shop's offer and daily price history.",
@@ -813,8 +813,8 @@
       "apifyUrl": "https://apify.com/fayoussef/skroutz-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/skroutz-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/skroutz-scraper.md",
-      "users": 50,
-      "users30Days": 19,
+      "users": 53,
+      "users30Days": 18,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -830,8 +830,8 @@
       "apifyUrl": "https://apify.com/fayoussef/dealer-inventory-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/dealer-inventory-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/dealer-inventory-scraper.md",
-      "users": 45,
-      "users30Days": 8,
+      "users": 46,
+      "users30Days": 9,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -896,8 +896,8 @@
       "apifyUrl": "https://apify.com/fayoussef/ai-brand-visibility-tracker?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/ai-brand-visibility-tracker",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/ai-brand-visibility-tracker.md",
-      "users": 39,
-      "users30Days": 10,
+      "users": 41,
+      "users30Days": 3,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -941,8 +941,8 @@
       "apifyUrl": "https://apify.com/fayoussef/xe-gr-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/xe-gr-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/xe-gr-scraper.md",
-      "users": 39,
-      "users30Days": 17,
+      "users": 41,
+      "users30Days": 16,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -1057,45 +1057,13 @@
       "apifyUrl": "https://apify.com/fayoussef/rona-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/rona-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/rona-scraper.md",
-      "users": 21,
-      "users30Days": 12,
+      "users": 24,
+      "users30Days": 14,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": []
-    },
-    {
-      "slug": "rentfaster-scraper",
-      "title": "RentFaster Scraper: Canada Rentals, Rents & Landlord Phones",
-      "description": "Scrape Canadian rental listings from RentFaster.ca in 105 cities (Calgary, Edmonton, Toronto, Montreal...). Filter by type, bedrooms, rent, pets and utilities. Export rent, beds, baths, sq ft, address, GPS, landlord phone and website to JSON, CSV or Excel.",
-      "category": "Real Estate Scrapers",
-      "categorySlug": "real-estate-scrapers",
-      "apifyUrl": "https://apify.com/fayoussef/rentfaster-scraper?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/rentfaster-scraper",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/rentfaster-scraper.md",
-      "users": 19,
-      "users30Days": 8,
-      "rating": null,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": [
-        {
-          "title": "Calgary 2-Bedroom Rentals with Landlord Phone Numbers",
-          "description": "Export every 2-bedroom apartment, condo, house and townhouse for rent in Calgary from RentFaster.ca: monthly rent, bathrooms, square feet, address, neighbourhood, GPS, utilities included, pets, and the landlord or property manager phone and website. Use it for rent comps, investment research or a rental alert feed.",
-          "url": "https://apify.com/fayoussef/rentfaster-scraper/examples/calgary-2-bedroom-rentals-landlord-phones?fpr=youssef",
-          "input": {
-            "cities": [
-              "Calgary"
-            ],
-            "bedrooms": [
-              "2"
-            ],
-            "max_items": 200
-          }
-        }
-      ]
     },
     {
       "slug": "canada-car-scraper",
@@ -1106,8 +1074,8 @@
       "apifyUrl": "https://apify.com/fayoussef/canada-car-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/canada-car-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/canada-car-scraper.md",
-      "users": 17,
-      "users30Days": 10,
+      "users": 21,
+      "users30Days": 11,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -1133,6 +1101,104 @@
               "kijiji",
               "cargurus"
             ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "rentfaster-scraper",
+      "title": "RentFaster Scraper: Canada Rentals, Rents & Landlord Phones",
+      "description": "Scrape Canadian rental listings from RentFaster.ca in 105 cities (Calgary, Edmonton, Toronto, Montreal...). Filter by type, bedrooms, rent, pets and utilities. Export rent, beds, baths, sq ft, address, GPS, landlord phone and website to JSON, CSV or Excel.",
+      "category": "Real Estate Scrapers",
+      "categorySlug": "real-estate-scrapers",
+      "apifyUrl": "https://apify.com/fayoussef/rentfaster-scraper?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/rentfaster-scraper",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/rentfaster-scraper.md",
+      "users": 19,
+      "users30Days": 5,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": [
+        {
+          "title": "Calgary 2-Bedroom Rentals with Landlord Phone Numbers",
+          "description": "Export every 2-bedroom apartment, condo, house and townhouse for rent in Calgary from RentFaster.ca: monthly rent, bathrooms, square feet, address, neighbourhood, GPS, utilities included, pets, and the landlord or property manager phone and website. Use it for rent comps, investment research or a rental alert feed.",
+          "url": "https://apify.com/fayoussef/rentfaster-scraper/examples/calgary-2-bedroom-rentals-landlord-phones?fpr=youssef",
+          "input": {
+            "cities": [
+              "Calgary"
+            ],
+            "bedrooms": [
+              "2"
+            ],
+            "max_items": 200
+          }
+        }
+      ]
+    },
+    {
+      "slug": "smythstoys-scraper",
+      "title": "Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data",
+      "description": "Scrape Smyths Toys UK and Ireland by category, search or product URL. Get prices, was prices, discounts, EAN barcodes, brand, ratings, reviews, images and descriptions, plus delivery and click & collect stock. Track LEGO and toy prices. Proxies included on paid plans.",
+      "category": "E-commerce & Marketplace Scrapers",
+      "categorySlug": "ecommerce-scrapers",
+      "apifyUrl": "https://apify.com/fayoussef/smythstoys-scraper?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/smythstoys-scraper",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/smythstoys-scraper.md",
+      "users": 17,
+      "users30Days": 5,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": [
+        {
+          "title": "Scrape LEGO prices and EAN codes from Smyths Toys UK",
+          "description": "Collect every LEGO set listed on Smyths Toys UK with its current price, was price, discount, EAN barcode, rating, review count, age range and product images. Useful for LEGO price tracking, retail price comparison and MAP monitoring across UK toy retailers.",
+          "url": "https://apify.com/fayoussef/smythstoys-scraper/examples/smyths-toys-lego-prices-ean?fpr=youssef",
+          "input": {
+            "startUrls": [
+              {
+                "url": "https://www.smythstoys.com/uk/en-gb/search?text=lego"
+              }
+            ],
+            "maxItems": 100,
+            "includeDetails": true,
+            "includeStock": false,
+            "maxConcurrency": 3
+          }
+        }
+      ]
+    },
+    {
+      "slug": "bike24-result-scraper",
+      "title": "Bike24 Scraper & Price Tracker: Stock per Size, EAN",
+      "description": "Get Bike24 prices, discounts, EAN codes and the exact stock of every size from any category on bike24.com, bike24.de and other country sites. Track competitor prices, spot sizes selling out or match products by EAN. No login or API key. Excel, CSV, JSON or API.",
+      "category": "E-commerce & Marketplace Scrapers",
+      "categorySlug": "ecommerce-scrapers",
+      "apifyUrl": "https://apify.com/fayoussef/bike24-result-scraper?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/bike24-result-scraper",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bike24-result-scraper.md",
+      "users": 13,
+      "users30Days": 1,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": [
+        {
+          "title": "Track Bike24 prices and stock for a product category",
+          "description": "Reads every product in a Bike24 category and returns name, brand, gross and net price, RRP and discount, SKU and GTIN, rating and real time stock per variant. Schedule it daily to see price moves and sell outs across the category before your competitors do.",
+          "url": "https://apify.com/fayoussef/bike24-result-scraper/examples/bike24-category-price-and-stock-tracker?fpr=youssef",
+          "input": {
+            "start_urls": [
+              {
+                "url": "https://www.bike24.com/cycling/accessories/bike-bags/handlebar-bags"
+              }
+            ],
+            "max_results": 200,
+            "max_concurrency": 20
           }
         }
       ]
@@ -1169,72 +1235,6 @@
       ]
     },
     {
-      "slug": "bike24-result-scraper",
-      "title": "Bike24 Scraper: Cycling Product Prices, Stock & Specs",
-      "description": "Our bike24.com scraper effortlessly gathers URLs from all pages and extracts detailed information from each product page",
-      "category": "E-commerce & Marketplace Scrapers",
-      "categorySlug": "ecommerce-scrapers",
-      "apifyUrl": "https://apify.com/fayoussef/bike24-result-scraper?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/bike24-result-scraper",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bike24-result-scraper.md",
-      "users": 12,
-      "users30Days": 0,
-      "rating": null,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": [
-        {
-          "title": "Track Bike24 prices and stock for a product category",
-          "description": "Reads every product in a Bike24 category and returns name, brand, gross and net price, RRP and discount, SKU and GTIN, rating and real time stock per variant. Schedule it daily to see price moves and sell outs across the category before your competitors do.",
-          "url": "https://apify.com/fayoussef/bike24-result-scraper/examples/bike24-category-price-and-stock-tracker?fpr=youssef",
-          "input": {
-            "start_urls": [
-              {
-                "url": "https://www.bike24.com/cycling/accessories/bike-bags/handlebar-bags"
-              }
-            ],
-            "max_results": 200,
-            "max_concurrency": 20
-          }
-        }
-      ]
-    },
-    {
-      "slug": "smythstoys-scraper",
-      "title": "Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data",
-      "description": "Scrape Smyths Toys UK and Ireland by category, search or product URL. Get prices, was prices, discounts, EAN barcodes, brand, ratings, reviews, images and descriptions, plus delivery and click & collect stock. Track LEGO and toy prices. Proxies included on paid plans.",
-      "category": "E-commerce & Marketplace Scrapers",
-      "categorySlug": "ecommerce-scrapers",
-      "apifyUrl": "https://apify.com/fayoussef/smythstoys-scraper?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/smythstoys-scraper",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/smythstoys-scraper.md",
-      "users": 12,
-      "users30Days": 3,
-      "rating": null,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": [
-        {
-          "title": "Scrape LEGO prices and EAN codes from Smyths Toys UK",
-          "description": "Collect every LEGO set listed on Smyths Toys UK with its current price, was price, discount, EAN barcode, rating, review count, age range and product images. Useful for LEGO price tracking, retail price comparison and MAP monitoring across UK toy retailers.",
-          "url": "https://apify.com/fayoussef/smythstoys-scraper/examples/smyths-toys-lego-prices-ean?fpr=youssef",
-          "input": {
-            "startUrls": [
-              {
-                "url": "https://www.smythstoys.com/uk/en-gb/search?text=lego"
-              }
-            ],
-            "maxItems": 100,
-            "includeDetails": true,
-            "includeStock": false,
-            "maxConcurrency": 3
-          }
-        }
-      ]
-    },
-    {
       "slug": "naukrigulf-scraper",
       "title": "Naukrigulf Jobs Scraper: UAE, Saudi & Gulf Jobs, 12 Languages",
       "description": "Scrape Naukrigulf jobs in Dubai, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Search in Arabic, Hindi, Malayalam, Tagalog and 8 more languages. 40+ fields per job, with filters the site hides: salary, nationality and gender requirements, agency vs direct employer.",
@@ -1243,8 +1243,8 @@
       "apifyUrl": "https://apify.com/fayoussef/naukrigulf-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/naukrigulf-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/naukrigulf-scraper.md",
-      "users": 11,
-      "users30Days": 2,
+      "users": 12,
+      "users30Days": 3,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -1278,7 +1278,7 @@
       "apifyUrl": "https://apify.com/fayoussef/github-developer-leads?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/github-developer-leads",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/github-developer-leads.md",
-      "users": 10,
+      "users": 11,
       "users30Days": 0,
       "rating": null,
       "reviews": 0,
@@ -1296,6 +1296,41 @@
             "extractEmails": true,
             "onlyWithEmail": true,
             "enrichStats": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "spiti24-scraper",
+      "title": "Spiti24.gr Scraper: Greek Property Listings with Agent Phones",
+      "description": "Scrape spiti24.gr property listings in Greece: apartments, houses, land and commercial, for sale or rent. Prices, size, rooms, energy class, amenities, coordinates, all photos and the agency with phone numbers. Filter by area, price, size and more.",
+      "category": "Real Estate Scrapers",
+      "categorySlug": "real-estate-scrapers",
+      "apifyUrl": "https://apify.com/fayoussef/spiti24-scraper?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/spiti24-scraper",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/spiti24-scraper.md",
+      "users": 10,
+      "users30Days": 6,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": [
+        {
+          "title": "Kolonaki apartments for rent with agent phones",
+          "description": "Apartments for rent in Kolonaki, Athens from spiti24.gr with price, sqm, bedrooms, energy class, GPS, photos and the agent's phone numbers. English output.",
+          "url": "https://apify.com/fayoussef/spiti24-scraper/examples/kolonaki-apartments-for-rent-agent-phones?fpr=youssef",
+          "input": {
+            "offer_type": "rent",
+            "property_types": [
+              "apartment"
+            ],
+            "locations": [
+              "Kolonaki"
+            ],
+            "language": "en",
+            "max_items": 50,
+            "include_details": true
           }
         }
       ]
@@ -1393,41 +1428,6 @@
       ]
     },
     {
-      "slug": "spiti24-scraper",
-      "title": "Spiti24.gr Scraper: Greek Property Listings with Agent Phones",
-      "description": "Scrape spiti24.gr property listings in Greece: apartments, houses, land and commercial, for sale or rent. Prices, size, rooms, energy class, amenities, coordinates, all photos and the agency with phone numbers. Filter by area, price, size and more.",
-      "category": "Real Estate Scrapers",
-      "categorySlug": "real-estate-scrapers",
-      "apifyUrl": "https://apify.com/fayoussef/spiti24-scraper?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/spiti24-scraper",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/spiti24-scraper.md",
-      "users": 8,
-      "users30Days": 5,
-      "rating": null,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": [
-        {
-          "title": "Kolonaki apartments for rent with agent phones",
-          "description": "Apartments for rent in Kolonaki, Athens from spiti24.gr with price, sqm, bedrooms, energy class, GPS, photos and the agent's phone numbers. English output.",
-          "url": "https://apify.com/fayoussef/spiti24-scraper/examples/kolonaki-apartments-for-rent-agent-phones?fpr=youssef",
-          "input": {
-            "offer_type": "rent",
-            "property_types": [
-              "apartment"
-            ],
-            "locations": [
-              "Kolonaki"
-            ],
-            "language": "en",
-            "max_items": 50,
-            "include_details": true
-          }
-        }
-      ]
-    },
-    {
       "slug": "plot-gr-scraper",
       "title": "Plot.gr Scraper: Greek Real Estate Listings with Agent Phones",
       "description": "Scrape plot.gr property listings in Greece: apartments, houses, land and commercial, for sale or rent. Prices, area, bedrooms, coordinates, photos and the agent's phone, email and website. Filter by area, price and size.",
@@ -1436,8 +1436,8 @@
       "apifyUrl": "https://apify.com/fayoussef/plot-gr-scraper?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/plot-gr-scraper",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/plot-gr-scraper.md",
-      "users": 7,
-      "users30Days": 2,
+      "users": 8,
+      "users30Days": 3,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -1463,29 +1463,35 @@
       ]
     },
     {
-      "slug": "llms-txt-generator",
-      "title": "llms.txt Generator: llms-full.txt for Any Website (AI SEO)",
-      "description": "Generate a spec-compliant llms.txt and llms-full.txt for any website in one run. Crawls your sitemap or internal links, extracts every page's title, meta description and full Markdown content, and outputs two ready-to-upload files for ChatGPT, Claude, Perplexity and Gemini.",
-      "category": "SEO & AI Visibility",
-      "categorySlug": "seo-ai-visibility",
-      "apifyUrl": "https://apify.com/fayoussef/llms-txt-generator?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/llms-txt-generator",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/llms-txt-generator.md",
-      "users": 6,
-      "users30Days": 0,
+      "slug": "bazaraki-scraper",
+      "title": "Bazaraki Scraper: Cyprus Property, Cars & Classifieds",
+      "description": "⚠️ Notice (Dec 22, 2026): category, district and keyword searches currently return no results because Bazaraki is blocking them. Single listing URLs still work. Scrape Bazaraki.com, Cyprus's classifieds site: price, attributes, location, seller and photos to JSON, CSV or Excel.",
+      "category": "E-commerce & Marketplace Scrapers",
+      "categorySlug": "ecommerce-scrapers",
+      "apifyUrl": "https://apify.com/fayoussef/bazaraki-scraper?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/bazaraki-scraper",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bazaraki-scraper.md",
+      "users": 5,
+      "users30Days": 2,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
       "agenticPayments": true,
       "useCases": [
         {
-          "title": "Generate llms.txt and llms-full.txt for any website",
-          "description": "Paste a homepage and the Actor finds the sitemap, picks the 50 most important pages, and writes a spec compliant llms.txt index plus an llms-full.txt with the complete Markdown content of every page, ready to upload to your site root so ChatGPT, Claude and Perplexity read what you want them to.",
-          "url": "https://apify.com/fayoussef/llms-txt-generator/examples/generate-llms-txt-for-any-website?fpr=youssef",
+          "title": "Limassol Apartments for Rent: Rents, Size and Location",
+          "description": "Scrape every apartment for rent in Limassol, Cyprus from Bazaraki: monthly rent, bedrooms, bathrooms, m², furnishing, pets, energy class, locality (Germasogeia, Agios Tychonas...), GPS, photos and whether the landlord is an agency or private. Export to CSV, Excel or JSON, or schedule it with Only new listings for daily rental alerts.",
+          "url": "https://apify.com/fayoussef/bazaraki-scraper/examples/limassol-apartments-for-rent?fpr=youssef",
           "input": {
-            "websiteUrl": "https://books.toscrape.com",
-            "maxPages": 50,
-            "includeFullText": true
+            "categories": [
+              "real-estate-to-rent/apartments-flats"
+            ],
+            "cities": [
+              "Limassol"
+            ],
+            "sort": "newest",
+            "max_items": 200,
+            "fetch_details": true
           }
         }
       ]
@@ -1552,7 +1558,7 @@
       "websiteUrl": "https://automationbyexperts.com/apify/podcast-guest-finder",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/podcast-guest-finder.md",
       "users": 5,
-      "users30Days": 2,
+      "users30Days": 1,
       "rating": null,
       "reviews": 0,
       "pricingModel": "PAY_PER_EVENT",
@@ -1576,40 +1582,6 @@
       ]
     },
     {
-      "slug": "bazaraki-scraper",
-      "title": "Bazaraki Scraper: Cyprus Property, Cars & Classifieds",
-      "description": "Scrape Bazaraki.com, Cyprus's biggest classifieds site: property for sale and rent, cars, jobs and every other category. Filter by district, price and keyword or paste any search URL. Export price, bedrooms, m², year, mileage, location, seller and photos to JSON, CSV or Excel.",
-      "category": "E-commerce & Marketplace Scrapers",
-      "categorySlug": "ecommerce-scrapers",
-      "apifyUrl": "https://apify.com/fayoussef/bazaraki-scraper?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/bazaraki-scraper",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/bazaraki-scraper.md",
-      "users": 4,
-      "users30Days": 1,
-      "rating": null,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": [
-        {
-          "title": "Limassol Apartments for Rent: Rents, Size and Location",
-          "description": "Scrape every apartment for rent in Limassol, Cyprus from Bazaraki: monthly rent, bedrooms, bathrooms, m², furnishing, pets, energy class, locality (Germasogeia, Agios Tychonas...), GPS, photos and whether the landlord is an agency or private. Export to CSV, Excel or JSON, or schedule it with Only new listings for daily rental alerts.",
-          "url": "https://apify.com/fayoussef/bazaraki-scraper/examples/limassol-apartments-for-rent?fpr=youssef",
-          "input": {
-            "categories": [
-              "real-estate-to-rent/apartments-flats"
-            ],
-            "cities": [
-              "Limassol"
-            ],
-            "sort": "newest",
-            "max_items": 200,
-            "fetch_details": true
-          }
-        }
-      ]
-    },
-    {
       "slug": "clinical-trials-intelligence",
       "title": "Clinical Trials Scraper: ClinicalTrials.gov Data & Monitor",
       "description": "Scrape clinical trials from ClinicalTrials.gov via the official v2 API. Search 500,000+ studies by condition, sponsor, drug, phase, status and location, get 40+ fields per trial, monitor competitor pipelines for new trials and status changes, and extract investigator contacts. No API key.",
@@ -1622,7 +1594,7 @@
       "users30Days": 0,
       "rating": null,
       "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
+      "pricingModel": "FREE",
       "agenticPayments": true,
       "useCases": []
     },
@@ -1735,6 +1707,23 @@
       "apifyUrl": "https://apify.com/fayoussef/amazon-bestsellers-tracker?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/amazon-bestsellers-tracker",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/amazon-bestsellers-tracker.md",
+      "users": 2,
+      "users30Days": 1,
+      "rating": null,
+      "reviews": 0,
+      "pricingModel": "PAY_PER_EVENT",
+      "agenticPayments": true,
+      "useCases": []
+    },
+    {
+      "slug": "brand-abuse-counterfeit-detector",
+      "title": "Brand Protection: Fake Shop, Counterfeit & Typosquat Finder",
+      "description": "Find fake webshops, counterfeit marketplace listings, typosquatted domains and impersonation profiles abusing your brand. AI classifies every hit, scores the risk, saves a dated page snapshot as takedown evidence, and tells you which report to file. No API key needed.",
+      "category": "Price & Brand Monitoring",
+      "categorySlug": "price-monitoring",
+      "apifyUrl": "https://apify.com/fayoussef/brand-abuse-counterfeit-detector?fpr=youssef",
+      "websiteUrl": "https://automationbyexperts.com/apify/brand-abuse-counterfeit-detector",
+      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/brand-abuse-counterfeit-detector.md",
       "users": 2,
       "users30Days": 1,
       "rating": null,
@@ -1989,61 +1978,6 @@
       ]
     },
     {
-      "slug": "usda-report-watcher",
-      "title": "USDA Report Watcher: New WASDE & ERS Data File Alerts",
-      "description": "Get every new or updated USDA data file the moment it is published: WASDE, ERS, NASS, AMS. Detects files still marked 'not yet available', downloads XLSX, XLS, CSV and PDF, and reads spreadsheets into JSON tables. Schedule it on report days.",
-      "category": "Developer Tools & APIs",
-      "categorySlug": "developer-tools",
-      "apifyUrl": "https://apify.com/fayoussef/usda-report-watcher?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/usda-report-watcher",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/usda-report-watcher.md",
-      "users": 2,
-      "users30Days": 1,
-      "rating": null,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": [
-        {
-          "title": "Get the WASDE report the moment USDA releases it",
-          "description": "Watch the USDA WASDE report page and get the new monthly WASDE files (Excel, PDF, XML, text) as soon as they are published, with the Excel tables already read into JSON. Links USDA posts before the release are flagged as pending, not downloaded. Schedule it hourly on release day.",
-          "url": "https://apify.com/fayoussef/usda-report-watcher/examples/wasde-report-release-alerts?fpr=youssef",
-          "input": {
-            "pages": [
-              "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
-              "https://usda.library.cornell.edu/concern/publications/3t945q76s"
-            ],
-            "fileTypes": [
-              "xls",
-              "pdf",
-              "xml",
-              "txt"
-            ],
-            "extractTables": true,
-            "saveFiles": true,
-            "reportExistingAsNew": false
-          }
-        }
-      ]
-    },
-    {
-      "slug": "website-change-monitor",
-      "title": "Website Change Monitor and Competitor Price Tracker",
-      "description": "Monitor any web page for changes with a line-by-line diff, and track competitor prices: old price, new price and percent change for any product page. Keyword watching, severity scoring and alerts to Slack, Discord, Telegram or a webhook. Schedule it hourly or daily.",
-      "category": "Developer Tools & APIs",
-      "categorySlug": "developer-tools",
-      "apifyUrl": "https://apify.com/fayoussef/website-change-monitor?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/website-change-monitor",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/website-change-monitor.md",
-      "users": 2,
-      "users30Days": 1,
-      "rating": null,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": []
-    },
-    {
       "slug": "xe-gr-price-drop-radar",
       "title": "XE.gr Price Drop Alerts: Greek Property Price Cuts & Relists",
       "description": "Watch any XE.gr search and get only what changed: price cuts with percent and days on market, ads re-posted to look new, and homes priced under the area median. Schedule it daily for Greek property deal alerts.",
@@ -2150,23 +2084,6 @@
       "useCases": []
     },
     {
-      "slug": "brand-abuse-counterfeit-detector",
-      "title": "Brand Protection: Fake Shop, Counterfeit & Typosquat Finder",
-      "description": "Find fake webshops, counterfeit marketplace listings, typosquatted domains and impersonation profiles abusing your brand. AI classifies every hit, scores the risk, saves a dated page snapshot as takedown evidence, and tells you which report to file. No API key needed.",
-      "category": "Price & Brand Monitoring",
-      "categorySlug": "price-monitoring",
-      "apifyUrl": "https://apify.com/fayoussef/brand-abuse-counterfeit-detector?fpr=youssef",
-      "websiteUrl": "https://automationbyexperts.com/apify/brand-abuse-counterfeit-detector",
-      "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/brand-abuse-counterfeit-detector.md",
-      "users": 1,
-      "users30Days": 0,
-      "rating": null,
-      "reviews": 0,
-      "pricingModel": "PAY_PER_EVENT",
-      "agenticPayments": true,
-      "useCases": []
-    },
-    {
       "slug": "coches-net-scraper",
       "title": "coches.net Scraper: Spain Used Car Prices, Deals & Dealers",
       "description": "Scrape used cars from coches.net, Spain's largest car marketplace. Filter by make, model, price, year, km, province or radius, fuel, DGT label and price rating. Export price, market price, specs, equipment, dealer contact and photos.",
@@ -2205,8 +2122,8 @@
       "slug": "copart-deal-finder",
       "title": "Copart Deal Finder: Salvage Car Bids vs Value, US and Canada",
       "description": "Find underpriced Copart salvage and used cars in the US and Canada. Scores every lot by price vs estimated retail value, repair estimate and transport from your ZIP, then returns the best deals first. Daily watchlist for new lots and price changes.",
-      "category": "E-commerce & Marketplace Scrapers",
-      "categorySlug": "ecommerce-scrapers",
+      "category": "Car & Vehicle Scrapers",
+      "categorySlug": "vehicle-scrapers",
       "apifyUrl": "https://apify.com/fayoussef/copart-deal-finder?fpr=youssef",
       "websiteUrl": "https://automationbyexperts.com/apify/copart-deal-finder",
       "guideUrl": "https://github.com/automationbyexperts/web-scraping-apis/blob/main/actors/copart-deal-finder.md",

@@ -13,7 +13,7 @@
 | Output | JSON, CSV, Excel, XML, HTML, API, webhooks |
 | Pricing model | Pay per result or event (the current rate is shown on the [Store page](https://apify.com/fayoussef/smythstoys-scraper?fpr=youssef)) |
 | Maintainer | [Youssef Farhan, AutomationByExperts](https://automationbyexperts.com/?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis) |
-| Catalog updated | 2026-12-21 |
+| Catalog updated | 2026-12-28 |
 
 ## What you can do with Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data
 
@@ -157,10 +157,10 @@ Yes. Youssef Farhan builds custom scrapers and automations. Email youssefarhan24
 - [Skroutz Scraper: Greek Price Comparison, Offers & History](skroutz-scraper.md): Scrape Skroutz, Greece's largest price comparison site, plus Skroutz Cyprus, Bulgaria, Romania, Germany and Malta. Paste any category...
 - [G2G Price Monitor: Undercut & Price Drop Alerts](g2g-offer-scraper.md): Monitor G2G.com prices and get alerted when a seller undercuts you, a price drops or a new offer appears. Also scrapes every offer, seller...
 - [RONA Scraper: Canada Home Improvement Prices, Stock & Specs](rona-scraper.md): Scrape RONA.ca products in English and French from any category, search or product URL. Export price, sale price, regular price, stock by...
-- [Bike24 Scraper: Cycling Product Prices, Stock & Specs](bike24-result-scraper.md): Our bike24.com scraper effortlessly gathers URLs from all pages and extracts detailed information from each product page
+- [Bike24 Scraper & Price Tracker: Stock per Size, EAN](bike24-result-scraper.md): Get Bike24 prices, discounts, EAN codes and the exact stock of every size from any category on bike24.com, bike24.de and other country...
 
 ## More
 
-- Full catalog: [all 69 actors](../README.md)
+- Full catalog: [all 66 actors](../README.md)
 - Website page: [https://automationbyexperts.com/apify/smythstoys-scraper](https://automationbyexperts.com/apify/smythstoys-scraper?utm_source=github&utm_medium=referral&utm_campaign=web-scraping-apis)
 - Markdown version for AI tools: [https://automationbyexperts.com/apify/smythstoys-scraper.md](https://automationbyexperts.com/apify/smythstoys-scraper.md)

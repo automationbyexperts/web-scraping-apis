@@ -1,8 +1,8 @@
 # E-commerce & Marketplace Scrapers: Apify Actors by AutomationByExperts
 
-9 ready-to-run e-commerce & marketplace scrapers on Apify, built and maintained by Youssef Farhan. Product data, prices, EAN/SKU, stock and seller info from major marketplaces. Each one runs in the cloud with no code and exports to JSON, CSV or Excel.
+8 ready-to-run e-commerce & marketplace scrapers on Apify, built and maintained by Youssef Farhan. Product data, prices, EAN/SKU, stock and seller info from major marketplaces. Each one runs in the cloud with no code and exports to JSON, CSV or Excel.
 
-Updated 2026-12-21.
+Updated 2026-12-28.
 
 | Actor | What it does | Example use cases | Guide |
 |---|---|---|---|
@@ -11,10 +11,9 @@ Updated 2026-12-21.
 | [Skroutz Scraper: Greek Price Comparison, Offers & History](https://apify.com/fayoussef/skroutz-scraper?fpr=youssef) | Scrape Skroutz, Greece's largest price comparison site, plus Skroutz Cyprus, Bulgaria, Romania, Germany and Malta. Paste any category, brand, shop or search URL, or... | - | [Guide](../actors/skroutz-scraper.md) |
 | [G2G Price Monitor: Undercut & Price Drop Alerts](https://apify.com/fayoussef/g2g-offer-scraper?fpr=youssef) | Monitor G2G.com prices and get alerted when a seller undercuts you, a price drops or a new offer appears. Also scrapes every offer, seller and stock level from any... | [Get alerted when someone undercuts your WoW gold on G2G](https://apify.com/fayoussef/g2g-offer-scraper/examples/wow-classic-gold-undercut-alert-g2g?fpr=youssef) | [Guide](../actors/g2g-offer-scraper.md) |
 | [RONA Scraper: Canada Home Improvement Prices, Stock & Specs](https://apify.com/fayoussef/rona-scraper?fpr=youssef) | Scrape RONA.ca products in English and French from any category, search or product URL. Export price, sale price, regular price, stock by store, UPC, model, brand... | - | [Guide](../actors/rona-scraper.md) |
-| [Bike24 Scraper: Cycling Product Prices, Stock & Specs](https://apify.com/fayoussef/bike24-result-scraper?fpr=youssef) | Our bike24.com scraper effortlessly gathers URLs from all pages and extracts detailed information from each product page | [Track Bike24 prices and stock for a product category](https://apify.com/fayoussef/bike24-result-scraper/examples/bike24-category-price-and-stock-tracker?fpr=youssef) | [Guide](../actors/bike24-result-scraper.md) |
 | [Smyths Toys Scraper: Prices, EAN Codes, Stock & Product Data](https://apify.com/fayoussef/smythstoys-scraper?fpr=youssef) | Scrape Smyths Toys UK and Ireland by category, search or product URL. Get prices, was prices, discounts, EAN barcodes, brand, ratings, reviews, images and descriptions... | [Scrape LEGO prices and EAN codes from Smyths Toys UK](https://apify.com/fayoussef/smythstoys-scraper/examples/smyths-toys-lego-prices-ean?fpr=youssef) | [Guide](../actors/smythstoys-scraper.md) |
-| [Bazaraki Scraper: Cyprus Property, Cars & Classifieds](https://apify.com/fayoussef/bazaraki-scraper?fpr=youssef) | Scrape Bazaraki.com, Cyprus's biggest classifieds site: property for sale and rent, cars, jobs and every other category. Filter by district, price and keyword or paste... | [Limassol Apartments for Rent: Rents, Size and Location](https://apify.com/fayoussef/bazaraki-scraper/examples/limassol-apartments-for-rent?fpr=youssef) | [Guide](../actors/bazaraki-scraper.md) |
-| [Copart Deal Finder: Salvage Car Bids vs Value, US and Canada](https://apify.com/fayoussef/copart-deal-finder?fpr=youssef) | Find underpriced Copart salvage and used cars in the US and Canada. Scores every lot by price vs estimated retail value, repair estimate and transport from your ZIP... | - | [Guide](../actors/copart-deal-finder.md) |
+| [Bike24 Scraper & Price Tracker: Stock per Size, EAN](https://apify.com/fayoussef/bike24-result-scraper?fpr=youssef) | Get Bike24 prices, discounts, EAN codes and the exact stock of every size from any category on bike24.com, bike24.de and other country sites. Track competitor prices... | [Track Bike24 prices and stock for a product category](https://apify.com/fayoussef/bike24-result-scraper/examples/bike24-category-price-and-stock-tracker?fpr=youssef) | [Guide](../actors/bike24-result-scraper.md) |
+| [Bazaraki Scraper: Cyprus Property, Cars & Classifieds](https://apify.com/fayoussef/bazaraki-scraper?fpr=youssef) | ⚠️ Notice (Dec 22, 2026): category, district and keyword searches currently return no results because Bazaraki is blocking them. Single listing URLs still work. Scrape... | [Limassol Apartments for Rent: Rents, Size and Location](https://apify.com/fayoussef/bazaraki-scraper/examples/limassol-apartments-for-rent?fpr=youssef) | [Guide](../actors/bazaraki-scraper.md) |
 
 ## Other categories
 
